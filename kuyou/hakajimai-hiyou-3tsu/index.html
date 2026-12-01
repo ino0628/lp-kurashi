@@ -60,7 +60,7 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px;background:linear-gradient(to right,var(--bg) 30%,rgba(251,248,243,0)) left center,linear-gradient(to left,var(--bg) 30%,rgba(251,248,243,0)) right center,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.16),rgba(0,0,0,0)) left center,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.16),rgba(0,0,0,0)) right center;background-repeat:no-repeat;background-size:40px 100%,40px 100%,14px 100%,14px 100%;background-attachment:local,local,scroll,scroll}/* 右に続きがある時だけ端に影（横に動かせる合図） */.tw>table{margin:0}
 /* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
 .body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
 @media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
@@ -284,7 +284,7 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <td>手数料は無料〜数百円（自治体による）。お布施3万〜10万円、離檀料3万〜20万円。合計6万〜30万円</td>
 </tr>
 <tr>
-<td>③ 新しい納骨先</td>
+<td class="nw">③ 新しい納骨先</td>
 <td><a class="il" href="https://kurashi-annai.com/kuyou/eitaikuyou-toha-wakariyasuku/">永代供養</a>墓、樹木葬、納骨堂、<a class="il" href="https://kurashi-annai.com/kuyou/temoto-kuyou-hajimekata/">手元供養</a>など</td>
 <td>公営の合葬施設で1体1万円前後〜6万円程度、民営の合祀型は数万円から。樹木葬の平均71.7万円、納骨堂81.5万円、一般墓152.0万円（2026年調査）</td>
 </tr>
