@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -279,10 +282,10 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>道</th>
-<th>費用</th>
-<th>手間</th>
-<th>向く場合</th>
+<th class="nw">道</th>
+<th class="nw">費用</th>
+<th class="nw">手間</th>
+<th class="nw">向く場合</th>
 </tr>
 </thead>
 <tbody>
@@ -293,7 +296,7 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <td>菩提寺がある。位牌や過去帳も一緒に頼みたい</td>
 </tr>
 <tr>
-<td>仏壇店</td>
+<td class="nw">仏壇店</td>
 <td>4,000〜77,000円（下限は店に持ち込んだ場合の額）</td>
 <td>引き取りを頼むと移動料金が別に乗る（浜屋は25km未満30,000円から）</td>
 <td>買い替える。大きくて運べない</td>
@@ -305,10 +308,10 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <td>供養が済んでいる。費用を抑えたい</td>
 </tr>
 <tr>
-<td>片付けの業者</td>
+<td class="nw">片付けの業者</td>
 <td>他の家財とまとめて見積もる</td>
-<td>一度で終わる</td>
-<td>家ごと片付ける</td>
+<td class="nw">一度で終わる</td>
+<td class="nw">家ごと片付ける</td>
 </tr>
 </tbody>
 </table></div>
@@ -319,33 +322,33 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>市・区</th>
-<th>仏壇の手数料</th>
+<th class="nw">市・区</th>
+<th class="nw">仏壇の手数料</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>渋谷区</td>
+<td class="nw">渋谷区</td>
 <td>幅と高さの合計135cm以下が400円、135cm超180cm以下が900円、180cm超270cm以下が1,300円、270cm超360cm未満が2,300円、360cm以上が3,200円</td>
 </tr>
 <tr>
-<td>千葉市</td>
+<td class="nw">千葉市</td>
 <td>高さ及び幅90cm以下が780円、高さ又は幅90cm超が1,560円（仏具は除く）</td>
 </tr>
 <tr>
-<td>大阪市</td>
-<td>1,000円</td>
+<td class="nw">大阪市</td>
+<td class="nw">1,000円</td>
 </tr>
 <tr>
-<td>名古屋市</td>
+<td class="nw">名古屋市</td>
 <td>1,000円（2026年10月収集分から2,000円）</td>
 </tr>
 <tr>
-<td>江東区</td>
+<td class="nw">江東区</td>
 <td>粗大ごみ（金額は品目表で確認）</td>
 </tr>
 <tr>
-<td>浜松市</td>
+<td class="nw">浜松市</td>
 <td>60cm未満はもえるごみ。60cm以上は連絡ごみで、幅・奥行・高さの合計200cm未満が310円、200cm以上が620円</td>
 </tr>
 </tbody>
@@ -361,21 +364,21 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>店</th>
+<th class="nw">店</th>
 <th>引き取り・処分の料金</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>はせがわ</td>
+<td class="nw">はせがわ</td>
 <td>引き取りのみ19,800〜77,000円（税込）、買い替えなら16,500〜44,000円。仏具は段ボール一箱5,500円、置台11,000円</td>
 </tr>
 <tr>
-<td>浜屋</td>
+<td class="nw">浜屋</td>
 <td>他店で買った仏壇は上置8,000円・幅60cm未満30,000円・60cm以上40,000円・90cm以上60,000円。浜屋で買った仏壇は4,000円・15,000円・20,000円・30,000円。浜屋で新しく買う場合の処分料は2,000円・7,500円・10,000円・15,000円。仏具は一箱2,000円</td>
 </tr>
 <tr>
-<td>一休堂</td>
+<td class="nw">一休堂</td>
 <td>高さ50cmまで9,240円、51〜110cm 22,440円、111〜140cm 30,360円、141〜160cm 38,280円、161cm以上46,200円（税込）。高さの分だけの額で、供養代と仏具は別</td>
 </tr>
 </tbody>

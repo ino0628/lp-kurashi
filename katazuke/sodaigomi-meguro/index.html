@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -274,66 +277,66 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>品目</th>
-<th>手数料</th>
+<th class="nw">品目</th>
+<th class="nw">手数料</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>布団【敷き・掛け問わず2枚まで】</td>
-<td>400円</td>
+<td class="nw">400円</td>
 </tr>
 <tr>
 <td>椅子 （ソファー。応接用一人掛け）</td>
-<td>800円</td>
+<td class="nw">800円</td>
 </tr>
 <tr>
 <td>椅子 （ソファー。応接用二人以上掛け 200ｃｍ以下）</td>
-<td>2,100円</td>
+<td class="nw">2,100円</td>
 </tr>
 <tr>
 <td>ベッド （シングルベッド：ベッドマットを除く）</td>
-<td>1,300円</td>
+<td class="nw">1,300円</td>
 </tr>
 <tr>
 <td>ベッドマット（厚さ10ｃｍ以上のもの。分割式の厚<a class="il" href="https://kurashi-annai.com/katazuke/mattress-sofa-futon-shobun/">マットレス</a>を含む）</td>
-<td>1,300円</td>
+<td class="nw">1,300円</td>
 </tr>
 <tr>
 <td>自転車（16インチ超：大人用三輪車を含む：電動付を除く）</td>
-<td>800円</td>
+<td class="nw">800円</td>
 </tr>
 <tr>
 <td>たんす・チェスト【小】最大2辺の計が140ｃｍ以下</td>
-<td>400円</td>
+<td class="nw">400円</td>
 </tr>
 <tr>
 <td>たんす・チェスト【中】最大2辺計が140ｃｍ超200ｃｍ以下</td>
-<td>800円</td>
+<td class="nw">800円</td>
 </tr>
 <tr>
 <td>机 （片袖机）</td>
-<td>1,300円</td>
+<td class="nw">1,300円</td>
 </tr>
 <tr>
 <td>椅子 （テーブル用椅子）</td>
-<td>400円</td>
+<td class="nw">400円</td>
 </tr>
 <tr>
 <td>衣装箱（収納箱：プラスチック製等）</td>
-<td>400円</td>
+<td class="nw">400円</td>
 </tr>
 <tr>
 <td>敷物・じゅうたん 広さが2畳超 （ウッドカーペット、フローリングを除く）</td>
-<td>800円</td>
+<td class="nw">800円</td>
 </tr>
 <tr>
-<td>電子レンジ</td>
-<td>800円</td>
+<td class="nw">電子レンジ</td>
+<td class="nw">800円</td>
 </tr>
 <tr>
-<td>扇風機</td>
-<td>400円</td>
+<td class="nw">扇風機</td>
+<td class="nw">400円</td>
 </tr>
 </tbody>
 </table></div>
@@ -356,8 +359,8 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>出せない物</th>
-<th>行き先</th>
+<th class="nw">出せない物</th>
+<th class="nw">行き先</th>
 </tr>
 </thead>
 <tbody>
@@ -378,7 +381,7 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <td>購入店に相談、または自動車リサイクル促進センター</td>
 </tr>
 <tr>
-<td><a class="il" href="https://kurashi-annai.com/katazuke/shoukaki-shobun-houhou/">消火器</a></td>
+<td class="nw"><a class="il" href="https://kurashi-annai.com/katazuke/shoukaki-shobun-houhou/">消火器</a></td>
 <td>消火器リサイクル推進センター</td>
 </tr>
 <tr>

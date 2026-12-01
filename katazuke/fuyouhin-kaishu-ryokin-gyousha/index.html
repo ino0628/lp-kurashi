@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -271,15 +274,15 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>料金の型</th>
-<th>中身</th>
+<th class="nw">料金の型</th>
+<th class="nw">中身</th>
 <th>公表されている金額の幅</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>品目ごと</td>
-<td>1点ずつ</td>
+<td class="nw">品目ごと</td>
+<td class="nw">1点ずつ</td>
 <td>ソファ4,000円〜7,000円／冷蔵庫4,500円〜6,000円／洗濯機5,500円〜6,800円／ベッド3,000円〜9,000円／布団2,500円〜</td>
 </tr>
 <tr>
@@ -288,8 +291,8 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <td>軽トラック13,200円前後〜28,800円／1.5トン31,900円〜44,000円／2トン34,800円〜90,000円</td>
 </tr>
 <tr>
-<td>上に乗る分</td>
-<td>現場の条件</td>
+<td class="nw">上に乗る分</td>
+<td class="nw">現場の条件</td>
 <td>階段作業4,000円〜5,500円／エアコン取り外し8,000円（税別）／作業員1名追加5,000円（板橋区近隣以外は6,000円〜）</td>
 </tr>
 </tbody>
@@ -338,7 +341,7 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>自治体</th>
+<th class="nw">自治体</th>
 <th>家庭の粗大ごみ1点の手数料</th>
 <th>申込から収集まで</th>
 </tr>
@@ -350,12 +353,12 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <td>およそ1週間程度（電話申込の場合）</td>
 </tr>
 <tr>
-<td>大阪市</td>
+<td class="nw">大阪市</td>
 <td>手数料券200円・400円・700円・1,000円の4種類</td>
-<td>—</td>
+<td class="nw">—</td>
 </tr>
 <tr>
-<td>福岡市</td>
+<td class="nw">福岡市</td>
 <td>処理券300円・500円・1,000円</td>
 <td>最短で申込日の1週間程度後</td>
 </tr>

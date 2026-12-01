@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -263,45 +266,45 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>項目</th>
-<th>内容</th>
+<th class="nw">項目</th>
+<th class="nw">内容</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>何を</td>
+<td class="nw">何を</td>
 <td>建物の滅失の登記</td>
 </tr>
 <tr>
-<td>いつまでに</td>
+<td class="nw">いつまでに</td>
 <td>建物が滅失した日から1か月以内（不動産登記法57条）</td>
 </tr>
 <tr>
-<td>誰が</td>
+<td class="nw">誰が</td>
 <td>表題部所有者、または所有権の登記名義人</td>
 </tr>
 <tr>
-<td>どこへ</td>
+<td class="nw">どこへ</td>
 <td>その建物の所在地を管轄する法務局（同法6条）</td>
 </tr>
 <tr>
-<td>方法</td>
+<td class="nw">方法</td>
 <td>窓口・郵送のほか、オンライン申請もできます（法務局）</td>
 </tr>
 <tr>
-<td>様式</td>
+<td class="nw">様式</td>
 <td>法務局のサイトに申請書の様式と記載例があります</td>
 </tr>
 <tr>
-<td>添える書類</td>
+<td class="nw">添える書類</td>
 <td>建物を取り壊したことの証明書（解体業者が出す）</td>
 </tr>
 <tr>
-<td>費用</td>
+<td class="nw">費用</td>
 <td>登録免許税はかかりません</td>
 </tr>
 <tr>
-<td>怠った場合</td>
+<td class="nw">怠った場合</td>
 <td>正当な理由がないのに申請を怠ると、10万円以下の過料（同法164条1項）</td>
 </tr>
 </tbody>

@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -263,60 +266,60 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>火葬場（運営）</th>
-<th>市民などの料金</th>
-<th>市外の料金</th>
-<th>根拠</th>
+<th class="nw">火葬場（運営）</th>
+<th class="nw">市民などの料金</th>
+<th class="nw">市外の料金</th>
+<th class="nw">根拠</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>名古屋市立斎場（八事・第二）</td>
 <td>大人 5,000円</td>
-<td>70,000円</td>
-<td>名古屋市</td>
+<td class="nw">70,000円</td>
+<td class="nw">名古屋市</td>
 </tr>
 <tr>
 <td>大阪市立斎場（瓜破・北・小林・鶴見・佃）</td>
 <td>大人（10歳以上）10,000円</td>
-<td>60,000円</td>
-<td>大阪市</td>
+<td class="nw">60,000円</td>
+<td class="nw">大阪市</td>
 </tr>
 <tr>
 <td>横浜市営斎場（久保山・戸塚・南部・北部）</td>
 <td>10歳以上 12,000円</td>
-<td>50,000円</td>
-<td>横浜市</td>
+<td class="nw">50,000円</td>
+<td class="nw">横浜市</td>
 </tr>
 <tr>
 <td>札幌市の斎場（里塚・山口）</td>
 <td>12歳以上 16,000円</td>
-<td>54,000円</td>
-<td>札幌市</td>
+<td class="nw">54,000円</td>
+<td class="nw">札幌市</td>
 </tr>
 <tr>
-<td>京都市中央斎場</td>
+<td class="nw">京都市中央斎場</td>
 <td>満10歳以上 20,000円</td>
 <td>100,000円</td>
-<td>京都市</td>
+<td class="nw">京都市</td>
 </tr>
 <tr>
 <td>東京都瑞江葬儀所（都営・江戸川区）</td>
 <td>都内に住所 59,600円</td>
-<td>71,520円</td>
+<td class="nw">71,520円</td>
 <td>東京都葬儀所条例</td>
 </tr>
 <tr>
 <td>臨海斎場（一部事務組合・大田区）</td>
 <td>組合の5区の住民 44,000円</td>
-<td>88,000円</td>
+<td class="nw">88,000円</td>
 <td>東京都の実態調査</td>
 </tr>
 <tr>
 <td>東京博善の6斎場（東京23区・民営）</td>
 <td>普通炉 大人 87,000円</td>
 <td>同じ 87,000円</td>
-<td>東京博善</td>
+<td class="nw">東京博善</td>
 </tr>
 </tbody>
 </table></div>
@@ -354,26 +357,26 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>プラン</th>
-<th>公表価格</th>
-<th>火葬料</th>
+<th class="nw">プラン</th>
+<th class="nw">公表価格</th>
+<th class="nw">火葬料</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>小さなお葬式「お別れプラン」</td>
 <td>通常 税抜 139,000円／資料請求5万円割引後 税抜 89,000円・税込 97,900円</td>
-<td>別途</td>
+<td class="nw">別途</td>
 </tr>
 <tr>
 <td>よりそうお葬式「火葬式直葬プラン」</td>
 <td>通常 税抜 106,000円・税込 116,600円（事前割 税込 83,600円）</td>
-<td>別途</td>
+<td class="nw">別途</td>
 </tr>
 <tr>
 <td>東京博善のお葬式「火葬式プラン」</td>
 <td>通常 税抜 199,000円・税込 218,900円（資料割引 税込 163,900円）</td>
-<td>別途</td>
+<td class="nw">別途</td>
 </tr>
 </tbody>
 </table></div>

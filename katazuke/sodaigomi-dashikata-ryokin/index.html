@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -264,33 +267,33 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>市</th>
+<th class="nw">市</th>
 <th>粗大ごみになる大きさ</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>大阪市</td>
+<td class="nw">大阪市</td>
 <td>最大の辺または径が30cmを超えるもの、棒状で1mを超えるもの</td>
 </tr>
 <tr>
-<td>さいたま市</td>
+<td class="nw">さいたま市</td>
 <td>一辺の長さ又は直径が90cm以上2m未満のもの</td>
 </tr>
 <tr>
-<td>千葉市</td>
+<td class="nw">千葉市</td>
 <td>指定のごみ袋に入れて口が結べないもの、口が結べてもはみ出してしまうもの</td>
 </tr>
 <tr>
-<td>福岡市</td>
+<td class="nw">福岡市</td>
 <td>指定袋に入らない大きさ・重さの家具や家電製品</td>
 </tr>
 <tr>
-<td>札幌市</td>
+<td class="nw">札幌市</td>
 <td>指定ごみ袋に入らないもの</td>
 </tr>
 <tr>
-<td>名古屋市</td>
+<td class="nw">名古屋市</td>
 <td>30cm角を超えるもの（2026年10月から「容量45リットルの指定袋に入らないもの」に変わります）</td>
 </tr>
 </tbody>
@@ -310,29 +313,29 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>市</th>
+<th class="nw">市</th>
 <th>手数料の決まり方</th>
-<th>品目の例</th>
+<th class="nw">品目の例</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>大阪市</td>
+<td class="nw">大阪市</td>
 <td>1点につき200円・400円・700円・1,000円の4区分</td>
 <td>布団・毛布（4枚まで）200円／ソファー（一人掛け用）700円／ソファー（二人掛け用以上）1,000円／スプリング<a class="il" href="https://kurashi-annai.com/katazuke/mattress-sofa-futon-shobun/">マットレス</a>（シングル）700円／畳700円／ベッド本体1,000円</td>
 </tr>
 <tr>
-<td>札幌市</td>
-<td>品目ごとの金額</td>
+<td class="nw">札幌市</td>
+<td class="nw">品目ごとの金額</td>
 <td>布団（3枚まで）200円／応接用1人用いす500円／自転車500円／たんす（1m未満）500円／応接用2人以上用いす900円／スプリング付きマットレス1,800円</td>
 </tr>
 <tr>
-<td>千葉市</td>
+<td class="nw">千葉市</td>
 <td>390円の納付券を必要枚数</td>
 <td>布団390円／自転車（15インチ以上）780円／シングルベッド1,170円／2人掛け以上の応接椅子1,560円</td>
 </tr>
 <tr>
-<td>さいたま市</td>
+<td class="nw">さいたま市</td>
 <td>粗大ごみは1品550円</td>
 <td>自転車・たんす・机・ベッドなど550円／スプリング入りマットレスは「特定適正処理困難物」で2,200円</td>
 </tr>
@@ -345,34 +348,34 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>市</th>
+<th class="nw">市</th>
 <th>持ち込みの手数料</th>
-<th>予約</th>
+<th class="nw">予約</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>福岡市</td>
+<td class="nw">福岡市</td>
 <td>10kgまでごとに140円（15kgなら280円）</td>
 <td>搬入希望時刻の30分前までに必要</td>
 </tr>
 <tr>
-<td>札幌市</td>
+<td class="nw">札幌市</td>
 <td>10kgあたり210円（清掃工場・破砕工場・埋立処理場）。ごみ資源化工場は140円</td>
-<td>不要</td>
+<td class="nw">不要</td>
 </tr>
 <tr>
-<td>名古屋市</td>
+<td class="nw">名古屋市</td>
 <td>10kgまでごとに270円（2026年10月から。それまでは200円）</td>
 <td>記載なし（ごみが出た区の環境事業所で受付）</td>
 </tr>
 <tr>
-<td>さいたま市</td>
+<td class="nw">さいたま市</td>
 <td>10kgまで無料、20kgで360円、以降10kgごとに180円（税別・2026年12月まで。2027年1月からは20kgで480円）</td>
-<td>予約制</td>
+<td class="nw">予約制</td>
 </tr>
 <tr>
-<td>横浜市</td>
+<td class="nw">横浜市</td>
 <td>「市が収集する場合と同じ処理手数料が必要です」</td>
 <td>事前の申し込みが必要（1日20個まで）</td>
 </tr>

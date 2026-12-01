@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -276,9 +279,9 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>形</th>
-<th>中身</th>
-<th>要る書類</th>
+<th class="nw">形</th>
+<th class="nw">中身</th>
+<th class="nw">要る書類</th>
 </tr>
 </thead>
 <tbody>
@@ -290,7 +293,7 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <tr>
 <td>分けて一部を手元に置く</td>
 <td>ミニ骨壺・遺骨ペンダント・分骨袋に移し、残りはお墓や納骨堂へ</td>
-<td>分骨証明書</td>
+<td class="nw">分骨証明書</td>
 </tr>
 <tr>
 <td>粉にして小さくする</td>
@@ -314,7 +317,7 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>物・サービス</th>
+<th class="nw">物・サービス</th>
 <th>公表価格（税込）</th>
 </tr>
 </thead>

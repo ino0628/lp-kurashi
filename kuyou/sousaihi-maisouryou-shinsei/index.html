@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -265,47 +268,47 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <thead>
 <tr>
 <th>亡くなった人が入っていた保険</th>
-<th>制度の名前</th>
-<th>額</th>
-<th>申請先</th>
+<th class="nw">制度の名前</th>
+<th class="nw">額</th>
+<th class="nw">申請先</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>国民健康保険（0〜74歳）</td>
-<td>葬祭費</td>
+<td class="nw">葬祭費</td>
 <td>自治体の条例で決まる（3万〜7万円の実例）</td>
 <td>市区町村の国民健康保険の窓口</td>
 </tr>
 <tr>
-<td>後期高齢者医療</td>
-<td>葬祭費</td>
+<td class="nw">後期高齢者医療</td>
+<td class="nw">葬祭費</td>
 <td>広域連合などの条例で決まる（5万〜7万円の実例）</td>
-<td>市区町村の窓口</td>
+<td class="nw">市区町村の窓口</td>
 </tr>
 <tr>
 <td>協会けんぽ・健康保険組合（本人）</td>
-<td>埋葬料</td>
-<td>5万円</td>
+<td class="nw">埋葬料</td>
+<td class="nw">5万円</td>
 <td>協会けんぽの都道府県支部・健康保険組合</td>
 </tr>
 <tr>
 <td>同（生計を維持されていた人がいないとき）</td>
-<td>埋葬費</td>
+<td class="nw">埋葬費</td>
 <td>5万円の範囲内で実費</td>
-<td>同じ</td>
+<td class="nw">同じ</td>
 </tr>
 <tr>
 <td>同（扶養されていた家族が亡くなったとき）</td>
-<td>家族埋葬料</td>
-<td>5万円</td>
-<td>同じ</td>
+<td class="nw">家族埋葬料</td>
+<td class="nw">5万円</td>
+<td class="nw">同じ</td>
 </tr>
 <tr>
 <td>仕事中・通勤中の死亡</td>
 <td>葬祭料（葬祭給付）</td>
 <td>330,000円＋給付基礎日額の30日分など</td>
-<td>労働基準監督署</td>
+<td class="nw">労働基準監督署</td>
 </tr>
 </tbody>
 </table></div>

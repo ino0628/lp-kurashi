@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -270,54 +273,54 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>週</th>
-<th>工程</th>
-<th>誰が動くか</th>
-<th>待ち時間の正体</th>
+<th class="nw">週</th>
+<th class="nw">工程</th>
+<th class="nw">誰が動くか</th>
+<th class="nw">待ち時間の正体</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>1週目</td>
+<td class="nw">1週目</td>
 <td>相談、区画のサイズと写真で概算</td>
-<td>あなた・石材店</td>
-<td>なし</td>
+<td class="nw">あなた・石材店</td>
+<td class="nw">なし</td>
 </tr>
 <tr>
-<td>1〜4週目</td>
+<td class="nw">1〜4週目</td>
 <td>新しい納骨先を探して決める。自治体が求めれば受入証明書ももらう</td>
-<td>あなた</td>
+<td class="nw">あなた</td>
 <td>見学と家族の相談</td>
 </tr>
 <tr>
 <td>1〜3週目（並行）</td>
 <td>お寺に「相談」として切り出す。閉眼供養の日程と、<a class="il" href="https://kurashi-annai.com/kuyou/houji-ofuse-souba/">お布施</a>・離檀料の目安を聞く。埋蔵証明書をもらう</td>
 <td>あなた（石材店が同席可）</td>
-<td>お寺の返事</td>
+<td class="nw">お寺の返事</td>
 </tr>
 <tr>
-<td>3〜5週目</td>
+<td class="nw">3〜5週目</td>
 <td><strong>今お墓がある市区町村</strong>に改葬許可を申請（墓埋法5条）。遺骨1体につき1通（神戸市）。交付は数日〜1週間で、即日交付できない自治体が多い（船橋市「即日発行はできません」、郵送なら1週間程度）</td>
-<td>あなた</td>
-<td>役所の処理</td>
+<td class="nw">あなた</td>
+<td class="nw">役所の処理</td>
 </tr>
 <tr>
-<td>4〜8週目</td>
+<td class="nw">4〜8週目</td>
 <td>閉眼供養、遺骨の取り出し</td>
 <td>お寺・石材店・あなた</td>
 <td>お寺と石材店の日程合わせ</td>
 </tr>
 <tr>
-<td>5〜9週目</td>
+<td class="nw">5〜9週目</td>
 <td><a class="il" href="https://kurashi-annai.com/kuyou/boseki-nedan-souba/">墓石</a>の撤去・整地（1〜3日。重機が入れない区画は手作業になり長くなる）。墓地の管理者に区画を返還</td>
-<td>石材店</td>
-<td>石材店の工事枠</td>
+<td class="nw">石材店</td>
+<td class="nw">石材店の工事枠</td>
 </tr>
 <tr>
-<td>6〜12週目</td>
+<td class="nw">6〜12週目</td>
 <td>新しい納骨先に改葬許可証を出して納骨（墓埋法14条＝管理者は改葬許可証を受理した後でなければ埋蔵させられない）</td>
-<td>あなた・納骨先</td>
-<td>納骨先の日程</td>
+<td class="nw">あなた・納骨先</td>
+<td class="nw">納骨先の日程</td>
 </tr>
 </tbody>
 </table></div>

@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -279,8 +282,8 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>書類</th>
-<th>誰が書くか</th>
+<th class="nw">書類</th>
+<th class="nw">誰が書くか</th>
 <th>どこで手に入れるか</th>
 </tr>
 </thead>
@@ -292,13 +295,13 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 </tr>
 <tr>
 <td>保管場所の所在図・配置図</td>
-<td>申請する人</td>
+<td class="nw">申請する人</td>
 <td>同じ（1枚の用紙に所在図と配置図の欄がある）</td>
 </tr>
 <tr>
 <td>保管場所使用権原疎明書面（自認書）</td>
 <td>申請する人。保管場所が自分の土地・建物のとき</td>
-<td>同じ</td>
+<td class="nw">同じ</td>
 </tr>
 <tr>
 <td>保管場所使用承諾証明書</td>
@@ -320,25 +323,25 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>都道府県</th>
+<th class="nw">都道府県</th>
 <th>保管場所証明の手数料</th>
-<th>交付までの日数</th>
+<th class="nw">交付までの日数</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>東京（警視庁）</td>
+<td class="nw">東京（警視庁）</td>
 <td>窓口2,400円／電子申請2,300円</td>
-<td>3から7日間</td>
+<td class="nw">3から7日間</td>
 </tr>
 <tr>
-<td>愛知県</td>
+<td class="nw">愛知県</td>
 <td>2,300円（電子申請も同じ）</td>
 <td>4日程（行政庁の休日は含まない）</td>
 </tr>
 <tr>
-<td>大阪府</td>
-<td>2,200円</td>
+<td class="nw">大阪府</td>
+<td class="nw">2,200円</td>
 <td>公式ページに記載なし</td>
 </tr>
 </tbody>

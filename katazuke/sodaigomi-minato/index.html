@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -275,13 +278,13 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>品目</th>
-<th>手数料</th>
+<th class="nw">品目</th>
+<th class="nw">手数料</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>布団</td>
+<td class="nw">布団</td>
 <td>収集 400円／持込 無料</td>
 </tr>
 <tr>
@@ -297,7 +300,7 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <td>収集 1,300円／持込 600円</td>
 </tr>
 <tr>
-<td>ベッドマット</td>
+<td class="nw">ベッドマット</td>
 <td>収集 1,300円／持込 600円</td>
 </tr>
 <tr>
@@ -325,7 +328,7 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <td>収集 400円／持込 無料</td>
 </tr>
 <tr>
-<td>衣装箱</td>
+<td class="nw">衣装箱</td>
 <td>収集 400円／持込 無料</td>
 </tr>
 <tr>
@@ -358,8 +361,8 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>出せない物</th>
-<th>行き先</th>
+<th class="nw">出せない物</th>
+<th class="nw">行き先</th>
 </tr>
 </thead>
 <tbody>
@@ -372,11 +375,11 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <td>パソコンメーカーによる回収か、港区の協力事業者（リネットジャパンリサイクル株式会社）による無料回収</td>
 </tr>
 <tr>
-<td>オートバイ</td>
+<td class="nw">オートバイ</td>
 <td>二輪車リサイクルシステムに登録された廃棄二輪車取扱店、または指定引取場所</td>
 </tr>
 <tr>
-<td><a class="il" href="https://kurashi-annai.com/katazuke/shoukaki-shobun-houhou/">消火器</a></td>
+<td class="nw"><a class="il" href="https://kurashi-annai.com/katazuke/shoukaki-shobun-houhou/">消火器</a></td>
 <td>地域の販売代理店（リサイクル窓口）。問い合わせは株式会社消火器リサイクル推進センター（03-5829-6773）</td>
 </tr>
 <tr>
@@ -384,7 +387,7 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <td>近くのカーショップ、ガソリンスタンドなど</td>
 </tr>
 <tr>
-<td>タイヤ</td>
+<td class="nw">タイヤ</td>
 <td>一般社団法人日本自動車タイヤ協会 環境部（03-3435-9092・業者の紹介のみ）</td>
 </tr>
 <tr>

@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -273,30 +276,30 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>段階</th>
-<th>かかる時間</th>
-<th>誰がやるか</th>
+<th class="nw">段階</th>
+<th class="nw">かかる時間</th>
+<th class="nw">誰がやるか</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>見積・業者選定</td>
-<td>1〜2週間</td>
+<td class="nw">見積・業者選定</td>
+<td class="nw">1〜2週間</td>
 <td>施主（複数社を比べる）</td>
 </tr>
 <tr>
-<td>契約</td>
-<td>数日</td>
-<td>施主と業者</td>
+<td class="nw">契約</td>
+<td class="nw">数日</td>
+<td class="nw">施主と業者</td>
 </tr>
 <tr>
 <td>家財・残置物の片付け</td>
-<td>数日〜数週間</td>
+<td class="nw">数日〜数週間</td>
 <td>施主（業者に頼むと追加費用）</td>
 </tr>
 <tr>
-<td>石綿の事前調査</td>
-<td>数日〜1週間</td>
+<td class="nw">石綿の事前調査</td>
+<td class="nw">数日〜1週間</td>
 <td>業者（有資格者）</td>
 </tr>
 <tr>
@@ -306,16 +309,16 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 </tr>
 <tr>
 <td>近隣へのあいさつ</td>
-<td>着工前</td>
-<td>業者または施主</td>
+<td class="nw">着工前</td>
+<td class="nw">業者または施主</td>
 </tr>
 <tr>
-<td>解体工事</td>
-<td>8日〜2週間</td>
-<td>業者</td>
+<td class="nw">解体工事</td>
+<td class="nw">8日〜2週間</td>
+<td class="nw">業者</td>
 </tr>
 <tr>
-<td>建物滅失登記</td>
+<td class="nw">建物滅失登記</td>
 <td>取り壊しから1か月以内</td>
 <td>施主または土地家屋調査士</td>
 </tr>

@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -263,30 +266,30 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>言葉</th>
-<th>何の名前か</th>
-<th>意味</th>
+<th class="nw">言葉</th>
+<th class="nw">何の名前か</th>
+<th class="nw">意味</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>樹木葬</td>
-<td>お墓の<strong>形</strong></td>
+<td class="nw">樹木葬</td>
+<td class="nw">お墓の<strong>形</strong></td>
 <td><a class="il" href="https://kurashi-annai.com/kuyou/boseki-nedan-souba/">墓石</a>の代わりに、樹木や草花を目印にして焼骨を埋蔵する</td>
 </tr>
 <tr>
-<td>納骨堂</td>
-<td>お墓の<strong>形</strong></td>
+<td class="nw">納骨堂</td>
+<td class="nw">お墓の<strong>形</strong></td>
 <td>屋内の施設に焼骨を収蔵する（法律上は都道府県知事の許可を受けた施設・墓埋法2条）</td>
 </tr>
 <tr>
-<td>永代供養</td>
-<td>管理の<strong>仕組み</strong></td>
+<td class="nw">永代供養</td>
+<td class="nw">管理の<strong>仕組み</strong></td>
 <td>承継者がいなくても、墓地や寺院が供養と管理を続ける</td>
 </tr>
 <tr>
-<td>合祀（合葬）</td>
-<td>埋蔵の<strong>方法</strong></td>
+<td class="nw">合祀（合葬）</td>
+<td class="nw">埋蔵の<strong>方法</strong></td>
 <td>他の方の焼骨と一緒に埋蔵する。骨壺から出すので個別には取り出せない</td>
 </tr>
 </tbody>
@@ -298,22 +301,22 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>形</th>
-<th>平均購入額</th>
+<th class="nw">形</th>
+<th class="nw">平均購入額</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>一般墓（墓石を建てる）</td>
-<td>152.0万円</td>
+<td class="nw">152.0万円</td>
 </tr>
 <tr>
-<td>納骨堂</td>
-<td>81.5万円</td>
+<td class="nw">納骨堂</td>
+<td class="nw">81.5万円</td>
 </tr>
 <tr>
-<td>樹木葬</td>
-<td>71.7万円</td>
+<td class="nw">樹木葬</td>
+<td class="nw">71.7万円</td>
 </tr>
 </tbody>
 </table></div>
@@ -325,8 +328,8 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>デメリット</th>
-<th>中身</th>
+<th class="nw">デメリット</th>
+<th class="nw">中身</th>
 </tr>
 </thead>
 <tbody>
@@ -365,17 +368,17 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>項目</th>
-<th>確かめること</th>
+<th class="nw">項目</th>
+<th class="nw">確かめること</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>個別安置の年数</td>
+<td class="nw">個別安置の年数</td>
 <td>何年か。何回忌までか。延長できるか、延長の費用は</td>
 </tr>
 <tr>
-<td>合祀の時期</td>
+<td class="nw">合祀の時期</td>
 <td>個別安置が終わったあと、いつ、どこに合祀されるか</td>
 </tr>
 <tr>
@@ -383,15 +386,15 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <td>できないことが明記されているか（できないのが普通）</td>
 </tr>
 <tr>
-<td>年間管理料</td>
+<td class="nw">年間管理料</td>
 <td>あるか。いつまでか。滞納した場合の扱い</td>
 </tr>
 <tr>
-<td>人数の追加</td>
+<td class="nw">人数の追加</td>
 <td>後から家族を追加できるか。追加の費用</td>
 </tr>
 <tr>
-<td>宗旨宗派の条件</td>
+<td class="nw">宗旨宗派の条件</td>
 <td>宗教不問か、檀家になる条件があるか。法要の形</td>
 </tr>
 </tbody>

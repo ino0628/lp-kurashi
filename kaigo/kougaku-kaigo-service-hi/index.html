@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -268,9 +271,9 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>利用者負担段階</th>
-<th>1か月の上限</th>
-<th>根拠</th>
+<th class="nw">利用者負担段階</th>
+<th class="nw">1か月の上限</th>
+<th class="nw">根拠</th>
 </tr>
 </thead>
 <tbody>
@@ -282,27 +285,27 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <tr>
 <td>課税所得380万円以上690万円未満の65歳以上の人がいる世帯</td>
 <td>世帯93,000円</td>
-<td>同6項</td>
+<td class="nw">同6項</td>
 </tr>
 <tr>
 <td>上の2つ以外で、市町村民税を課税されている人がいる世帯</td>
 <td>世帯44,400円</td>
-<td>同2項</td>
+<td class="nw">同2項</td>
 </tr>
 <tr>
 <td>世帯全員が市町村民税非課税</td>
 <td>世帯24,600円</td>
-<td>同7項</td>
+<td class="nw">同7項</td>
 </tr>
 <tr>
 <td>うち公的年金等の収入金額と、その他の合計所得金額の合計が82万6,500円以下の人、老齢福祉年金を受けている人</td>
 <td>個人15,000円</td>
-<td>同9項</td>
+<td class="nw">同9項</td>
 </tr>
 <tr>
 <td>生活保護を受けている人など</td>
 <td>個人15,000円</td>
-<td>同4項</td>
+<td class="nw">同4項</td>
 </tr>
 </tbody>
 </table></div>
@@ -315,8 +318,8 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>上限に入る</th>
-<th>上限に入らない</th>
+<th class="nw">上限に入る</th>
+<th class="nw">上限に入らない</th>
 </tr>
 </thead>
 <tbody>
@@ -363,33 +366,33 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>所得区分</th>
-<th>年額の上限</th>
+<th class="nw">所得区分</th>
+<th class="nw">年額の上限</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>課税所得690万円以上</td>
-<td>212万円</td>
+<td class="nw">212万円</td>
 </tr>
 <tr>
 <td>課税所得380万円以上690万円未満</td>
-<td>141万円</td>
+<td class="nw">141万円</td>
 </tr>
 <tr>
 <td>課税所得380万円未満（現役並み所得）</td>
-<td>67万円</td>
+<td class="nw">67万円</td>
 </tr>
 <tr>
 <td>一般（上の3つ以外）</td>
-<td>56万円</td>
+<td class="nw">56万円</td>
 </tr>
 <tr>
 <td>市町村民税世帯非課税</td>
-<td>31万円</td>
+<td class="nw">31万円</td>
 </tr>
 <tr>
-<td>所得がない</td>
+<td class="nw">所得がない</td>
 <td>19万円（同じ計算期間に世帯で2人以上が介護保険のサービスを使った場合は31万円）</td>
 </tr>
 </tbody>

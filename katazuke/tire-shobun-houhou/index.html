@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -263,10 +266,10 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>行き先</th>
-<th>費用の目安</th>
-<th>手間</th>
-<th>向いている場合</th>
+<th class="nw">行き先</th>
+<th class="nw">費用の目安</th>
+<th class="nw">手間</th>
+<th class="nw">向いている場合</th>
 </tr>
 </thead>
 <tbody>
@@ -308,51 +311,51 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>種類</th>
-<th>摘要</th>
-<th>1本あたり</th>
+<th class="nw">種類</th>
+<th class="nw">摘要</th>
+<th class="nw">1本あたり</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>乗用車（PC）</td>
+<td class="nw">乗用車（PC）</td>
 <td>普通〜軽四・軽トラ</td>
-<td>330円</td>
+<td class="nw">330円</td>
 </tr>
 <tr>
 <td>乗用車・鉄ホイール付き</td>
-<td>―</td>
-<td>220円</td>
+<td class="nw">―</td>
+<td class="nw">220円</td>
 </tr>
 <tr>
-<td>RV</td>
-<td>オフロード専用</td>
-<td>440円</td>
+<td class="nw">RV</td>
+<td class="nw">オフロード専用</td>
+<td class="nw">440円</td>
 </tr>
 <tr>
 <td>RV・鉄ホイール付き</td>
-<td>―</td>
-<td>275円</td>
+<td class="nw">―</td>
+<td class="nw">275円</td>
 </tr>
 <tr>
 <td>ライトトラック小（LT小）</td>
-<td>〜R16</td>
-<td>660円</td>
+<td class="nw">〜R16</td>
+<td class="nw">660円</td>
 </tr>
 <tr>
 <td>ライトトラック小・鉄ホイール付き</td>
-<td>〜R16</td>
-<td>440円</td>
+<td class="nw">〜R16</td>
+<td class="nw">440円</td>
 </tr>
 <tr>
-<td>二輪（MC）</td>
-<td>―</td>
-<td>165円</td>
+<td class="nw">二輪（MC）</td>
+<td class="nw">―</td>
+<td class="nw">165円</td>
 </tr>
 <tr>
-<td>自転車（BC）</td>
-<td>―</td>
-<td>165円</td>
+<td class="nw">自転車（BC）</td>
+<td class="nw">―</td>
+<td class="nw">165円</td>
 </tr>
 </tbody>
 </table></div>

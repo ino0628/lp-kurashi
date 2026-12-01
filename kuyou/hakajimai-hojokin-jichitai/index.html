@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -267,33 +270,33 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>自治体</th>
-<th>制度</th>
-<th>額</th>
-<th>主な条件</th>
+<th class="nw">自治体</th>
+<th class="nw">制度</th>
+<th class="nw">額</th>
+<th class="nw">主な条件</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>千葉県浦安市</td>
+<td class="nw">千葉県浦安市</td>
 <td>墓所返還者等支援事業（墓石撤去費等助成制度）</td>
 <td>上限150,000円</td>
 <td>浦安市墓地公園の通常墓所（1区画3.0平米）または小型墓所（1区画1.5平米）の使用許可を受けている人。石材店から見積書を取得し、原本を提示</td>
 </tr>
 <tr>
-<td>千葉県浦安市</td>
+<td class="nw">千葉県浦安市</td>
 <td>墓所返還者等支援事業（合祀室改葬等許可制度）</td>
 <td>改葬先の使用料の負担なし。生前予約は1人につき35,000円</td>
 <td>同上。両方の申請ができる</td>
 </tr>
 <tr>
-<td>群馬県太田市</td>
+<td class="nw">群馬県太田市</td>
 <td>八王子山公園墓地墓石撤去費用助成金</td>
 <td>祭祀費用を除く撤去費用として支払った額の総額か200,000円のいずれか低い方</td>
 <td>2019年4月1日以降に返還届を提出し、墓石の撤去が完了した利用者。管理料の滞納がないこと</td>
 </tr>
 <tr>
-<td>千葉県市川市</td>
+<td class="nw">千葉県市川市</td>
 <td>市川市霊園一般墓地返還促進事業</td>
 <td>原状回復費用の助成 75,000円〜440,000円。使用料は2分の1または4分の1を返還</td>
 <td>市川市霊園の一般墓地。申請は霊園管理事務所の窓口のみ。予算額に達したため受付終了</td>

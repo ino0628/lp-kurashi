@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -276,56 +279,56 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>相続人</th>
-<th>全体の遺留分</th>
+<th class="nw">相続人</th>
+<th class="nw">全体の遺留分</th>
 <th>1人あたりの遺留分</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>配偶者だけ</td>
-<td>2分の1</td>
+<td class="nw">配偶者だけ</td>
+<td class="nw">2分の1</td>
 <td>配偶者 2分の1</td>
 </tr>
 <tr>
-<td>子1人だけ</td>
-<td>2分の1</td>
+<td class="nw">子1人だけ</td>
+<td class="nw">2分の1</td>
 <td>子 2分の1</td>
 </tr>
 <tr>
-<td>子2人だけ</td>
-<td>2分の1</td>
+<td class="nw">子2人だけ</td>
+<td class="nw">2分の1</td>
 <td>子 各4分の1</td>
 </tr>
 <tr>
-<td>配偶者と子1人</td>
-<td>2分の1</td>
+<td class="nw">配偶者と子1人</td>
+<td class="nw">2分の1</td>
 <td>配偶者 4分の1・子 4分の1</td>
 </tr>
 <tr>
-<td>配偶者と子2人</td>
-<td>2分の1</td>
+<td class="nw">配偶者と子2人</td>
+<td class="nw">2分の1</td>
 <td>配偶者 4分の1・子 各8分の1</td>
 </tr>
 <tr>
-<td>配偶者と父母</td>
-<td>2分の1</td>
+<td class="nw">配偶者と父母</td>
+<td class="nw">2分の1</td>
 <td>配偶者 3分の1・父母 各12分の1</td>
 </tr>
 <tr>
-<td>父母だけ</td>
-<td>3分の1</td>
+<td class="nw">父母だけ</td>
+<td class="nw">3分の1</td>
 <td>父母 各6分の1</td>
 </tr>
 <tr>
 <td>父か母のどちらか1人だけ</td>
-<td>3分の1</td>
+<td class="nw">3分の1</td>
 <td>その親 3分の1</td>
 </tr>
 <tr>
-<td>兄弟姉妹</td>
-<td>無し</td>
-<td>無し</td>
+<td class="nw">兄弟姉妹</td>
+<td class="nw">無し</td>
+<td class="nw">無し</td>
 </tr>
 </tbody>
 </table></div>

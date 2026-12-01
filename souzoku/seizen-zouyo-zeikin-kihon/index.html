@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -276,50 +279,50 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <thead>
 <tr>
 <th>基礎控除後の課税価格</th>
-<th>税率</th>
-<th>控除額</th>
+<th class="nw">税率</th>
+<th class="nw">控除額</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>200万円以下</td>
-<td>10%</td>
-<td>—</td>
+<td class="nw">200万円以下</td>
+<td class="nw">10%</td>
+<td class="nw">—</td>
 </tr>
 <tr>
-<td>300万円以下</td>
-<td>15%</td>
-<td>10万円</td>
+<td class="nw">300万円以下</td>
+<td class="nw">15%</td>
+<td class="nw">10万円</td>
 </tr>
 <tr>
-<td>400万円以下</td>
-<td>20%</td>
-<td>25万円</td>
+<td class="nw">400万円以下</td>
+<td class="nw">20%</td>
+<td class="nw">25万円</td>
 </tr>
 <tr>
-<td>600万円以下</td>
-<td>30%</td>
-<td>65万円</td>
+<td class="nw">600万円以下</td>
+<td class="nw">30%</td>
+<td class="nw">65万円</td>
 </tr>
 <tr>
 <td>1,000万円以下</td>
-<td>40%</td>
-<td>125万円</td>
+<td class="nw">40%</td>
+<td class="nw">125万円</td>
 </tr>
 <tr>
 <td>1,500万円以下</td>
-<td>45%</td>
-<td>175万円</td>
+<td class="nw">45%</td>
+<td class="nw">175万円</td>
 </tr>
 <tr>
 <td>3,000万円以下</td>
-<td>50%</td>
-<td>250万円</td>
+<td class="nw">50%</td>
+<td class="nw">250万円</td>
 </tr>
 <tr>
 <td>3,000万円超</td>
-<td>55%</td>
-<td>400万円</td>
+<td class="nw">55%</td>
+<td class="nw">400万円</td>
 </tr>
 </tbody>
 </table></div>
@@ -328,50 +331,50 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <thead>
 <tr>
 <th>基礎控除後の課税価格</th>
-<th>税率</th>
-<th>控除額</th>
+<th class="nw">税率</th>
+<th class="nw">控除額</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>200万円以下</td>
-<td>10%</td>
-<td>—</td>
+<td class="nw">200万円以下</td>
+<td class="nw">10%</td>
+<td class="nw">—</td>
 </tr>
 <tr>
-<td>400万円以下</td>
-<td>15%</td>
-<td>10万円</td>
+<td class="nw">400万円以下</td>
+<td class="nw">15%</td>
+<td class="nw">10万円</td>
 </tr>
 <tr>
-<td>600万円以下</td>
-<td>20%</td>
-<td>30万円</td>
+<td class="nw">600万円以下</td>
+<td class="nw">20%</td>
+<td class="nw">30万円</td>
 </tr>
 <tr>
 <td>1,000万円以下</td>
-<td>30%</td>
-<td>90万円</td>
+<td class="nw">30%</td>
+<td class="nw">90万円</td>
 </tr>
 <tr>
 <td>1,500万円以下</td>
-<td>40%</td>
-<td>190万円</td>
+<td class="nw">40%</td>
+<td class="nw">190万円</td>
 </tr>
 <tr>
 <td>3,000万円以下</td>
-<td>45%</td>
-<td>265万円</td>
+<td class="nw">45%</td>
+<td class="nw">265万円</td>
 </tr>
 <tr>
 <td>4,500万円以下</td>
-<td>50%</td>
-<td>415万円</td>
+<td class="nw">50%</td>
+<td class="nw">415万円</td>
 </tr>
 <tr>
 <td>4,500万円超</td>
-<td>55%</td>
-<td>640万円</td>
+<td class="nw">55%</td>
+<td class="nw">640万円</td>
 </tr>
 </tbody>
 </table></div>
@@ -390,7 +393,7 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <thead>
 <tr>
 <th>相続が始まった日</th>
-<th>加算対象期間</th>
+<th class="nw">加算対象期間</th>
 </tr>
 </thead>
 <tbody>
@@ -416,40 +419,40 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>制度</th>
-<th>非課税の枠</th>
-<th>期限</th>
-<th>根拠</th>
+<th class="nw">制度</th>
+<th class="nw">非課税の枠</th>
+<th class="nw">期限</th>
+<th class="nw">根拠</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>暦年課税の基礎控除</td>
-<td>年110万円</td>
-<td>期限なし</td>
+<td class="nw">年110万円</td>
+<td class="nw">期限なし</td>
 <td>租税特別措置法70条の2の4</td>
 </tr>
 <tr>
 <td>相続時精算課税の基礎控除</td>
-<td>年110万円</td>
+<td class="nw">年110万円</td>
 <td>2024年1月1日以後の贈与から</td>
 <td>租税特別措置法70条の3の2</td>
 </tr>
 <tr>
 <td>相続時精算課税の特別控除</td>
 <td>贈与者ごとに累計2,500万円</td>
-<td>期限なし</td>
+<td class="nw">期限なし</td>
 <td>相続税法21条の12</td>
 </tr>
 <tr>
-<td>住宅取得等資金</td>
+<td class="nw">住宅取得等資金</td>
 <td>省エネ等住宅1,000万円／その他の住宅500万円</td>
 <td>2026年12月31日までの贈与</td>
 <td>国税庁No.4508</td>
 </tr>
 <tr>
 <td>教育資金の一括贈与</td>
-<td>1,500万円</td>
+<td class="nw">1,500万円</td>
 <td>2026年3月31日で終了</td>
 <td>国税庁No.4510</td>
 </tr>

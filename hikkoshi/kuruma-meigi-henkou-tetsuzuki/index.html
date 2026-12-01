@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -284,44 +287,44 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <tr>
 <th></th>
 <th>普通車（登録自動車）</th>
-<th>軽自動車</th>
+<th class="nw">軽自動車</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>手続きの名前</td>
-<td>移転登録</td>
+<td class="nw">手続きの名前</td>
+<td class="nw">移転登録</td>
 <td>自動車検査証変更記録申請</td>
 </tr>
 <tr>
-<td>出す先</td>
+<td class="nw">出す先</td>
 <td>使用の本拠の位置を管轄する運輸支局等</td>
 <td>使用の本拠の位置を管轄する軽自動車検査協会の事務所・支所・分室</td>
 </tr>
 <tr>
-<td>期限</td>
+<td class="nw">期限</td>
 <td>15日以内（道路運送車両法13条1項）</td>
 <td>協会の案内に記載なし。車検証の記録事項の変更は15日以内（同法67条1項）</td>
 </tr>
 <tr>
-<td>印鑑登録証明書</td>
+<td class="nw">印鑑登録証明書</td>
 <td>新旧所有者の分（3か月以内）</td>
 <td>挙げられていない（使用者の住所を証する書面）</td>
 </tr>
 <tr>
-<td>譲渡証明書</td>
+<td class="nw">譲渡証明書</td>
 <td>要る（譲渡人が実印）</td>
 <td>挙げられていない</td>
 </tr>
 <tr>
-<td>車庫の手続き</td>
+<td class="nw">車庫の手続き</td>
 <td>使用の本拠が変わり適用地域なら保管場所証明書（国土交通省は「概ね1ヶ月以内」、関東運輸局の相続の書類は40日以内）</td>
 <td>適用地域なら、あとから保管場所届出</td>
 </tr>
 <tr>
-<td>手数料</td>
+<td class="nw">手数料</td>
 <td>窓口700円／OSS 600円</td>
-<td>無料</td>
+<td class="nw">無料</td>
 </tr>
 </tbody>
 </table></div>
@@ -332,36 +335,36 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>手続き</th>
-<th>窓口申請</th>
+<th class="nw">手続き</th>
+<th class="nw">窓口申請</th>
 <th>OSS（電子申請）</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>移転登録（名義変更）</td>
-<td>700円</td>
-<td>600円</td>
+<td class="nw">700円</td>
+<td class="nw">600円</td>
 </tr>
 <tr>
 <td>変更登録（住所変更など）</td>
-<td>500円</td>
-<td>450円</td>
+<td class="nw">500円</td>
+<td class="nw">450円</td>
 </tr>
 <tr>
-<td>新車新規登録</td>
-<td>1,300円</td>
-<td>700円</td>
+<td class="nw">新車新規登録</td>
+<td class="nw">1,300円</td>
+<td class="nw">700円</td>
 </tr>
 <tr>
-<td>一時抹消登録</td>
-<td>500円</td>
-<td>450円</td>
+<td class="nw">一時抹消登録</td>
+<td class="nw">500円</td>
+<td class="nw">450円</td>
 </tr>
 <tr>
-<td><a class="il" href="https://kurashi-annai.com/hikkoshi/haisha-tetsuzuki-hiyou/">永久抹消</a>登録</td>
-<td>無料</td>
-<td>無料</td>
+<td class="nw"><a class="il" href="https://kurashi-annai.com/hikkoshi/haisha-tetsuzuki-hiyou/">永久抹消</a>登録</td>
+<td class="nw">無料</td>
+<td class="nw">無料</td>
 </tr>
 </tbody>
 </table></div>

@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -274,8 +277,8 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>品目</th>
-<th>手数料</th>
+<th class="nw">品目</th>
+<th class="nw">手数料</th>
 </tr>
 </thead>
 <tbody>
@@ -332,7 +335,7 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <td>収集 300円（B券1枚）／持込 無料</td>
 </tr>
 <tr>
-<td>ベビーカー</td>
+<td class="nw">ベビーカー</td>
 <td>収集 300円（B券1枚）／持込 無料</td>
 </tr>
 </tbody>
@@ -357,8 +360,8 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>出せない物</th>
-<th>行き先</th>
+<th class="nw">出せない物</th>
+<th class="nw">行き先</th>
 </tr>
 </thead>
 <tbody>
@@ -367,7 +370,7 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <td>家電小売店に引取りを依頼。引越し等で小売店に渡せない時は家電リサイクル受付センター（電話：0570-087200・月曜日から金曜日の午前9時から午後5時まで／インターネットは24時間）。指定引取場所へ直接持ち込みも可</td>
 </tr>
 <tr>
-<td>パソコン</td>
+<td class="nw">パソコン</td>
 <td>メーカーなどが回収・リサイクル。区と協定を結んだリネットジャパンリサイクル（株）の宅配回収（パソコン本体を含めば1箱分の回収料金が無料）、各パソコンメーカー、パソコン3R推進協会</td>
 </tr>
 <tr>

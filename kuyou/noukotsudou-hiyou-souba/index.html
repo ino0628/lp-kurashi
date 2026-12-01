@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -282,29 +285,29 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>種類</th>
-<th>費用の公表例</th>
-<th>特徴</th>
+<th class="nw">種類</th>
+<th class="nw">費用の公表例</th>
+<th class="nw">特徴</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>ロッカー式</td>
+<td class="nw">ロッカー式</td>
 <td>公営の公表額は上の節のとおり</td>
 <td>同じ大きさの扉が並び、その前で手を合わせる。参拝の場所を専有しないぶん安い</td>
 </tr>
 <tr>
-<td><a class="il" href="https://kurashi-annai.com/kuyou/butsudan-shobun-houhou-hiyou/">仏壇</a>式</td>
+<td class="nw"><a class="il" href="https://kurashi-annai.com/kuyou/butsudan-shobun-houhou-hiyou/">仏壇</a>式</td>
 <td>見学のときに価格表で確認</td>
 <td>上段が仏壇、下段が納骨室。位牌や写真を置ける</td>
 </tr>
 <tr>
-<td>自動搬送式</td>
+<td class="nw">自動搬送式</td>
 <td>38万〜120万円（向島たから陵苑・本駒込陵苑の公表価格）</td>
 <td>参拝ブースに遺骨が機械で運ばれてくる。1つの厨子に8体まで納められる形がある</td>
 </tr>
 <tr>
-<td>位牌式</td>
+<td class="nw">位牌式</td>
 <td>見学のときに価格表で確認</td>
 <td>位牌を並べて供養し、遺骨は別にまとめて保管する</td>
 </tr>

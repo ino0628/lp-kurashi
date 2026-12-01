@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -264,40 +267,40 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>症状</th>
-<th>まず疑う所</th>
-<th>自分でできる事</th>
-<th>直らなければ</th>
+<th class="nw">症状</th>
+<th class="nw">まず疑う所</th>
+<th class="nw">自分でできる事</th>
+<th class="nw">直らなければ</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>水もお湯も出ない</td>
-<td>凍結・断水</td>
+<td class="nw">凍結・断水</td>
 <td>冷え込んだ朝なら次の章の解かし方。地域の断水の知らせを見る</td>
 <td>水道局・メーカー</td>
 </tr>
 <tr>
 <td>水は出るが、どの蛇口もお湯にならない</td>
-<td>ガスの供給</td>
+<td class="nw">ガスの供給</td>
 <td>コンロが点くか見る。点かなければマイコンメーターの復帰</td>
-<td>ガス会社</td>
+<td class="nw">ガス会社</td>
 </tr>
 <tr>
 <td>コンロは点くのにお湯にならない</td>
-<td>給湯器</td>
+<td class="nw">給湯器</td>
 <td>水抜き栓のお手入れ（ノーリツ）</td>
-<td>メーカーの修理</td>
+<td class="nw">メーカーの修理</td>
 </tr>
 <tr>
 <td>1か所だけお湯が出ない</td>
-<td>その蛇口</td>
+<td class="nw">その蛇口</td>
 <td>メーカーの FAQ「１か所からだけお湯がでない」の手順</td>
-<td>蛇口の修理</td>
+<td class="nw">蛇口の修理</td>
 </tr>
 <tr>
 <td>台風・大雨の後に111などが出る</td>
-<td>機器の中の湿気</td>
+<td class="nw">機器の中の湿気</td>
 <td>使うのを控え、雨がやんでしばらく待つ</td>
 <td>販売店かメーカー</td>
 </tr>
@@ -310,19 +313,19 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>項目</th>
+<th class="nw">項目</th>
 <th>水道管（給水管）</th>
 <th>給湯器と給湯配管</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>凍る目安</td>
+<td class="nw">凍る目安</td>
 <td>気温−4℃以下。風が当たる所や日陰はそれより高くても凍る（東京都水道局）</td>
 <td>機器のまわりが約3℃以下で凍結予防のヒーターと自動ポンプ運転が働く。−15℃以下の日や風のある日はそれだけでは防げない（リンナイ）</td>
 </tr>
 <tr>
-<td>解かし方</td>
+<td class="nw">解かし方</td>
 <td>自然に解けるのを待つか、タオルをかけて約40℃のぬるま湯をゆっくりかける（東京都水道局）</td>
 <td>リモコンを切り、コンセントは抜かずに自然に解けるのを待つ。解けたら漏れが無いか見てから使う（リンナイ）</td>
 </tr>
@@ -332,7 +335,7 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <td>給湯配管にお湯をかける。配管やバルブの破損につながる（リンナイ）</td>
 </tr>
 <tr>
-<td>壊れたら</td>
+<td class="nw">壊れたら</td>
 <td>メーターボックスのバルブを閉め、指定給水装置工事事業者へ。見積は複数から（東京都水道局）</td>
 <td>凍結による破損は保証期間内でも有料修理（リンナイ）</td>
 </tr>
@@ -349,29 +352,29 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>窓口</th>
-<th>出張料・基本料</th>
+<th class="nw">窓口</th>
+<th class="nw">出張料・基本料</th>
 <th>修理しなかった時</th>
-<th>料金の例・割増</th>
+<th class="nw">料金の例・割増</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>ノーリツ</td>
+<td class="nw">ノーリツ</td>
 <td>出張料の上限3,300円＋技術料＋部品代</td>
 <td>出張料＋故障診断料</td>
 <td>点火不良（エラー11）は15,000〜50,000円程度（出張費と診断料込み）。休日・時間外の指定は3割増</td>
 </tr>
 <tr>
-<td>パロマ</td>
+<td class="nw">パロマ</td>
 <td>出張料4,400円（40kmまで）〜6,600円（80km以上）＋技術料4,840円〜＋部品代</td>
 <td>40kmまでで9,240円</td>
 <td>夜間と日・祝日は出張料・技術料とも5割増</td>
 </tr>
 <tr>
-<td>東京ガス</td>
+<td class="nw">東京ガス</td>
 <td>修理基本料6,600円（出張料・故障診断料・ガス漏えい検査込み）</td>
-<td>6,600円</td>
+<td class="nw">6,600円</td>
 <td>軽い修理は1万円以内で収まることも多い（2023年度、同社グループ調べ・税込かは記載なし）</td>
 </tr>
 </tbody>
@@ -384,21 +387,21 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>頼み先</th>
-<th>向く場面</th>
-<th>料金の出方</th>
-<th>伝える事</th>
+<th class="nw">頼み先</th>
+<th class="nw">向く場面</th>
+<th class="nw">料金の出方</th>
+<th class="nw">伝える事</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>メーカーの修理窓口</td>
 <td>10年未満で直したい</td>
-<td>前の章の表</td>
+<td class="nw">前の章の表</td>
 <td>製品名か製造番号・購入日・症状・リモコンの番号</td>
 </tr>
 <tr>
-<td>ガス会社</td>
+<td class="nw">ガス会社</td>
 <td>その会社の機器、ガスが来ない</td>
 <td>東京ガスは修理基本料6,600円</td>
 <td>症状・ガスメーターの表示</td>
@@ -412,11 +415,11 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <tr>
 <td>エコキュートの交換業者</td>
 <td>電気の給湯器を替える</td>
-<td>現地で見積 <!-- AFF:cools --></td>
+<td class="nw">現地で見積 <!-- AFF:cools --></td>
 <td>タンクの容量と設置場所</td>
 </tr>
 <tr>
-<td>管理会社・家主</td>
+<td class="nw">管理会社・家主</td>
 <td>賃貸に住んでいる</td>
 <td>原則は貸主の負担</td>
 <td>症状・いつから使えないか</td>

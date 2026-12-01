@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -267,42 +270,42 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>出し方</th>
-<th>料金</th>
-<th>手間</th>
-<th>データ消去</th>
+<th class="nw">出し方</th>
+<th class="nw">料金</th>
+<th class="nw">手間</th>
+<th class="nw">データ消去</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>メーカー回収（PCリサイクルマークあり）</td>
-<td>無料</td>
+<td class="nw">無料</td>
 <td>申し込み→伝票が届く→梱包→郵便局か戸口集荷</td>
-<td>自分で</td>
+<td class="nw">自分で</td>
 </tr>
 <tr>
 <td>メーカー回収（マークなし）</td>
 <td>メーカーが決める回収再資源化料金</td>
 <td>上と同じ＋料金の支払い</td>
-<td>自分で</td>
+<td class="nw">自分で</td>
 </tr>
 <tr>
 <td>パソコン3R推進協会（回収するメーカーが無い）</td>
 <td>税込1台4,400円／ブラウン管系5,500円</td>
 <td>申し込み→払込→伝票→梱包→郵便局</td>
-<td>自分で</td>
+<td class="nw">自分で</td>
 </tr>
 <tr>
 <td>自治体の小型家電回収ボックス</td>
 <td>無料（横浜市の例）</td>
 <td>箱に入れるだけ。長さ30cm未満</td>
-<td>自分で</td>
+<td class="nw">自分で</td>
 </tr>
 <tr>
 <td>国の認定事業者による回収</td>
-<td>事業者による</td>
+<td class="nw">事業者による</td>
 <td>箱に詰めて集荷を頼む</td>
-<td>事業者による</td>
+<td class="nw">事業者による</td>
 </tr>
 </tbody>
 </table></div>

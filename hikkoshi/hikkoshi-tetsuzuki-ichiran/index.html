@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -277,10 +280,10 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>いつ</th>
-<th>すること</th>
-<th>窓口</th>
-<th>持ち物・根拠</th>
+<th class="nw">いつ</th>
+<th class="nw">すること</th>
+<th class="nw">窓口</th>
+<th class="nw">持ち物・根拠</th>
 </tr>
 </thead>
 <tbody>
@@ -291,61 +294,61 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <td>あらかじめ届け出る（住民基本台帳法24条）。マイナポータルは引越し予定日の30日前から（横浜市）</td>
 </tr>
 <tr>
-<td>2〜4週間前</td>
+<td class="nw">2〜4週間前</td>
 <td>インターネット（光回線）の移転・新規</td>
-<td>回線の会社</td>
+<td class="nw">回線の会社</td>
 <td>開通まで2〜4週間ほど（NTT西日本の例）</td>
 </tr>
 <tr>
-<td>1週間前まで</td>
+<td class="nw">1週間前まで</td>
 <td>電気・ガス・水道の停止と開始</td>
-<td>各社</td>
+<td class="nw">各社</td>
 <td>東京ガスは約1週間前、東京都水道局は3〜4日前までを案内。詳しくは<a href="https://kurashi-annai.com/hikkoshi/hikkoshi-denki-gas-suido/">引っ越しの電気・ガス・水道の手続き</a></td>
 </tr>
 <tr>
-<td>引っ越し前</td>
+<td class="nw">引っ越し前</td>
 <td>前の学校で在学証明書・教科用図書給与証明書をもらう</td>
-<td>通っている学校</td>
+<td class="nw">通っている学校</td>
 <td>転入学通知書と合わせて新しい学校へ（名古屋市の例）</td>
 </tr>
 <tr>
-<td>前後どちらでも</td>
-<td>郵便の転居届</td>
+<td class="nw">前後どちらでも</td>
+<td class="nw">郵便の転居届</td>
 <td>郵便局・ポスト・e転居</td>
 <td>無料。届出日から1年間転送（日本郵便）</td>
 </tr>
 <tr>
-<td>14日以内</td>
-<td>転入届・転居届</td>
+<td class="nw">14日以内</td>
+<td class="nw">転入届・転居届</td>
 <td>新住所の市区町村</td>
 <td>住民基本台帳法22条・23条</td>
 </tr>
 <tr>
-<td>14日以内</td>
+<td class="nw">14日以内</td>
 <td>マイナンバーカードの記載事項変更</td>
-<td>同じ窓口</td>
+<td class="nw">同じ窓口</td>
 <td>マイナンバーカード総合サイト</td>
 </tr>
 <tr>
-<td>14日以内</td>
+<td class="nw">14日以内</td>
 <td>国民健康保険・介護保険の届出</td>
-<td>同じ窓口</td>
+<td class="nw">同じ窓口</td>
 <td>介護は前の市区町村の受給資格証明書（名古屋市の例）</td>
 </tr>
 <tr>
-<td>15日以内</td>
+<td class="nw">15日以内</td>
 <td>児童手当の認定請求</td>
 <td>新住所の市区町村</td>
 <td>転入した日の翌日から15日以内（こども家庭庁）</td>
 </tr>
 <tr>
-<td>15日以内</td>
+<td class="nw">15日以内</td>
 <td>車検証の住所変更</td>
-<td>運輸支局</td>
+<td class="nw">運輸支局</td>
 <td>道路運送車両法12条1項</td>
 </tr>
 <tr>
-<td>速やかに</td>
+<td class="nw">速やかに</td>
 <td>運転免許証の記載事項変更</td>
 <td>警察署・免許センター</td>
 <td>道路交通法94条1項。手数料は無料（警視庁）</td>

@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -274,66 +277,66 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>品目</th>
-<th>手数料</th>
+<th class="nw">品目</th>
+<th class="nw">手数料</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>布団（敷布団・掛布団など）（羽毛布団・長座布団含む）</td>
-<td>400円</td>
+<td class="nw">400円</td>
 </tr>
 <tr>
 <td>ソファー（一人用）</td>
-<td>900円</td>
+<td class="nw">900円</td>
 </tr>
 <tr>
 <td>ソファー（二人～三人用）</td>
-<td>1,800円</td>
+<td class="nw">1,800円</td>
 </tr>
 <tr>
 <td>ベッド（ベッドマットを除く）シングルベッド（ロフト型含む）</td>
-<td>1,300円</td>
+<td class="nw">1,300円</td>
 </tr>
 <tr>
 <td><a class="il" href="https://kurashi-annai.com/katazuke/mattress-sofa-futon-shobun/">マットレス</a>（ベッド用）・ベッドマット（シングル・脚付ベッド含む）</td>
-<td>1,300円</td>
+<td class="nw">1,300円</td>
 </tr>
 <tr>
 <td>自転車（16インチ超）（チャイルドシートは別申込）</td>
-<td>900円</td>
+<td class="nw">900円</td>
 </tr>
 <tr>
 <td>箱物家具（高さと幅の合計が135ｃｍ以下）</td>
-<td>400円</td>
+<td class="nw">400円</td>
 </tr>
 <tr>
 <td>箱物家具（高さと幅の合計が180ｃｍ以下）</td>
-<td>900円</td>
+<td class="nw">900円</td>
 </tr>
 <tr>
 <td>机（両そで机以外）</td>
-<td>1,300円</td>
+<td class="nw">1,300円</td>
 </tr>
 <tr>
 <td>いす（オットマン、スツール、ベビーチェアー含む）（ソファーは除く）</td>
-<td>400円</td>
+<td class="nw">400円</td>
 </tr>
 <tr>
 <td>敷物・ホットカーペット（1畳を超えるもの）</td>
-<td>900円</td>
+<td class="nw">900円</td>
 </tr>
 <tr>
-<td>電子レンジ</td>
-<td>400円</td>
+<td class="nw">電子レンジ</td>
+<td class="nw">400円</td>
 </tr>
 <tr>
-<td>扇風機</td>
-<td>400円</td>
+<td class="nw">扇風機</td>
+<td class="nw">400円</td>
 </tr>
 <tr>
 <td>ベビーカー・乳母車</td>
-<td>400円</td>
+<td class="nw">400円</td>
 </tr>
 </tbody>
 </table></div>
@@ -352,8 +355,8 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>出せない物</th>
-<th>行き先</th>
+<th class="nw">出せない物</th>
+<th class="nw">行き先</th>
 </tr>
 </thead>
 <tbody>
@@ -362,7 +365,7 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <td>買い換えをする小売店・製品を購入した小売店／家電リサイクル受付センター（電話：0570‐087200・午前9時から午後5時、日曜日・年末年始は除く）／指定引取場所へ自分で持ち込み（西濃運輸株式会社 江東指定引取場所、上昇運輸株式会社、岡山県貨物運送株式会社 江戸川事業所）</td>
 </tr>
 <tr>
-<td>家庭用パソコン</td>
+<td class="nw">家庭用パソコン</td>
 <td>区と協定を結んだリネットジャパンリサイクル株式会社の宅配便回収（パソコン本体を含む1箱分は無料）またはパソコンメーカーの回収。自作・メーカーが無い場合はパソコン3R推進協会（電話：03-5282-7685）</td>
 </tr>
 <tr>

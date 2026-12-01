@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -263,21 +266,21 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>項目</th>
-<th>内容</th>
+<th class="nw">項目</th>
+<th class="nw">内容</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>いつから</td>
+<td class="nw">いつから</td>
 <td>2023年（令和5年）10月1日に着工する工事から</td>
 </tr>
 <tr>
-<td>誰が調べるか</td>
+<td class="nw">誰が調べるか</td>
 <td>建築物石綿含有建材調査者、または令和5年9月30日以前に日本アスベスト調査診断協会に登録され、調査を行う時点でも登録が続いている者</td>
 </tr>
 <tr>
-<td>調べる範囲</td>
+<td class="nw">調べる範囲</td>
 <td>原則、規模の大小にかかわらず、解体・改修に係る部分のすべての材料</td>
 </tr>
 <tr>
@@ -285,11 +288,11 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <td>解体は解体部分の延べ床面積80㎡以上、改修は請負金額100万円以上</td>
 </tr>
 <tr>
-<td>報告する人</td>
+<td class="nw">報告する人</td>
 <td>元請事業者が、所轄の労働基準監督署と都道府県知事（自治体）へ、同じ電子システムで報告</td>
 </tr>
 <tr>
-<td>記録</td>
+<td class="nw">記録</td>
 <td>事前調査の結果の記録を作成し、3年間保存</td>
 </tr>
 </tbody>

@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -263,47 +266,47 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>何を</th>
-<th>申し込む先</th>
-<th>いつまでに</th>
-<th>立ち会い</th>
-<th>旧居の停止</th>
+<th class="nw">何を</th>
+<th class="nw">申し込む先</th>
+<th class="nw">いつまでに</th>
+<th class="nw">立ち会い</th>
+<th class="nw">旧居の停止</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>電気</td>
+<td class="nw">電気</td>
 <td>新居で使う電力会社</td>
 <td>約1週間前（東京ガスのすすめ）</td>
-<td>不要</td>
+<td class="nw">不要</td>
 <td>今の電力会社へ。同じ会社なら開始と同時に</td>
 </tr>
 <tr>
-<td>ガス</td>
+<td class="nw">ガス</td>
 <td>都市ガスはガス会社、LPガスは販売事業者</td>
 <td>約1週間前（東京ガス）</td>
 <td>開栓は必要。管理人や大家でも可</td>
 <td>原則不要。メーターまで入れない建物は必要</td>
 </tr>
 <tr>
-<td>水道</td>
-<td>新居の水道局</td>
+<td class="nw">水道</td>
+<td class="nw">新居の水道局</td>
 <td>3〜4日前（東京都水道局・水戸市）</td>
 <td>中止の精算は不要（水戸市の例）</td>
 <td>届けがないと基本料金がかかる</td>
 </tr>
 <tr>
-<td>インターネット</td>
+<td class="nw">インターネット</td>
 <td>今の回線会社（移転）か新しい会社</td>
 <td>開通まで2〜4週間ほど（NTT西日本の例）</td>
 <td>工事日を調整して訪問</td>
 <td>エリア外へ出るなら解約</td>
 </tr>
 <tr>
-<td>郵便の転送</td>
+<td class="nw">郵便の転送</td>
 <td>郵便局・ポスト・e転居</td>
 <td>登録まで3〜7営業日</td>
-<td>不要</td>
+<td class="nw">不要</td>
 <td>旧住所あてを1年間、無料で転送</td>
 </tr>
 </tbody>

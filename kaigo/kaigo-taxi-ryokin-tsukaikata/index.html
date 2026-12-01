@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -274,29 +277,29 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 </thead>
 <tbody>
 <tr>
-<td>使える人</td>
+<td class="nw">使える人</td>
 <td>要介護1〜5で、ケアプランに位置づけられている人</td>
 <td>要介護・要支援認定のある人、身体障害者手帳のある人、単独での移動が困難な人と、その付添人</td>
 </tr>
 <tr>
-<td>運賃</td>
+<td class="nw">運賃</td>
 <td>全額自己負担（介護報酬では評価しない）</td>
-<td>全額自己負担</td>
+<td class="nw">全額自己負担</td>
 </tr>
 <tr>
-<td>介助の代金</td>
+<td class="nw">介助の代金</td>
 <td>1回（片道）97単位。1割なら97円</td>
 <td>事業者の介助料。全額自己負担</td>
 </tr>
 <tr>
-<td>外出の目的</td>
+<td class="nw">外出の目的</td>
 <td>日常生活上・社会生活上必要な行為に伴う外出に限る</td>
 <td>事業者の決めごとによる</td>
 </tr>
 <tr>
-<td>手配の順番</td>
+<td class="nw">手配の順番</td>
 <td>ケアマネジャー、そのあと訪問介護事業所</td>
-<td>事業者へ直接</td>
+<td class="nw">事業者へ直接</td>
 </tr>
 </tbody>
 </table></div>
@@ -307,60 +310,60 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>何の代金</th>
+<th class="nw">何の代金</th>
 <th>つくば介護タクシー（普通車）</th>
-<th>ロコアクシュ</th>
+<th class="nw">ロコアクシュ</th>
 <th>フクタク（保険外）</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>初乗り（2km）</td>
-<td>740円</td>
-<td>680円</td>
-<td>680円</td>
+<td class="nw">740円</td>
+<td class="nw">680円</td>
+<td class="nw">680円</td>
 </tr>
 <tr>
-<td>距離の加算</td>
+<td class="nw">距離の加算</td>
 <td>277mごとに90円</td>
 <td>301mごとに90円</td>
 <td>301mごとに90円</td>
 </tr>
 <tr>
 <td>時間制（30分まで）</td>
-<td>3,050円</td>
-<td>2,800円</td>
-<td>2,800円</td>
+<td class="nw">3,050円</td>
+<td class="nw">2,800円</td>
+<td class="nw">2,800円</td>
 </tr>
 <tr>
-<td>乗り降りの介助</td>
+<td class="nw">乗り降りの介助</td>
 <td>片道1,000円</td>
-<td>1,100円</td>
-<td>1,100円</td>
+<td class="nw">1,100円</td>
+<td class="nw">1,100円</td>
 </tr>
 <tr>
-<td>そのほかの介助</td>
+<td class="nw">そのほかの介助</td>
 <td>15分ごと1,000円</td>
 <td>15分まで1,000円</td>
 <td>15分まで1,000円</td>
 </tr>
 <tr>
-<td>標準の車いす</td>
-<td>無料</td>
-<td>500円</td>
-<td>記載なし</td>
+<td class="nw">標準の車いす</td>
+<td class="nw">無料</td>
+<td class="nw">500円</td>
+<td class="nw">記載なし</td>
 </tr>
 <tr>
 <td>リクライニング車いす</td>
-<td>1,000円</td>
-<td>記載なし</td>
-<td>記載なし</td>
+<td class="nw">1,000円</td>
+<td class="nw">記載なし</td>
+<td class="nw">記載なし</td>
 </tr>
 <tr>
-<td>ストレッチャー</td>
-<td>2,000円</td>
-<td>準備中</td>
-<td>記載なし</td>
+<td class="nw">ストレッチャー</td>
+<td class="nw">2,000円</td>
+<td class="nw">準備中</td>
+<td class="nw">記載なし</td>
 </tr>
 </tbody>
 </table></div>

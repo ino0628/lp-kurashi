@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -264,69 +267,69 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>タイプ</th>
-<th>商品</th>
-<th>本体・便座</th>
+<th class="nw">タイプ</th>
+<th class="nw">商品</th>
+<th class="nw">本体・便座</th>
 <th>工事費込みの合計</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>組み合わせ便器</td>
+<td class="nw">組み合わせ便器</td>
 <td>TOTO ピュアレストQR＋ウォシュレットSS1</td>
 <td>53,944円＋52,800円</td>
 <td>147,544円</td>
 </tr>
 <tr>
-<td>組み合わせ便器</td>
+<td class="nw">組み合わせ便器</td>
 <td>LIXIL アメージュ＋シャワートイレKB31A</td>
 <td>59,147円＋49,849円</td>
 <td>149,796円</td>
 </tr>
 <tr>
-<td>組み合わせ便器</td>
+<td class="nw">組み合わせ便器</td>
 <td>TOTO ピュアレストQR＋アプリコットF1</td>
 <td>53,944円＋94,336円</td>
 <td>189,080円</td>
 </tr>
 <tr>
-<td>一体型</td>
+<td class="nw">一体型</td>
 <td>LIXIL アメージュシャワートイレZ4</td>
 <td>138,732円</td>
 <td>179,532円</td>
 </tr>
 <tr>
-<td>一体型</td>
+<td class="nw">一体型</td>
 <td>LIXIL プレアスLS 4グレード</td>
 <td>158,833円</td>
 <td>199,633円</td>
 </tr>
 <tr>
-<td>タンクレス</td>
+<td class="nw">タンクレス</td>
 <td>Panasonic NewアラウーノV＋専用トワレS3K</td>
 <td>108,405円</td>
 <td>149,205円</td>
 </tr>
 <tr>
-<td>タンクレス</td>
+<td class="nw">タンクレス</td>
 <td>Panasonic アラウーノS160 タイプ1K</td>
 <td>148,148円</td>
 <td>188,948円</td>
 </tr>
 <tr>
-<td>タンクレス</td>
+<td class="nw">タンクレス</td>
 <td>LIXIL サティスS5</td>
 <td>231,044円</td>
 <td>271,844円</td>
 </tr>
 <tr>
-<td>タンクレス</td>
+<td class="nw">タンクレス</td>
 <td>Panasonic アラウーノL150 タイプ0</td>
 <td>255,838円</td>
 <td>296,638円</td>
 </tr>
 <tr>
-<td>タンクレス</td>
+<td class="nw">タンクレス</td>
 <td>TOTO ネオレストAS1</td>
 <td>281,820円</td>
 <td>322,620円</td>
@@ -342,8 +345,8 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>追加する工事</th>
-<th>金額（税込）</th>
+<th class="nw">追加する工事</th>
+<th class="nw">金額（税込）</th>
 </tr>
 </thead>
 <tbody>
@@ -361,11 +364,11 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 </tr>
 <tr>
 <td>エレベーターなしの3階以上</td>
-<td>6,600円</td>
+<td class="nw">6,600円</td>
 </tr>
 <tr>
 <td>既設がシステムトイレの場合の解体費</td>
-<td>11,000円</td>
+<td class="nw">11,000円</td>
 </tr>
 </tbody>
 </table></div>
@@ -376,8 +379,8 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>対象</th>
-<th>補助額</th>
+<th class="nw">対象</th>
+<th class="nw">補助額</th>
 </tr>
 </thead>
 <tbody>
@@ -390,11 +393,11 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <td>31,500円／箇所</td>
 </tr>
 <tr>
-<td>節湯水栓</td>
+<td class="nw">節湯水栓</td>
 <td>9,000円／箇所</td>
 </tr>
 <tr>
-<td>高断熱浴槽</td>
+<td class="nw">高断熱浴槽</td>
 <td>48,000円／戸</td>
 </tr>
 </tbody>

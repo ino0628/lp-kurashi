@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -263,29 +266,29 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>段階</th>
-<th>誰が</th>
-<th>いつ</th>
-<th>何を</th>
+<th class="nw">段階</th>
+<th class="nw">誰が</th>
+<th class="nw">いつ</th>
+<th class="nw">何を</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>① 業者探し・見積</td>
-<td>あなた</td>
+<td class="nw">あなた</td>
 <td>完了希望の約2か月前から</td>
 <td>明細つきの見積を最大3社で比べる</td>
 </tr>
 <tr>
 <td>② 契約</td>
-<td>あなた・業者</td>
+<td class="nw">あなた・業者</td>
 <td>補助金の交付決定のあと</td>
 <td>解体費と再資源化等の費用を分けて明記</td>
 </tr>
 <tr>
 <td>③ 石綿の事前調査</td>
 <td>業者（有資格者）</td>
-<td>契約後・着工前</td>
+<td class="nw">契約後・着工前</td>
 <td>2023年10月1日着工分から、原則として規模を問わず必要</td>
 </tr>
 <tr>
@@ -296,20 +299,20 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 </tr>
 <tr>
 <td>⑤ ライフラインの停止</td>
-<td>あなた</td>
-<td>着工前</td>
+<td class="nw">あなた</td>
+<td class="nw">着工前</td>
 <td>電気・ガス・電話・ネットは契約会社へ。水道は止める日を業者と相談</td>
 </tr>
 <tr>
 <td>⑥ 近隣への説明</td>
 <td>業者または あなた</td>
-<td>着工前</td>
+<td class="nw">着工前</td>
 <td>法律の義務はなく、自治体の要綱がある場合はその期限で</td>
 </tr>
 <tr>
 <td>⑦ 工事</td>
-<td>業者</td>
-<td>—</td>
+<td class="nw">業者</td>
+<td class="nw">—</td>
 <td>足場・養生 → 内装と<a class="il" href="https://kurashi-annai.com/ie/zanchibutsu-nokotta-mama-kaitai/">残置物</a>の撤去 → 本体 → 基礎・外構 → 整地。木造30坪で8日〜2週間（業者サイトの目安）</td>
 </tr>
 <tr>

@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -270,29 +273,29 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 </thead>
 <tbody>
 <tr>
-<td>家財</td>
+<td class="nw">家財</td>
 <td>残ったままで可（家財ごと引き取る会社が多い）</td>
 <td>片付けが前提（買主が内見するため）</td>
 </tr>
 <tr>
-<td>片付け費用</td>
+<td class="nw">片付け費用</td>
 <td>原則かからない（処分費は買取額に反映）</td>
 <td>先に払う（一軒家で50万〜100万円以上）</td>
 </tr>
 <tr>
-<td>仲介手数料</td>
-<td>かからない</td>
+<td class="nw">仲介手数料</td>
+<td class="nw">かからない</td>
 <td>上限は売買価格の3%＋6万円＋税（400万円超の場合。800万円以下の物件は最大33万円・税込）</td>
 </tr>
 <tr>
-<td>期間</td>
+<td class="nw">期間</td>
 <td>最短数日〜数週間（会社による）</td>
-<td>数か月〜</td>
+<td class="nw">数か月〜</td>
 </tr>
 <tr>
-<td>価格</td>
-<td>仲介より下がる</td>
-<td>高くなりやすい</td>
+<td class="nw">価格</td>
+<td class="nw">仲介より下がる</td>
+<td class="nw">高くなりやすい</td>
 </tr>
 </tbody>
 </table></div>
@@ -303,26 +306,26 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>間取り</th>
-<th>費用の目安</th>
-<th>作業人数・時間</th>
+<th class="nw">間取り</th>
+<th class="nw">費用の目安</th>
+<th class="nw">作業人数・時間</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>1R・1K</td>
+<td class="nw">1R・1K</td>
 <td>10万〜15万円</td>
 <td>1〜2名・数時間〜半日</td>
 </tr>
 <tr>
-<td>1DK・2K</td>
+<td class="nw">1DK・2K</td>
 <td>15万〜30万円</td>
 <td>2〜4名・半日〜1日</td>
 </tr>
 <tr>
 <td>1LDK・2DK・3K</td>
 <td>30万〜50万円</td>
-<td>3〜5名・1日</td>
+<td class="nw">3〜5名・1日</td>
 </tr>
 <tr>
 <td>2LDK・3DK・3LDK以上</td>

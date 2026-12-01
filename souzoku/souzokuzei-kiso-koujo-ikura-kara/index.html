@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -268,26 +271,26 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>法定相続人の数</th>
-<th>基礎控除額</th>
+<th class="nw">法定相続人の数</th>
+<th class="nw">基礎控除額</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>1人</td>
-<td>3,600万円</td>
+<td class="nw">1人</td>
+<td class="nw">3,600万円</td>
 </tr>
 <tr>
-<td>2人</td>
-<td>4,200万円</td>
+<td class="nw">2人</td>
+<td class="nw">4,200万円</td>
 </tr>
 <tr>
-<td>3人</td>
-<td>4,800万円</td>
+<td class="nw">3人</td>
+<td class="nw">4,800万円</td>
 </tr>
 <tr>
-<td>4人</td>
-<td>5,400万円</td>
+<td class="nw">4人</td>
+<td class="nw">5,400万円</td>
 </tr>
 </tbody>
 </table></div>
@@ -334,50 +337,50 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <thead>
 <tr>
 <th>法定相続分に応ずる取得金額</th>
-<th>税率</th>
-<th>控除額</th>
+<th class="nw">税率</th>
+<th class="nw">控除額</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1,000万円以下</td>
-<td>10%</td>
-<td>—</td>
+<td class="nw">10%</td>
+<td class="nw">—</td>
 </tr>
 <tr>
 <td>1,000万円超 3,000万円以下</td>
-<td>15%</td>
-<td>50万円</td>
+<td class="nw">15%</td>
+<td class="nw">50万円</td>
 </tr>
 <tr>
 <td>3,000万円超 5,000万円以下</td>
-<td>20%</td>
-<td>200万円</td>
+<td class="nw">20%</td>
+<td class="nw">200万円</td>
 </tr>
 <tr>
 <td>5,000万円超 1億円以下</td>
-<td>30%</td>
-<td>700万円</td>
+<td class="nw">30%</td>
+<td class="nw">700万円</td>
 </tr>
 <tr>
 <td>1億円超 2億円以下</td>
-<td>40%</td>
-<td>1,700万円</td>
+<td class="nw">40%</td>
+<td class="nw">1,700万円</td>
 </tr>
 <tr>
 <td>2億円超 3億円以下</td>
-<td>45%</td>
-<td>2,700万円</td>
+<td class="nw">45%</td>
+<td class="nw">2,700万円</td>
 </tr>
 <tr>
 <td>3億円超 6億円以下</td>
-<td>50%</td>
-<td>4,200万円</td>
+<td class="nw">50%</td>
+<td class="nw">4,200万円</td>
 </tr>
 <tr>
-<td>6億円超</td>
-<td>55%</td>
-<td>7,200万円</td>
+<td class="nw">6億円超</td>
+<td class="nw">55%</td>
+<td class="nw">7,200万円</td>
 </tr>
 </tbody>
 </table></div>

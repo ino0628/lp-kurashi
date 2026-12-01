@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -264,173 +267,173 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <thead>
 <tr>
 <th></th>
-<th>ソファ</th>
-<th>ベッド</th>
-<th>布団</th>
-<th>自転車</th>
+<th class="nw">ソファ</th>
+<th class="nw">ベッド</th>
+<th class="nw">布団</th>
+<th class="nw">自転車</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><a href="https://kurashi-annai.com/katazuke/sodaigomi-chiyoda/">千代田区</a></td>
-<td>600</td>
-<td>900</td>
-<td>300</td>
-<td>600</td>
+<td class="nw"><a href="https://kurashi-annai.com/katazuke/sodaigomi-chiyoda/">千代田区</a></td>
+<td class="nw">600</td>
+<td class="nw">900</td>
+<td class="nw">300</td>
+<td class="nw">600</td>
 </tr>
 <tr>
-<td><a href="https://kurashi-annai.com/katazuke/sodaigomi-chuo/">中央区</a></td>
-<td>600</td>
-<td>1,300</td>
-<td>200</td>
-<td>400</td>
+<td class="nw"><a href="https://kurashi-annai.com/katazuke/sodaigomi-chuo/">中央区</a></td>
+<td class="nw">600</td>
+<td class="nw">1,300</td>
+<td class="nw">200</td>
+<td class="nw">400</td>
 </tr>
 <tr>
-<td><a href="https://kurashi-annai.com/katazuke/sodaigomi-minato/">港区</a></td>
-<td>900</td>
-<td>1,300</td>
-<td>400</td>
-<td>900</td>
+<td class="nw"><a href="https://kurashi-annai.com/katazuke/sodaigomi-minato/">港区</a></td>
+<td class="nw">900</td>
+<td class="nw">1,300</td>
+<td class="nw">400</td>
+<td class="nw">900</td>
 </tr>
 <tr>
-<td><a href="https://kurashi-annai.com/katazuke/sodaigomi-shinjuku/">新宿区</a></td>
-<td>900</td>
-<td>1,300</td>
-<td>400</td>
-<td>900</td>
+<td class="nw"><a href="https://kurashi-annai.com/katazuke/sodaigomi-shinjuku/">新宿区</a></td>
+<td class="nw">900</td>
+<td class="nw">1,300</td>
+<td class="nw">400</td>
+<td class="nw">900</td>
 </tr>
 <tr>
-<td><a href="https://kurashi-annai.com/katazuke/sodaigomi-bunkyo/">文京区</a></td>
-<td>900</td>
-<td>1,300</td>
-<td>400</td>
-<td>900</td>
+<td class="nw"><a href="https://kurashi-annai.com/katazuke/sodaigomi-bunkyo/">文京区</a></td>
+<td class="nw">900</td>
+<td class="nw">1,300</td>
+<td class="nw">400</td>
+<td class="nw">900</td>
 </tr>
 <tr>
-<td><a href="https://kurashi-annai.com/katazuke/sodaigomi-taito/">台東区</a></td>
-<td>900</td>
-<td>1,300</td>
-<td>400</td>
-<td>900</td>
+<td class="nw"><a href="https://kurashi-annai.com/katazuke/sodaigomi-taito/">台東区</a></td>
+<td class="nw">900</td>
+<td class="nw">1,300</td>
+<td class="nw">400</td>
+<td class="nw">900</td>
 </tr>
 <tr>
-<td><a href="https://kurashi-annai.com/katazuke/sodaigomi-sumida/">墨田区</a></td>
-<td>900</td>
-<td>1,300</td>
-<td>400</td>
-<td>900</td>
+<td class="nw"><a href="https://kurashi-annai.com/katazuke/sodaigomi-sumida/">墨田区</a></td>
+<td class="nw">900</td>
+<td class="nw">1,300</td>
+<td class="nw">400</td>
+<td class="nw">900</td>
 </tr>
 <tr>
-<td><a href="https://kurashi-annai.com/katazuke/sodaigomi-koto/">江東区</a></td>
-<td>900</td>
-<td>1,300</td>
-<td>400</td>
-<td>900</td>
+<td class="nw"><a href="https://kurashi-annai.com/katazuke/sodaigomi-koto/">江東区</a></td>
+<td class="nw">900</td>
+<td class="nw">1,300</td>
+<td class="nw">400</td>
+<td class="nw">900</td>
 </tr>
 <tr>
-<td><a href="https://kurashi-annai.com/katazuke/sodaigomi-shinagawa/">品川区</a></td>
-<td>700</td>
-<td>1,200</td>
-<td>400</td>
-<td>700</td>
+<td class="nw"><a href="https://kurashi-annai.com/katazuke/sodaigomi-shinagawa/">品川区</a></td>
+<td class="nw">700</td>
+<td class="nw">1,200</td>
+<td class="nw">400</td>
+<td class="nw">700</td>
 </tr>
 <tr>
-<td><a href="https://kurashi-annai.com/katazuke/sodaigomi-meguro/">目黒区</a></td>
-<td>800</td>
-<td>1,300</td>
-<td>400</td>
-<td>800</td>
+<td class="nw"><a href="https://kurashi-annai.com/katazuke/sodaigomi-meguro/">目黒区</a></td>
+<td class="nw">800</td>
+<td class="nw">1,300</td>
+<td class="nw">400</td>
+<td class="nw">800</td>
 </tr>
 <tr>
-<td><a href="https://kurashi-annai.com/katazuke/sodaigomi-ota/">大田区</a></td>
-<td>900</td>
-<td>1,300</td>
-<td>300</td>
-<td>900</td>
+<td class="nw"><a href="https://kurashi-annai.com/katazuke/sodaigomi-ota/">大田区</a></td>
+<td class="nw">900</td>
+<td class="nw">1,300</td>
+<td class="nw">300</td>
+<td class="nw">900</td>
 </tr>
 <tr>
-<td><a href="https://kurashi-annai.com/katazuke/sodaigomi-setagaya/">世田谷区</a></td>
-<td>900</td>
-<td>1,300</td>
-<td>400</td>
-<td>900</td>
+<td class="nw"><a href="https://kurashi-annai.com/katazuke/sodaigomi-setagaya/">世田谷区</a></td>
+<td class="nw">900</td>
+<td class="nw">1,300</td>
+<td class="nw">400</td>
+<td class="nw">900</td>
 </tr>
 <tr>
-<td><a href="https://kurashi-annai.com/katazuke/sodaigomi-shibuya/">渋谷区</a></td>
-<td>900</td>
-<td>1,300</td>
-<td>400</td>
-<td>900</td>
+<td class="nw"><a href="https://kurashi-annai.com/katazuke/sodaigomi-shibuya/">渋谷区</a></td>
+<td class="nw">900</td>
+<td class="nw">1,300</td>
+<td class="nw">400</td>
+<td class="nw">900</td>
 </tr>
 <tr>
-<td><a href="https://kurashi-annai.com/katazuke/sodaigomi-nakano/">中野区</a></td>
-<td>900</td>
-<td>1,300</td>
-<td>400</td>
-<td>900</td>
+<td class="nw"><a href="https://kurashi-annai.com/katazuke/sodaigomi-nakano/">中野区</a></td>
+<td class="nw">900</td>
+<td class="nw">1,300</td>
+<td class="nw">400</td>
+<td class="nw">900</td>
 </tr>
 <tr>
-<td><a href="https://kurashi-annai.com/katazuke/sodaigomi-suginami/">杉並区</a></td>
-<td>900</td>
-<td>1,300</td>
-<td>400</td>
-<td>900</td>
+<td class="nw"><a href="https://kurashi-annai.com/katazuke/sodaigomi-suginami/">杉並区</a></td>
+<td class="nw">900</td>
+<td class="nw">1,300</td>
+<td class="nw">400</td>
+<td class="nw">900</td>
 </tr>
 <tr>
-<td><a href="https://kurashi-annai.com/katazuke/sodaigomi-toshima/">豊島区</a></td>
-<td>900</td>
-<td>1,300</td>
-<td>400</td>
-<td>900</td>
+<td class="nw"><a href="https://kurashi-annai.com/katazuke/sodaigomi-toshima/">豊島区</a></td>
+<td class="nw">900</td>
+<td class="nw">1,300</td>
+<td class="nw">400</td>
+<td class="nw">900</td>
 </tr>
 <tr>
-<td><a href="https://kurashi-annai.com/katazuke/sodaigomi-kita/">北区</a></td>
-<td>900</td>
-<td>1,300</td>
-<td>400</td>
-<td>900</td>
+<td class="nw"><a href="https://kurashi-annai.com/katazuke/sodaigomi-kita/">北区</a></td>
+<td class="nw">900</td>
+<td class="nw">1,300</td>
+<td class="nw">400</td>
+<td class="nw">900</td>
 </tr>
 <tr>
-<td><a href="https://kurashi-annai.com/katazuke/sodaigomi-arakawa/">荒川区</a></td>
-<td>900</td>
-<td>1,300</td>
-<td>300</td>
-<td>900</td>
+<td class="nw"><a href="https://kurashi-annai.com/katazuke/sodaigomi-arakawa/">荒川区</a></td>
+<td class="nw">900</td>
+<td class="nw">1,300</td>
+<td class="nw">300</td>
+<td class="nw">900</td>
 </tr>
 <tr>
-<td><a href="https://kurashi-annai.com/katazuke/sodaigomi-itabashi/">板橋区</a></td>
-<td>900</td>
-<td>1,300</td>
-<td>400</td>
-<td>900</td>
+<td class="nw"><a href="https://kurashi-annai.com/katazuke/sodaigomi-itabashi/">板橋区</a></td>
+<td class="nw">900</td>
+<td class="nw">1,300</td>
+<td class="nw">400</td>
+<td class="nw">900</td>
 </tr>
 <tr>
-<td><a href="https://kurashi-annai.com/katazuke/sodaigomi-nerima/">練馬区</a></td>
-<td>900</td>
-<td>1,300</td>
-<td>400</td>
-<td>900</td>
+<td class="nw"><a href="https://kurashi-annai.com/katazuke/sodaigomi-nerima/">練馬区</a></td>
+<td class="nw">900</td>
+<td class="nw">1,300</td>
+<td class="nw">400</td>
+<td class="nw">900</td>
 </tr>
 <tr>
-<td><a href="https://kurashi-annai.com/katazuke/sodaigomi-adachi/">足立区</a></td>
-<td>400</td>
-<td>1,200</td>
-<td>400</td>
-<td>400</td>
+<td class="nw"><a href="https://kurashi-annai.com/katazuke/sodaigomi-adachi/">足立区</a></td>
+<td class="nw">400</td>
+<td class="nw">1,200</td>
+<td class="nw">400</td>
+<td class="nw">400</td>
 </tr>
 <tr>
-<td><a href="https://kurashi-annai.com/katazuke/sodaigomi-katsushika/">葛飾区</a></td>
-<td>900</td>
-<td>1,300</td>
-<td>300</td>
-<td>900</td>
+<td class="nw"><a href="https://kurashi-annai.com/katazuke/sodaigomi-katsushika/">葛飾区</a></td>
+<td class="nw">900</td>
+<td class="nw">1,300</td>
+<td class="nw">300</td>
+<td class="nw">900</td>
 </tr>
 <tr>
-<td><a href="https://kurashi-annai.com/katazuke/sodaigomi-edogawa/">江戸川区</a></td>
-<td>900</td>
-<td>1,300</td>
-<td>400</td>
-<td>900</td>
+<td class="nw"><a href="https://kurashi-annai.com/katazuke/sodaigomi-edogawa/">江戸川区</a></td>
+<td class="nw">900</td>
+<td class="nw">1,300</td>
+<td class="nw">400</td>
+<td class="nw">900</td>
 </tr>
 </tbody>
 </table></div>
@@ -439,124 +442,124 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <thead>
 <tr>
 <th></th>
-<th>ソファ</th>
-<th>ベッド</th>
-<th>布団</th>
-<th>自転車</th>
+<th class="nw">ソファ</th>
+<th class="nw">ベッド</th>
+<th class="nw">布団</th>
+<th class="nw">自転車</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><a href="https://kurashi-annai.com/katazuke/sodaigomi-hachioji/">八王子市</a></td>
-<td>500</td>
-<td>1,000</td>
-<td>200</td>
-<td>500</td>
+<td class="nw"><a href="https://kurashi-annai.com/katazuke/sodaigomi-hachioji/">八王子市</a></td>
+<td class="nw">500</td>
+<td class="nw">1,000</td>
+<td class="nw">200</td>
+<td class="nw">500</td>
 </tr>
 <tr>
-<td><a href="https://kurashi-annai.com/katazuke/sodaigomi-tachikawa/">立川市</a></td>
-<td>300</td>
-<td>300</td>
-<td>300</td>
-<td>300</td>
+<td class="nw"><a href="https://kurashi-annai.com/katazuke/sodaigomi-tachikawa/">立川市</a></td>
+<td class="nw">300</td>
+<td class="nw">300</td>
+<td class="nw">300</td>
+<td class="nw">300</td>
 </tr>
 <tr>
-<td><a href="https://kurashi-annai.com/katazuke/sodaigomi-musashino/">武蔵野市</a></td>
-<td>—</td>
-<td>1,000〜</td>
-<td>200〜</td>
-<td>300〜</td>
+<td class="nw"><a href="https://kurashi-annai.com/katazuke/sodaigomi-musashino/">武蔵野市</a></td>
+<td class="nw">—</td>
+<td class="nw">1,000〜</td>
+<td class="nw">200〜</td>
+<td class="nw">300〜</td>
 </tr>
 <tr>
-<td><a href="https://kurashi-annai.com/katazuke/sodaigomi-mitaka/">三鷹市</a></td>
-<td>400</td>
-<td>600</td>
-<td>200</td>
-<td>600</td>
+<td class="nw"><a href="https://kurashi-annai.com/katazuke/sodaigomi-mitaka/">三鷹市</a></td>
+<td class="nw">400</td>
+<td class="nw">600</td>
+<td class="nw">200</td>
+<td class="nw">600</td>
 </tr>
 <tr>
-<td><a href="https://kurashi-annai.com/katazuke/sodaigomi-fuchu/">府中市</a></td>
-<td>1,000</td>
-<td>2,000</td>
-<td>500</td>
-<td>1,000</td>
+<td class="nw"><a href="https://kurashi-annai.com/katazuke/sodaigomi-fuchu/">府中市</a></td>
+<td class="nw">1,000</td>
+<td class="nw">2,000</td>
+<td class="nw">500</td>
+<td class="nw">1,000</td>
 </tr>
 <tr>
-<td><a href="https://kurashi-annai.com/katazuke/sodaigomi-chofu/">調布市</a></td>
-<td>630</td>
-<td>1,260</td>
-<td>315</td>
-<td>630</td>
+<td class="nw"><a href="https://kurashi-annai.com/katazuke/sodaigomi-chofu/">調布市</a></td>
+<td class="nw">630</td>
+<td class="nw">1,260</td>
+<td class="nw">315</td>
+<td class="nw">630</td>
 </tr>
 <tr>
-<td><a href="https://kurashi-annai.com/katazuke/sodaigomi-machida/">町田市</a></td>
-<td>400</td>
-<td>1,200</td>
-<td>400</td>
-<td>800</td>
+<td class="nw"><a href="https://kurashi-annai.com/katazuke/sodaigomi-machida/">町田市</a></td>
+<td class="nw">400</td>
+<td class="nw">1,200</td>
+<td class="nw">400</td>
+<td class="nw">800</td>
 </tr>
 <tr>
-<td><a href="https://kurashi-annai.com/katazuke/sodaigomi-koganei/">小金井市</a></td>
-<td>500</td>
-<td>1,000</td>
-<td>200</td>
-<td>500</td>
+<td class="nw"><a href="https://kurashi-annai.com/katazuke/sodaigomi-koganei/">小金井市</a></td>
+<td class="nw">500</td>
+<td class="nw">1,000</td>
+<td class="nw">200</td>
+<td class="nw">500</td>
 </tr>
 <tr>
-<td><a href="https://kurashi-annai.com/katazuke/sodaigomi-kodaira/">小平市</a></td>
-<td>600</td>
-<td>1,000</td>
-<td>—</td>
-<td>600</td>
+<td class="nw"><a href="https://kurashi-annai.com/katazuke/sodaigomi-kodaira/">小平市</a></td>
+<td class="nw">600</td>
+<td class="nw">1,000</td>
+<td class="nw">—</td>
+<td class="nw">600</td>
 </tr>
 <tr>
-<td><a href="https://kurashi-annai.com/katazuke/sodaigomi-hino/">日野市</a></td>
-<td>600</td>
-<td>1,000</td>
-<td>200</td>
-<td>600</td>
+<td class="nw"><a href="https://kurashi-annai.com/katazuke/sodaigomi-hino/">日野市</a></td>
+<td class="nw">600</td>
+<td class="nw">1,000</td>
+<td class="nw">200</td>
+<td class="nw">600</td>
 </tr>
 <tr>
-<td><a href="https://kurashi-annai.com/katazuke/sodaigomi-kokubunji/">国分寺市</a></td>
-<td>1,000〜</td>
-<td>1,200〜</td>
-<td>200</td>
-<td>700〜</td>
+<td class="nw"><a href="https://kurashi-annai.com/katazuke/sodaigomi-kokubunji/">国分寺市</a></td>
+<td class="nw">1,000〜</td>
+<td class="nw">1,200〜</td>
+<td class="nw">200</td>
+<td class="nw">700〜</td>
 </tr>
 <tr>
-<td><a href="https://kurashi-annai.com/katazuke/sodaigomi-kunitachi/">国立市</a></td>
-<td>500</td>
-<td>1,000</td>
-<td>200</td>
-<td>1,000</td>
+<td class="nw"><a href="https://kurashi-annai.com/katazuke/sodaigomi-kunitachi/">国立市</a></td>
+<td class="nw">500</td>
+<td class="nw">1,000</td>
+<td class="nw">200</td>
+<td class="nw">1,000</td>
 </tr>
 <tr>
-<td><a href="https://kurashi-annai.com/katazuke/sodaigomi-komae/">狛江市</a></td>
-<td>500</td>
-<td>500</td>
-<td>300</td>
-<td>500</td>
+<td class="nw"><a href="https://kurashi-annai.com/katazuke/sodaigomi-komae/">狛江市</a></td>
+<td class="nw">500</td>
+<td class="nw">500</td>
+<td class="nw">300</td>
+<td class="nw">500</td>
 </tr>
 <tr>
-<td><a href="https://kurashi-annai.com/katazuke/sodaigomi-tama/">多摩市</a></td>
-<td>400</td>
-<td>800</td>
-<td>200</td>
-<td>600</td>
+<td class="nw"><a href="https://kurashi-annai.com/katazuke/sodaigomi-tama/">多摩市</a></td>
+<td class="nw">400</td>
+<td class="nw">800</td>
+<td class="nw">200</td>
+<td class="nw">600</td>
 </tr>
 <tr>
-<td><a href="https://kurashi-annai.com/katazuke/sodaigomi-inagi/">稲城市</a></td>
-<td>600</td>
-<td>1,200</td>
-<td>300</td>
-<td>1,200</td>
+<td class="nw"><a href="https://kurashi-annai.com/katazuke/sodaigomi-inagi/">稲城市</a></td>
+<td class="nw">600</td>
+<td class="nw">1,200</td>
+<td class="nw">300</td>
+<td class="nw">1,200</td>
 </tr>
 <tr>
-<td><a href="https://kurashi-annai.com/katazuke/sodaigomi-nishitokyo/">西東京市</a></td>
-<td>500</td>
-<td>1,000</td>
-<td>200</td>
-<td>1,000</td>
+<td class="nw"><a href="https://kurashi-annai.com/katazuke/sodaigomi-nishitokyo/">西東京市</a></td>
+<td class="nw">500</td>
+<td class="nw">1,000</td>
+<td class="nw">200</td>
+<td class="nw">1,000</td>
 </tr>
 </tbody>
 </table></div>

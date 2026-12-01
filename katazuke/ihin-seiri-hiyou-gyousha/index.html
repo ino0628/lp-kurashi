@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -264,42 +267,42 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>間取り</th>
-<th>費用の目安</th>
-<th>作業時間</th>
-<th>作業人数</th>
+<th class="nw">間取り</th>
+<th class="nw">費用の目安</th>
+<th class="nw">作業時間</th>
+<th class="nw">作業人数</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>1R・1K</td>
+<td class="nw">1R・1K</td>
 <td>10万〜15万円</td>
-<td>数時間〜半日</td>
-<td>1〜2名</td>
+<td class="nw">数時間〜半日</td>
+<td class="nw">1〜2名</td>
 </tr>
 <tr>
-<td>1DK・2K</td>
+<td class="nw">1DK・2K</td>
 <td>15万〜30万円</td>
-<td>半日〜1日</td>
-<td>2〜4名</td>
+<td class="nw">半日〜1日</td>
+<td class="nw">2〜4名</td>
 </tr>
 <tr>
 <td>1LDK/2DK・3K</td>
 <td>30万〜50万円</td>
-<td>基本1日</td>
-<td>3〜5名</td>
+<td class="nw">基本1日</td>
+<td class="nw">3〜5名</td>
 </tr>
 <tr>
 <td>2LDK・3DK・3LDK以上</td>
 <td>50万〜100万円以上</td>
 <td>基本1日、処分量により2日以上</td>
-<td>5名以上</td>
+<td class="nw">5名以上</td>
 </tr>
 <tr>
 <td>一軒家（3LDK以上）</td>
 <td>50万〜100万円以上</td>
 <td>基本1日、処分量によっては5日以上</td>
-<td>5〜10名以上</td>
+<td class="nw">5〜10名以上</td>
 </tr>
 </tbody>
 </table></div>
@@ -318,41 +321,41 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>出す物</th>
-<th>手数料</th>
-<th>出典</th>
+<th class="nw">出す物</th>
+<th class="nw">手数料</th>
+<th class="nw">出典</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>布団（3枚まで）</td>
-<td>300円</td>
-<td>神戸市の例</td>
+<td class="nw">300円</td>
+<td class="nw">神戸市の例</td>
 </tr>
 <tr>
 <td>ベッド（シングル）</td>
-<td>900円</td>
-<td>神戸市の例</td>
+<td class="nw">900円</td>
+<td class="nw">神戸市の例</td>
 </tr>
 <tr>
 <td>たんす（高さ90cm超）</td>
-<td>1,200円</td>
-<td>神戸市の例</td>
+<td class="nw">1,200円</td>
+<td class="nw">神戸市の例</td>
 </tr>
 <tr>
 <td><a class="il" href="https://kurashi-annai.com/katazuke/mattress-sofa-futon-shobun/">マットレス</a>（スプリング入り）</td>
-<td>3,000円</td>
-<td>神戸市の例</td>
+<td class="nw">3,000円</td>
+<td class="nw">神戸市の例</td>
 </tr>
 <tr>
 <td>最長辺50cm以上180cm未満（タンス・机・自転車など）</td>
-<td>600円</td>
-<td>川崎市の例</td>
+<td class="nw">600円</td>
+<td class="nw">川崎市の例</td>
 </tr>
 <tr>
 <td>最長辺180cm以上（ベッド枠・ソファー・スプリングマットレスなど）</td>
-<td>1,200円</td>
-<td>川崎市の例</td>
+<td class="nw">1,200円</td>
+<td class="nw">川崎市の例</td>
 </tr>
 <tr>
 <td>冷蔵庫・冷凍庫（内容量171リットル以上）</td>
@@ -370,7 +373,7 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <td>家電リサイクル料金（メーカーで違う）</td>
 </tr>
 <tr>
-<td>エアコン</td>
+<td class="nw">エアコン</td>
 <td>550円／990円／1,034円／2,000円</td>
 <td>家電リサイクル料金（メーカーで違う）</td>
 </tr>

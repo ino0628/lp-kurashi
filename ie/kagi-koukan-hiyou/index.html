@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -268,30 +271,30 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>場面</th>
-<th>誰の負担か</th>
-<th>根拠</th>
+<th class="nw">場面</th>
+<th class="nw">誰の負担か</th>
+<th class="nw">根拠</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>入居者が入れ替わるので替える（破損・紛失なし）</td>
-<td>貸主</td>
+<td class="nw">貸主</td>
 <td>入居者の入れ替わりによる物件管理上の問題（国土交通省）／物件の維持管理上の問題（東京都）</td>
 </tr>
 <tr>
 <td>借主が鍵をなくした</td>
-<td>借主・全額</td>
+<td class="nw">借主・全額</td>
 <td>経過年数は考慮せず、交換費用相当分を全額負担（国土交通省）</td>
 </tr>
 <tr>
 <td>借主が不適切な使い方で壊した</td>
-<td>借主</td>
+<td class="nw">借主</td>
 <td>賃借人負担と判断される場合が多い（国土交通省）／借主の善管注意義務違反に該当すると判断されることが多い（東京都）</td>
 </tr>
 <tr>
 <td>借主が払う特約が明確に合意されている</td>
-<td>特約のとおり</td>
+<td class="nw">特約のとおり</td>
 <td>1万2,600円の負担特約を有効とした裁判例（東京地方裁判所 平成21年9月18日判決）</td>
 </tr>
 </tbody>

@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -267,45 +270,45 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <th></th>
 <th>自筆証書（自分で保管）</th>
 <th>自筆証書（法務局に預ける）</th>
-<th>公正証書</th>
-<th>秘密証書</th>
+<th class="nw">公正証書</th>
+<th class="nw">秘密証書</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>誰が書くか</td>
+<td class="nw">誰が書くか</td>
 <td>本人が全文を自書</td>
 <td>本人が全文を自書</td>
 <td>公証人が文章にまとめる</td>
 <td>本人が証書に署名し印を押す</td>
 </tr>
 <tr>
-<td>証人</td>
-<td>要らない</td>
-<td>要らない</td>
+<td class="nw">証人</td>
+<td class="nw">要らない</td>
+<td class="nw">要らない</td>
 <td>2人以上（民法969条）</td>
 <td>公証人1人と証人2人以上（民法970条）</td>
 </tr>
 <tr>
-<td>費用</td>
-<td>かからない</td>
+<td class="nw">費用</td>
+<td class="nw">かからない</td>
 <td>3,900円（遺言書1通）</td>
 <td>財産の額で決まる。別に遺言加算1万3,000円（財産の合計が1億円以下のとき）</td>
 <td>1万3,000円（公証人手数料令28条）</td>
 </tr>
 <tr>
-<td>検認</td>
+<td class="nw">検認</td>
 <td>必要（民法1004条）</td>
-<td>不要（法務省）</td>
+<td class="nw">不要（法務省）</td>
 <td>不要（民法1004条2項）</td>
-<td>必要</td>
+<td class="nw">必要</td>
 </tr>
 <tr>
-<td>保管する場所</td>
-<td>自分で</td>
+<td class="nw">保管する場所</td>
+<td class="nw">自分で</td>
 <td>法務局（原本50年・画像150年）</td>
-<td>公証役場</td>
-<td>自分で</td>
+<td class="nw">公証役場</td>
+<td class="nw">自分で</td>
 </tr>
 </tbody>
 </table></div>
@@ -350,9 +353,9 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>いつから</th>
-<th>何が変わるか</th>
-<th>根拠</th>
+<th class="nw">いつから</th>
+<th class="nw">何が変わるか</th>
+<th class="nw">根拠</th>
 </tr>
 </thead>
 <tbody>
@@ -362,14 +365,14 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <td>改正後の民法968条</td>
 </tr>
 <tr>
-<td>同じ日</td>
+<td class="nw">同じ日</td>
 <td>秘密証書遺言は、遺言者の押印と封印が要らなくなり、署名して封をする形になる</td>
 <td>改正後の民法970条1項</td>
 </tr>
 <tr>
 <td>遅くとも2029年6月まで（公布から3年以内に政令で定める日）</td>
 <td>パソコン等で作った遺言を法務局に預ける「保管証書遺言」ができる</td>
-<td>法務省の概要</td>
+<td class="nw">法務省の概要</td>
 </tr>
 </tbody>
 </table></div>

@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -274,13 +277,13 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>品目</th>
-<th>手数料</th>
+<th class="nw">品目</th>
+<th class="nw">手数料</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>布団</td>
+<td class="nw">布団</td>
 <td>3枚ごとに400円（2027年1月1日の申込みから羽毛布団3枚・木綿布団2枚・夏用布団5枚・敷き布団1枚ごとに400円、1組400円）</td>
 </tr>
 <tr>
@@ -292,7 +295,7 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <td>1,200円（2027年1月1日の申込みから2人用1,200円・3人用以上2,000円）</td>
 </tr>
 <tr>
-<td>ベッド枠</td>
+<td class="nw">ベッド枠</td>
 <td>1,200円（2027年1月1日の申込みからシングル・セミダブル1,600円、ダブル2,000円、クイーン・キング2,400円）</td>
 </tr>
 <tr>
@@ -328,11 +331,11 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <td>400円（6畳を超えるものは800円。2027年1月1日の申込みから6畳未満400円・6畳以上800円）</td>
 </tr>
 <tr>
-<td>電子レンジ</td>
+<td class="nw">電子レンジ</td>
 <td>400円（2027年1月1日の申込みからも同じ）</td>
 </tr>
 <tr>
-<td>テレビ台</td>
+<td class="nw">テレビ台</td>
 <td>400円（2027年1月1日の申込みから非組立式のものは高さと底面積で800円～2,400円）</td>
 </tr>
 </tbody>
@@ -359,8 +362,8 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>出せない物</th>
-<th>行き先</th>
+<th class="nw">出せない物</th>
+<th class="nw">行き先</th>
 </tr>
 </thead>
 <tbody>

@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -275,66 +278,66 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>品目</th>
-<th>手数料</th>
+<th class="nw">品目</th>
+<th class="nw">手数料</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>布団（タオルケット、長座布団、掻い巻き、夏掛け、毛布（電気毛布）、こたつ布団を含む）</td>
-<td>400円</td>
+<td class="nw">400円</td>
 </tr>
 <tr>
 <td>ソファー（一人用）</td>
-<td>900円</td>
+<td class="nw">900円</td>
 </tr>
 <tr>
 <td>ソファー（二人用以上）</td>
-<td>2,300円</td>
+<td class="nw">2,300円</td>
 </tr>
 <tr>
 <td>シングルベッド（ベッドマットを除く）</td>
-<td>1,300円</td>
+<td class="nw">1,300円</td>
 </tr>
 <tr>
 <td>ベッドマット（スプリング入り、又は厚さが10cmを超えるもの）</td>
-<td>1,300円</td>
+<td class="nw">1,300円</td>
 </tr>
 <tr>
 <td>自転車（16インチ以上）</td>
-<td>900円</td>
+<td class="nw">900円</td>
 </tr>
 <tr>
 <td>箱物家具（高さと幅の合計が135cm未満）</td>
-<td>400円</td>
+<td class="nw">400円</td>
 </tr>
 <tr>
 <td>箱物家具（高さと幅の合計が180cm未満）</td>
-<td>900円</td>
+<td class="nw">900円</td>
 </tr>
 <tr>
 <td>机（両そで机以外）</td>
-<td>1,300円</td>
+<td class="nw">1,300円</td>
 </tr>
 <tr>
 <td>いす（ソファー以外）</td>
-<td>400円</td>
+<td class="nw">400円</td>
 </tr>
 <tr>
 <td>衣装ケース（ファンシーケース）</td>
-<td>400円</td>
+<td class="nw">400円</td>
 </tr>
 <tr>
 <td>敷物・ホットカーペット（1畳を超えるもの）</td>
-<td>900円</td>
+<td class="nw">900円</td>
 </tr>
 <tr>
-<td>電子レンジ</td>
-<td>400円</td>
+<td class="nw">電子レンジ</td>
+<td class="nw">400円</td>
 </tr>
 <tr>
 <td>テレビ台（幅1m未満）</td>
-<td>400円</td>
+<td class="nw">400円</td>
 </tr>
 </tbody>
 </table></div>
@@ -352,8 +355,8 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>出せない物</th>
-<th>行き先</th>
+<th class="nw">出せない物</th>
+<th class="nw">行き先</th>
 </tr>
 </thead>
 <tbody>
@@ -362,7 +365,7 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <td>買い替えは新たに買う電器店、処分のみは過去に購入した電器店／わからない場合は家電リサイクル受付センター（電話 0570-087200 午前9時～午後5時（月曜日～金曜日））か指定引取場所へ自分で持ち込み</td>
 </tr>
 <tr>
-<td>パソコン</td>
+<td class="nw">パソコン</td>
 <td>各パソコンメーカーのサービスセンター（自作・個人輸入・メーカー倒産のものは一般社団法人パソコン3R推進協会）／認定事業者（リネットジャパンリサイクル株式会社）の宅配便回収</td>
 </tr>
 <tr>

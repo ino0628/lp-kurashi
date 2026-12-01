@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -275,66 +278,66 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>品目</th>
-<th>手数料</th>
+<th class="nw">品目</th>
+<th class="nw">手数料</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>布団（掻い巻き、夏掛け、毛布（電気毛布））</td>
-<td>300円</td>
+<td class="nw">300円</td>
 </tr>
 <tr>
 <td>ソファー（一人用）</td>
-<td>600円</td>
+<td class="nw">600円</td>
 </tr>
 <tr>
 <td>ソファー（二人以上用）</td>
-<td>1,600円</td>
+<td class="nw">1,600円</td>
 </tr>
 <tr>
 <td>シングルベッド（ベッドマットを除く）</td>
-<td>900円</td>
+<td class="nw">900円</td>
 </tr>
 <tr>
 <td>ベッドマット（シングル）</td>
-<td>900円</td>
+<td class="nw">900円</td>
 </tr>
 <tr>
 <td>自転車（16インチ以上）</td>
-<td>600円</td>
+<td class="nw">600円</td>
 </tr>
 <tr>
 <td>箱物家具（高さ・幅・奥行のうち最も長い辺と次に長い辺の合計が135ｃｍ以下）</td>
-<td>300円</td>
+<td class="nw">300円</td>
 </tr>
 <tr>
 <td>箱物家具（高さ・幅・奥行のうち最も長い辺と次に長い辺の合計が180ｃｍ以下）</td>
-<td>600円</td>
+<td class="nw">600円</td>
 </tr>
 <tr>
 <td>机（最大辺1.2ｍ未満）</td>
-<td>900円</td>
+<td class="nw">900円</td>
 </tr>
 <tr>
 <td>いす（ソファー以外）</td>
-<td>300円</td>
+<td class="nw">300円</td>
 </tr>
 <tr>
 <td>衣装箱（衣装ケース）</td>
-<td>300円</td>
+<td class="nw">300円</td>
 </tr>
 <tr>
 <td>敷物・ホットカーペット（1畳を超えるもの）</td>
-<td>600円</td>
+<td class="nw">600円</td>
 </tr>
 <tr>
-<td>電子レンジ</td>
-<td>300円</td>
+<td class="nw">電子レンジ</td>
+<td class="nw">300円</td>
 </tr>
 <tr>
 <td>テレビ台（幅1ｍ未満）</td>
-<td>300円</td>
+<td class="nw">300円</td>
 </tr>
 </tbody>
 </table></div>
@@ -352,8 +355,8 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>出せない物</th>
-<th>行き先</th>
+<th class="nw">出せない物</th>
+<th class="nw">行き先</th>
 </tr>
 </thead>
 <tbody>
@@ -362,11 +365,11 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <td>購入（買い替え）をする販売店に依頼／販売店に依頼できない場合は家電リサイクル受付センター（電話 0570-087200 月曜日～金曜日 午前9時～午後5時）</td>
 </tr>
 <tr>
-<td>パソコン</td>
+<td class="nw">パソコン</td>
 <td>メーカーに回収を申し込む（自作・メーカー不明などは一般社団法人パソコン3R推進協会 電話 03-5282-7685）／小型家電リサイクル認定業者による宅配回収（リネットジャパンリサイクル）・家電販売店の店頭回収</td>
 </tr>
 <tr>
-<td>オートバイ</td>
+<td class="nw">オートバイ</td>
 <td>二輪車リサイクルコールセンター（電話 050-3000-0727）</td>
 </tr>
 <tr>
@@ -374,11 +377,11 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <td>ピアノは全国楽器協会（電話 03-3251-7444・オルガン・外国製除く）</td>
 </tr>
 <tr>
-<td>自動車タイヤ</td>
+<td class="nw">自動車タイヤ</td>
 <td>購入店または最寄りのガソリンスタンド等</td>
 </tr>
 <tr>
-<td><a class="il" href="https://kurashi-annai.com/katazuke/shoukaki-shobun-houhou/">消火器</a></td>
+<td class="nw"><a class="il" href="https://kurashi-annai.com/katazuke/shoukaki-shobun-houhou/">消火器</a></td>
 <td>消火器リサイクル推進センター（電話 03-5829-6773）</td>
 </tr>
 <tr>

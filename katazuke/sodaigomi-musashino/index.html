@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -274,8 +277,8 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>品目</th>
-<th>手数料</th>
+<th class="nw">品目</th>
+<th class="nw">手数料</th>
 </tr>
 </thead>
 <tbody>
@@ -284,11 +287,11 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <td>2ポイント〜（200円〜）</td>
 </tr>
 <tr>
-<td>電子レンジ</td>
+<td class="nw">電子レンジ</td>
 <td>2ポイント〜（200円〜）</td>
 </tr>
 <tr>
-<td>扇風機</td>
+<td class="nw">扇風機</td>
 <td>2ポイント〜（200円〜）</td>
 </tr>
 <tr>
@@ -316,11 +319,11 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <td>10ポイント〜（1,000円〜）</td>
 </tr>
 <tr>
-<td>袖なし机</td>
+<td class="nw">袖なし机</td>
 <td>3ポイント〜（300円〜）</td>
 </tr>
 <tr>
-<td>片袖机</td>
+<td class="nw">片袖机</td>
 <td>10ポイント〜（1,000円〜）</td>
 </tr>
 <tr>
@@ -359,8 +362,8 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>出せない物</th>
-<th>行き先</th>
+<th class="nw">出せない物</th>
+<th class="nw">行き先</th>
 </tr>
 </thead>
 <tbody>
@@ -369,15 +372,15 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <td>購入した販売店・買い替えをする販売店へ引き取りを依頼。依頼できない場合は家電リサイクル受付センター（株式会社調布清掃内・電話 042-485-1681）へ回収を依頼（リサイクル料金と収集運搬料金がかかる）</td>
 </tr>
 <tr>
-<td>家庭用パソコン</td>
+<td class="nw">家庭用パソコン</td>
 <td>販売店やメーカー、パソコン3R推進協会（電話 03-5282-7685）、または認定事業者リネットジャパンリサイクル株式会社（宅配業者が自宅まで回収・1箱分の回収料金無料）</td>
 </tr>
 <tr>
-<td><a class="il" href="https://kurashi-annai.com/katazuke/shoukaki-shobun-houhou/">消火器</a></td>
+<td class="nw"><a class="il" href="https://kurashi-annai.com/katazuke/shoukaki-shobun-houhou/">消火器</a></td>
 <td>販売店に問い合わせる。分からない場合は市防災課（電話 0422-60-1821）か、ごみ総合対策課（電話 0422-60-1802）へ相談</td>
 </tr>
 <tr>
-<td>バイク</td>
+<td class="nw">バイク</td>
 <td>購入店またはメーカーに相談。二輪車リサイクルコールセンター（電話 050-3000-0727）</td>
 </tr>
 <tr>

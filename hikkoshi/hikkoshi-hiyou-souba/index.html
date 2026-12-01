@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -271,15 +274,15 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <thead>
 <tr>
 <th>公表している会社</th>
-<th>内容</th>
-<th>額（税込）</th>
+<th class="nw">内容</th>
+<th class="nw">額（税込）</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>赤帽首都圏軽自動車運送協同組合</td>
 <td>引越運賃・作業2時間以内・走行20km以内・1台1行程・ドライバー1名（通常期の平日）</td>
-<td>14,300円</td>
+<td class="nw">14,300円</td>
 </tr>
 <tr>
 <td>日本通運「単身パックL」</td>
@@ -308,24 +311,24 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <thead>
 <tr>
 <th>いつ解約・延期を伝えたか</th>
-<th>手数料の上限</th>
+<th class="nw">手数料の上限</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>受取日の3日前まで</td>
-<td>請求されない</td>
+<td class="nw">請求されない</td>
 </tr>
 <tr>
-<td>受取日の前々日</td>
+<td class="nw">受取日の前々日</td>
 <td>見積運賃等の20%以内</td>
 </tr>
 <tr>
-<td>受取日の前日</td>
+<td class="nw">受取日の前日</td>
 <td>見積運賃等の30%以内</td>
 </tr>
 <tr>
-<td>受取日の当日</td>
+<td class="nw">受取日の当日</td>
 <td>見積運賃等の50%以内</td>
 </tr>
 </tbody>

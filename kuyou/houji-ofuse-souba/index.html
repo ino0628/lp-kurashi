@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -278,40 +281,40 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>法要</th>
-<th>亡くなってから</th>
-<th>数え方</th>
+<th class="nw">法要</th>
+<th class="nw">亡くなってから</th>
+<th class="nw">数え方</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>七七日（四十九日）</td>
-<td>49日目</td>
+<td class="nw">49日目</td>
 <td>中陰の最後。満中陰</td>
 </tr>
 <tr>
-<td>一周忌</td>
-<td>満1年</td>
+<td class="nw">一周忌</td>
+<td class="nw">満1年</td>
 <td>亡くなって一年目</td>
 </tr>
 <tr>
-<td>三回忌</td>
-<td>満2年</td>
-<td>数え年で二年目</td>
+<td class="nw">三回忌</td>
+<td class="nw">満2年</td>
+<td class="nw">数え年で二年目</td>
 </tr>
 <tr>
-<td>七回忌</td>
-<td>満6年</td>
-<td>数え年で六年目</td>
+<td class="nw">七回忌</td>
+<td class="nw">満6年</td>
+<td class="nw">数え年で六年目</td>
 </tr>
 <tr>
-<td>十三回忌</td>
-<td>満12年</td>
+<td class="nw">十三回忌</td>
+<td class="nw">満12年</td>
 <td>数え年で十二年目</td>
 </tr>
 <tr>
-<td>三十三回忌</td>
-<td>満32年</td>
+<td class="nw">三十三回忌</td>
+<td class="nw">満32年</td>
 <td>以降は五十回忌、その後は五十年ごと</td>
 </tr>
 </tbody>
@@ -328,9 +331,9 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>項目</th>
+<th class="nw">項目</th>
 <th>公表されている額</th>
-<th>どこの数字か</th>
+<th class="nw">どこの数字か</th>
 </tr>
 </thead>
 <tbody>
@@ -341,8 +344,8 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 </tr>
 <tr>
 <td>御膳料（会食をしないとき）</td>
-<td>5,000円</td>
-<td>本寿院</td>
+<td class="nw">5,000円</td>
+<td class="nw">本寿院</td>
 </tr>
 <tr>
 <td>本堂・礼拝堂の使用料</td>
@@ -351,12 +354,12 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 </tr>
 <tr>
 <td>他の回忌と併修するとき</td>
-<td>10,000円</td>
-<td>正蓮寺</td>
+<td class="nw">10,000円</td>
+<td class="nw">正蓮寺</td>
 </tr>
 <tr>
-<td>塔婆（1本）</td>
-<td>3,500円</td>
+<td class="nw">塔婆（1本）</td>
+<td class="nw">3,500円</td>
 <td>本寿院（法要をされる方）</td>
 </tr>
 <tr>
@@ -370,22 +373,22 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <td>本寿院（<a class="il" href="https://kurashi-annai.com/kuyou/boseki-nedan-souba/">墓石</a>の開眼・閉眼 各30,000円、本<a class="il" href="https://kurashi-annai.com/kuyou/ihai-shobun-houhou/">位牌</a>・本尊の開眼 各10,000円）／正蓮寺（墓前精入30,000円・<a class="il" href="https://kurashi-annai.com/kuyou/butsudan-shobun-houhou-hiyou/">仏壇</a>精入20,000円）</td>
 </tr>
 <tr>
-<td>墓所への埋蔵料</td>
-<td>13,200円</td>
+<td class="nw">墓所への埋蔵料</td>
+<td class="nw">13,200円</td>
 <td>冨士霊園（一般規格墓所）</td>
 </tr>
 <tr>
-<td>会食（1人）</td>
+<td class="nw">会食（1人）</td>
 <td>1,650〜8,000円</td>
 <td>冨士霊園（松花堂弁当4,400円・会席料理 松5,500円・富士7,700円・お子様ランチ1,650円）／天金本店（法要膳折5,000円・和食懐石8,000円）</td>
 </tr>
 <tr>
-<td>会食の室料</td>
+<td class="nw">会食の室料</td>
 <td>5,500〜11,000円</td>
 <td>冨士霊園（和室10畳5,500円〜和室20畳11,000円）</td>
 </tr>
 <tr>
-<td>供花</td>
+<td class="nw">供花</td>
 <td>一対4,000円〜</td>
 <td>冨士霊園の切り花</td>
 </tr>

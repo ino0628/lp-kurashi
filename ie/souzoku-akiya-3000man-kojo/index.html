@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -264,37 +267,37 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>項目</th>
-<th>条件</th>
+<th class="nw">項目</th>
+<th class="nw">条件</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>建物</td>
+<td class="nw">建物</td>
 <td>昭和56年5月31日以前に建築された家屋（区分所有のマンションは対象外）</td>
 </tr>
 <tr>
-<td>居住</td>
+<td class="nw">居住</td>
 <td>相続の開始の直前に、亡くなった人が住んでいて、他に住んでいる人がいなかったこと</td>
 </tr>
 <tr>
-<td>期限</td>
+<td class="nw">期限</td>
 <td>相続の開始があった日から3年を経過する日の属する年の12月31日までに売ること</td>
 </tr>
 <tr>
-<td>期間</td>
+<td class="nw">期間</td>
 <td>2016年4月1日から<strong>2027年12月31日</strong>までの売却</td>
 </tr>
 <tr>
-<td>代金</td>
+<td class="nw">代金</td>
 <td>売却代金が1億円以下（他の相続人が売った分・分割して売った分も合算して判定）</td>
 </tr>
 <tr>
-<td>利用</td>
+<td class="nw">利用</td>
 <td>相続から売却まで、事業・貸付・居住に使っていないこと</td>
 </tr>
 <tr>
-<td>建物の状態</td>
+<td class="nw">建物の状態</td>
 <td>売却の時までに耐震基準を満たす、または建物をすべて取り壊す（下記の2024年改正あり）</td>
 </tr>
 </tbody>

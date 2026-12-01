@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -263,35 +266,35 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>時期</th>
-<th>やること</th>
-<th>誰が</th>
-<th>根拠</th>
+<th class="nw">時期</th>
+<th class="nw">やること</th>
+<th class="nw">誰が</th>
+<th class="nw">根拠</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>逝去の直後</td>
+<td class="nw">逝去の直後</td>
 <td>死亡診断書（死体検案書）を受け取る</td>
-<td>医師</td>
+<td class="nw">医師</td>
 <td>医師法19条2項</td>
 </tr>
 <tr>
-<td>数時間以内</td>
+<td class="nw">数時間以内</td>
 <td>遺体を安置場所へ搬送する</td>
 <td>遺族（葬儀社に依頼）</td>
-<td>法令の定めなし</td>
+<td class="nw">法令の定めなし</td>
 </tr>
 <tr>
 <td>逝去から1日ほど</td>
 <td>葬儀社と形式を決め、見積を取る</td>
-<td>喪主・遺族</td>
-<td>法令の定めなし</td>
+<td class="nw">喪主・遺族</td>
+<td class="nw">法令の定めなし</td>
 </tr>
 <tr>
 <td>死亡を知った日から7日以内</td>
-<td>死亡届を出す</td>
-<td>同居の親族など</td>
+<td class="nw">死亡届を出す</td>
+<td class="nw">同居の親族など</td>
 <td>戸籍法86条・87条</td>
 </tr>
 <tr>
@@ -301,34 +304,34 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <td>墓地、埋葬等に関する法律5条・8条</td>
 </tr>
 <tr>
-<td>逝去の翌日以降</td>
+<td class="nw">逝去の翌日以降</td>
 <td>通夜、その翌日に葬儀・告別式</td>
-<td>喪主・遺族</td>
-<td>法令の定めなし</td>
+<td class="nw">喪主・遺族</td>
+<td class="nw">法令の定めなし</td>
 </tr>
 <tr>
 <td>死後24時間を過ぎてから</td>
-<td>火葬</td>
-<td>遺族</td>
-<td>同法3条</td>
+<td class="nw">火葬</td>
+<td class="nw">遺族</td>
+<td class="nw">同法3条</td>
 </tr>
 <tr>
-<td>火葬のあと</td>
+<td class="nw">火葬のあと</td>
 <td>初七日・精進落とし</td>
-<td>遺族</td>
-<td>法令の定めなし</td>
+<td class="nw">遺族</td>
+<td class="nw">法令の定めなし</td>
 </tr>
 <tr>
-<td>納骨のとき</td>
+<td class="nw">納骨のとき</td>
 <td>火葬許可証を墓地の管理者に渡す</td>
-<td>遺族</td>
-<td>同法14条</td>
+<td class="nw">遺族</td>
+<td class="nw">同法14条</td>
 </tr>
 <tr>
-<td>四十九日ごろ</td>
+<td class="nw">四十九日ごろ</td>
 <td>四十九日の法要・納骨</td>
-<td>遺族</td>
-<td>法令の定めなし</td>
+<td class="nw">遺族</td>
+<td class="nw">法令の定めなし</td>
 </tr>
 </tbody>
 </table></div>

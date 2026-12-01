@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -264,37 +267,37 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>方法</th>
-<th>手取り</th>
-<th>手間</th>
-<th>向く物</th>
-<th>かかる日数</th>
+<th class="nw">方法</th>
+<th class="nw">手取り</th>
+<th class="nw">手間</th>
+<th class="nw">向く物</th>
+<th class="nw">かかる日数</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>店頭買取</td>
+<td class="nw">店頭買取</td>
 <td>査定額がそのまま</td>
-<td>自分で運ぶ</td>
+<td class="nw">自分で運ぶ</td>
 <td>本・服・小型の家電</td>
 <td>その場で査定と支払い</td>
 </tr>
 <tr>
-<td>宅配買取</td>
+<td class="nw">宅配買取</td>
 <td>査定額がそのまま</td>
-<td>箱に詰めて送る</td>
+<td class="nw">箱に詰めて送る</td>
 <td>本・CD・DVD・ゲーム</td>
 <td>集荷から1週間ほどで入金（ブックオフの例）</td>
 </tr>
 <tr>
-<td>出張買取</td>
+<td class="nw">出張買取</td>
 <td>査定額がそのまま</td>
-<td>家にいるだけ</td>
+<td class="nw">家にいるだけ</td>
 <td>家具・大きい家電・量が多いとき</td>
 <td>申込み後に訪問。その場で支払い（店舗出張買取の場合）</td>
 </tr>
 <tr>
-<td>フリマアプリ</td>
+<td class="nw">フリマアプリ</td>
 <td>売値 − 手数料10% − 送料</td>
 <td>出品・梱包・発送・やり取り</td>
 <td>1点で数千円以上になる物</td>
@@ -309,30 +312,30 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>売値</th>
+<th class="nw">売値</th>
 <th>販売手数料10%</th>
-<th>送料</th>
-<th>手取り</th>
+<th class="nw">送料</th>
+<th class="nw">手取り</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1,000円（ネコポス）</td>
-<td>100円</td>
-<td>210円</td>
-<td>690円</td>
+<td class="nw">100円</td>
+<td class="nw">210円</td>
+<td class="nw">690円</td>
 </tr>
 <tr>
 <td>5,000円（宅急便60サイズ）</td>
-<td>500円</td>
-<td>750円</td>
-<td>3,750円</td>
+<td class="nw">500円</td>
+<td class="nw">750円</td>
+<td class="nw">3,750円</td>
 </tr>
 <tr>
 <td>20,000円（宅急便160サイズ）</td>
-<td>2,000円</td>
-<td>1,700円</td>
-<td>16,300円</td>
+<td class="nw">2,000円</td>
+<td class="nw">1,700円</td>
+<td class="nw">16,300円</td>
 </tr>
 </tbody>
 </table></div>

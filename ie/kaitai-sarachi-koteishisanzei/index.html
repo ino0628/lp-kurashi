@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -286,14 +289,14 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <thead>
 <tr>
 <th></th>
-<th>現状のまま買取</th>
+<th class="nw">現状のまま買取</th>
 <th>解体してから土地で売る</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>先に出る費用</td>
-<td>0円</td>
+<td class="nw">先に出る費用</td>
+<td class="nw">0円</td>
 <td>解体費 90万〜200万円（木造30坪・事業者の公表相場）</td>
 </tr>
 <tr>
@@ -302,23 +305,23 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <td>特例なし（最大でも約4.2倍）</td>
 </tr>
 <tr>
-<td>売値</td>
+<td class="nw">売値</td>
 <td>解体費と手間を差し引いた額</td>
-<td>更地の相場</td>
+<td class="nw">更地の相場</td>
 </tr>
 <tr>
-<td>買い手の数</td>
-<td>買取会社</td>
+<td class="nw">買い手の数</td>
+<td class="nw">買取会社</td>
 <td>個人・建築会社など（立地による）</td>
 </tr>
 <tr>
-<td>期間</td>
-<td>数週間</td>
+<td class="nw">期間</td>
+<td class="nw">数週間</td>
 <td>解体の工期は建物と現場による＋売却まで数か月〜</td>
 </tr>
 <tr>
-<td>売れなかった時</td>
-<td>損失なし</td>
+<td class="nw">売れなかった時</td>
+<td class="nw">損失なし</td>
 <td>解体費が戻らず、税は上がったまま</td>
 </tr>
 </tbody>

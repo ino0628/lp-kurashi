@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -273,51 +276,51 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>品目（区分）</th>
-<th>主なメーカー</th>
-<th>指定法人</th>
+<th class="nw">品目（区分）</th>
+<th class="nw">主なメーカー</th>
+<th class="nw">指定法人</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>エアコン（室内機＋室外機で1台）</td>
 <td>550円〜990円</td>
-<td>2,000円</td>
+<td class="nw">2,000円</td>
 </tr>
 <tr>
 <td>ブラウン管テレビ（15型以下）</td>
 <td>1,320円〜1,870円</td>
-<td>3,100円</td>
+<td class="nw">3,100円</td>
 </tr>
 <tr>
 <td>ブラウン管テレビ（16型以上）</td>
 <td>2,420円〜2,970円</td>
-<td>3,700円</td>
+<td class="nw">3,700円</td>
 </tr>
 <tr>
 <td>液晶・有機EL・プラズマテレビ（15V型以下）</td>
-<td>1,870円</td>
-<td>3,100円</td>
+<td class="nw">1,870円</td>
+<td class="nw">3,100円</td>
 </tr>
 <tr>
 <td>液晶・有機EL・プラズマテレビ（16V型以上）</td>
-<td>2,970円</td>
-<td>3,700円</td>
+<td class="nw">2,970円</td>
+<td class="nw">3,700円</td>
 </tr>
 <tr>
 <td>冷蔵庫・冷凍庫（170L以下）</td>
-<td>3,740円</td>
-<td>5,200円</td>
+<td class="nw">3,740円</td>
+<td class="nw">5,200円</td>
 </tr>
 <tr>
 <td>冷蔵庫・冷凍庫（171L以上）</td>
-<td>4,730円</td>
-<td>5,600円</td>
+<td class="nw">4,730円</td>
+<td class="nw">5,600円</td>
 </tr>
 <tr>
 <td>洗濯機・衣類乾燥機</td>
-<td>2,530円</td>
-<td>3,300円</td>
+<td class="nw">2,530円</td>
+<td class="nw">3,300円</td>
 </tr>
 </tbody>
 </table></div>

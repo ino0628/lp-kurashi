@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -276,10 +279,10 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>霊園・種別</th>
-<th>面積</th>
-<th>使用料</th>
-<th>年間管理料</th>
+<th class="nw">霊園・種別</th>
+<th class="nw">面積</th>
+<th class="nw">使用料</th>
+<th class="nw">年間管理料</th>
 </tr>
 </thead>
 <tbody>
@@ -315,15 +318,15 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 </tr>
 <tr>
 <td>八柱霊園 芝生埋蔵施設</td>
-<td>4.00㎡</td>
+<td class="nw">4.00㎡</td>
 <td>968,000円</td>
-<td>4,160円</td>
+<td class="nw">4,160円</td>
 </tr>
 <tr>
 <td>八王子霊園 芝生埋蔵施設</td>
-<td>4.00㎡</td>
+<td class="nw">4.00㎡</td>
 <td>1,284,000円</td>
-<td>4,160円</td>
+<td class="nw">4,160円</td>
 </tr>
 </tbody>
 </table></div>

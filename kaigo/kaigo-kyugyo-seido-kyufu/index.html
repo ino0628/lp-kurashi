@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -266,21 +269,21 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>制度</th>
+<th class="nw">制度</th>
 <th>どれだけ使えるか</th>
-<th>お金</th>
-<th>根拠</th>
+<th class="nw">お金</th>
+<th class="nw">根拠</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>介護休業</td>
+<td class="nw">介護休業</td>
 <td>対象家族1人につき通算93日、3回まで分割</td>
 <td>介護休業給付金（賃金日額の67%、3か月分まで）</td>
 <td>育児・介護休業法11条・15条／雇用保険法61条の4</td>
 </tr>
 <tr>
-<td>介護休暇</td>
+<td class="nw">介護休暇</td>
 <td>1年に5日（対象家族2人以上なら10日）、時間単位も可</td>
 <td>賃金の定めは法律になし（会社の定めによる）</td>
 <td>育児・介護休業法16条の5</td>
@@ -288,25 +291,25 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <tr>
 <td>所定外労働の制限（残業免除）</td>
 <td>1か月以上1年以内。介護が終わるまで何回でも</td>
-<td>なし</td>
-<td>同法16条の9</td>
+<td class="nw">なし</td>
+<td class="nw">同法16条の9</td>
 </tr>
 <tr>
 <td>時間外労働の制限</td>
 <td>1か月24時間・1年150時間まで</td>
-<td>なし</td>
-<td>同法18条</td>
+<td class="nw">なし</td>
+<td class="nw">同法18条</td>
 </tr>
 <tr>
-<td>深夜業の制限</td>
+<td class="nw">深夜業の制限</td>
 <td>午後10時から午前5時。1か月以上6か月以内</td>
-<td>なし</td>
-<td>同法20条</td>
+<td class="nw">なし</td>
+<td class="nw">同法20条</td>
 </tr>
 <tr>
 <td>所定労働時間の短縮等の措置</td>
 <td>連続する3年以上の期間で2回以上（費用の助成だけは1回でよい）</td>
-<td>なし</td>
+<td class="nw">なし</td>
 <td>同法23条3項・同法施行規則74条の2</td>
 </tr>
 </tbody>

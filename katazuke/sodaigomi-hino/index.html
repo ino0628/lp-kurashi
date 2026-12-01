@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -274,29 +277,29 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>品目</th>
-<th>手数料</th>
+<th class="nw">品目</th>
+<th class="nw">手数料</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>布団</td>
-<td>200円</td>
+<td class="nw">布団</td>
+<td class="nw">200円</td>
 </tr>
 <tr>
 <td>応接用いす(1人用)</td>
-<td>600円</td>
+<td class="nw">600円</td>
 </tr>
 <tr>
 <td>応接用いす(2人以上用)</td>
-<td>1,200円</td>
+<td class="nw">1,200円</td>
 </tr>
 <tr>
 <td>シングルベッド(ベッドマットを除く)</td>
 <td>1,000円（ダブルベッドは2,000円）</td>
 </tr>
 <tr>
-<td>ベッドマット</td>
+<td class="nw">ベッドマット</td>
 <td>800円（ウレタン<a class="il" href="https://kurashi-annai.com/katazuke/mattress-sofa-futon-shobun/">マットレス</a>は200円）</td>
 </tr>
 <tr>
@@ -317,23 +320,23 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 </tr>
 <tr>
 <td>いす(応接用いすを除く)</td>
-<td>200円</td>
+<td class="nw">200円</td>
 </tr>
 <tr>
-<td>衣装箱</td>
-<td>200円</td>
+<td class="nw">衣装箱</td>
+<td class="nw">200円</td>
 </tr>
 <tr>
 <td>敷物(カーペット、ホットカーペット)4.5畳以上</td>
 <td>400円（4.5畳未満は200円）</td>
 </tr>
 <tr>
-<td>電子レンジ</td>
-<td>600円</td>
+<td class="nw">電子レンジ</td>
+<td class="nw">600円</td>
 </tr>
 <tr>
-<td>テレビ台</td>
-<td>400円</td>
+<td class="nw">テレビ台</td>
+<td class="nw">400円</td>
 </tr>
 </tbody>
 </table></div>
@@ -358,8 +361,8 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>出せない物</th>
-<th>行き先</th>
+<th class="nw">出せない物</th>
+<th class="nw">行き先</th>
 </tr>
 </thead>
 <tbody>

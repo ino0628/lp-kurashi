@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -264,17 +267,17 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>工事の種類</th>
-<th>中身の例</th>
+<th class="nw">工事の種類</th>
+<th class="nw">中身の例</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>手すりの取付け</td>
+<td class="nw">手すりの取付け</td>
 <td>廊下、便所、浴室、玄関、玄関から道路までの通路等に、転倒予防や移動・移乗のために設置。形状は二段式、縦付け、横付け等</td>
 </tr>
 <tr>
-<td>段差の解消</td>
+<td class="nw">段差の解消</td>
 <td>敷居を低くする工事、スロープを設置する工事、浴室の床のかさ上げ等</td>
 </tr>
 <tr>
@@ -304,26 +307,26 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>負担割合</th>
+<th class="nw">負担割合</th>
 <th>20万円の工事をしたときの保険給付</th>
-<th>自分で払う額</th>
+<th class="nw">自分で払う額</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>1割</td>
-<td>18万円</td>
-<td>2万円</td>
+<td class="nw">1割</td>
+<td class="nw">18万円</td>
+<td class="nw">2万円</td>
 </tr>
 <tr>
-<td>2割</td>
-<td>16万円</td>
-<td>4万円</td>
+<td class="nw">2割</td>
+<td class="nw">16万円</td>
+<td class="nw">4万円</td>
 </tr>
 <tr>
-<td>3割</td>
-<td>14万円</td>
-<td>6万円</td>
+<td class="nw">3割</td>
+<td class="nw">14万円</td>
+<td class="nw">6万円</td>
 </tr>
 </tbody>
 </table></div>
@@ -338,28 +341,28 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 </thead>
 <tbody>
 <tr>
-<td>第一段階</td>
-<td>要支援1</td>
+<td class="nw">第一段階</td>
+<td class="nw">要支援1</td>
 </tr>
 <tr>
-<td>第二段階</td>
+<td class="nw">第二段階</td>
 <td>要支援2 又は 要介護1</td>
 </tr>
 <tr>
-<td>第三段階</td>
-<td>要介護2</td>
+<td class="nw">第三段階</td>
+<td class="nw">要介護2</td>
 </tr>
 <tr>
-<td>第四段階</td>
-<td>要介護3</td>
+<td class="nw">第四段階</td>
+<td class="nw">要介護3</td>
 </tr>
 <tr>
-<td>第五段階</td>
-<td>要介護4</td>
+<td class="nw">第五段階</td>
+<td class="nw">要介護4</td>
 </tr>
 <tr>
-<td>第六段階</td>
-<td>要介護5</td>
+<td class="nw">第六段階</td>
+<td class="nw">要介護5</td>
 </tr>
 </tbody>
 </table></div>

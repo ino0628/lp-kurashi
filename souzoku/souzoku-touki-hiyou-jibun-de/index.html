@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -263,36 +266,36 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>項目</th>
-<th>額</th>
-<th>根拠</th>
+<th class="nw">項目</th>
+<th class="nw">額</th>
+<th class="nw">根拠</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>登録免許税</td>
+<td class="nw">登録免許税</td>
 <td>固定資産税評価額×0.4%（評価額1,000万円なら4万円）</td>
 <td>国税庁No.7191</td>
 </tr>
 <tr>
-<td>　同・免税</td>
+<td class="nw">　同・免税</td>
 <td>価額100万円以下の土地は0円（2027年3月31日まで）</td>
-<td>法務局</td>
+<td class="nw">法務局</td>
 </tr>
 <tr>
-<td>戸籍謄本</td>
-<td>1通450円</td>
-<td>横浜市の例</td>
+<td class="nw">戸籍謄本</td>
+<td class="nw">1通450円</td>
+<td class="nw">横浜市の例</td>
 </tr>
 <tr>
 <td>除籍謄本・改製原戸籍</td>
-<td>1通750円</td>
-<td>横浜市の例</td>
+<td class="nw">1通750円</td>
+<td class="nw">横浜市の例</td>
 </tr>
 <tr>
 <td>住民票の写し・戸籍の附票</td>
-<td>1通300円</td>
-<td>横浜市の例</td>
+<td class="nw">1通300円</td>
+<td class="nw">横浜市の例</td>
 </tr>
 <tr>
 <td>固定資産評価証明書</td>
@@ -300,14 +303,14 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <td>東京都主税局（23区）</td>
 </tr>
 <tr>
-<td>登記事項証明書</td>
+<td class="nw">登記事項証明書</td>
 <td>書面請求600円・オンライン請求で郵送520円・窓口交付490円</td>
-<td>法務省</td>
+<td class="nw">法務省</td>
 </tr>
 <tr>
 <td>法定相続情報一覧図の写し</td>
-<td>無料</td>
-<td>法務局</td>
+<td class="nw">無料</td>
+<td class="nw">法務局</td>
 </tr>
 <tr>
 <td>司法書士報酬（頼む場合）</td>

@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -263,82 +266,82 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>期限</th>
-<th>手続き</th>
-<th>窓口</th>
-<th>根拠</th>
+<th class="nw">期限</th>
+<th class="nw">手続き</th>
+<th class="nw">窓口</th>
+<th class="nw">根拠</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>7日以内</td>
+<td class="nw">7日以内</td>
 <td>死亡届（国外での死亡は3か月以内）</td>
 <td>死亡地・本籍地・届出人の所在地のいずれかの市区町村</td>
-<td>戸籍法86条</td>
+<td class="nw">戸籍法86条</td>
 </tr>
 <tr>
-<td>死亡届と同時</td>
+<td class="nw">死亡届と同時</td>
 <td>火葬（埋葬）許可の申請</td>
-<td>同じ市区町村</td>
-<td>墓地埋葬法5条</td>
+<td class="nw">同じ市区町村</td>
+<td class="nw">墓地埋葬法5条</td>
 </tr>
 <tr>
 <td>10日以内（厚生年金）・14日以内（国民年金）</td>
 <td>年金受給権者死亡届、未支給年金の請求</td>
 <td>年金事務所、街角の年金相談センター</td>
-<td>日本年金機構</td>
+<td class="nw">日本年金機構</td>
 </tr>
 <tr>
-<td>14日以内</td>
-<td>世帯主の変更届</td>
+<td class="nw">14日以内</td>
+<td class="nw">世帯主の変更届</td>
 <td>住所地の市区町村</td>
 <td>住民基本台帳法25条</td>
 </tr>
 <tr>
-<td>14日以内</td>
+<td class="nw">14日以内</td>
 <td>国民健康保険・後期高齢者医療の資格喪失</td>
 <td>住所地の区役所の保険の窓口</td>
-<td>横浜市の例</td>
+<td class="nw">横浜市の例</td>
 </tr>
 <tr>
-<td>14日以内</td>
+<td class="nw">14日以内</td>
 <td>介護保険の資格喪失の届出（被保険者証を添える）</td>
-<td>住所地の区役所</td>
+<td class="nw">住所地の区役所</td>
 <td>介護保険法施行規則32条・33条2項</td>
 </tr>
 <tr>
-<td>3か月以内</td>
+<td class="nw">3か月以内</td>
 <td>相続放棄・限定承認の申述</td>
 <td>被相続人の最後の住所地の家庭裁判所</td>
-<td>民法915条</td>
+<td class="nw">民法915条</td>
 </tr>
 <tr>
-<td>4か月以内</td>
-<td>準確定申告</td>
+<td class="nw">4か月以内</td>
+<td class="nw">準確定申告</td>
 <td>被相続人の死亡当時の納税地の税務署</td>
 <td>所得税法125条</td>
 </tr>
 <tr>
-<td>10か月以内</td>
+<td class="nw">10か月以内</td>
 <td>相続税の申告と納税</td>
 <td>被相続人の住所地の税務署</td>
-<td>相続税法27条</td>
+<td class="nw">相続税法27条</td>
 </tr>
 <tr>
-<td>2年</td>
+<td class="nw">2年</td>
 <td>葬祭費・埋葬料の申請</td>
 <td>市区町村（国民健康保険）、加入していた健康保険</td>
 <td>国民健康保険法110条・健康保険法193条</td>
 </tr>
 <tr>
-<td>3年</td>
+<td class="nw">3年</td>
 <td>生命保険金の請求</td>
-<td>保険会社</td>
-<td>保険法95条</td>
+<td class="nw">保険会社</td>
+<td class="nw">保険法95条</td>
 </tr>
 <tr>
-<td>3年以内</td>
-<td>相続登記</td>
+<td class="nw">3年以内</td>
+<td class="nw">相続登記</td>
 <td>不動産の所在地を管轄する法務局</td>
 <td>不動産登記法76条の2</td>
 </tr>

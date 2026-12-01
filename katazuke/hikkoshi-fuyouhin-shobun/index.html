@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -264,34 +267,34 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>時期</th>
-<th>やること</th>
-<th>窓口</th>
+<th class="nw">時期</th>
+<th class="nw">やること</th>
+<th class="nw">窓口</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>3週間前</td>
+<td class="nw">3週間前</td>
 <td>売る物・譲る物・捨てる物に分ける。買取や出張買取を申し込む</td>
 <td>リユース店・<a class="il" href="https://kurashi-annai.com/katazuke/fuyouhin-uru-kaitori-furima/">フリマアプリ</a></td>
 </tr>
 <tr>
-<td>2週間前</td>
+<td class="nw">2週間前</td>
 <td>粗大ごみを申し込む。金額が決まってから手数料券を買う</td>
 <td>市区町村の粗大ごみ受付センター</td>
 </tr>
 <tr>
-<td>1週間前</td>
+<td class="nw">1週間前</td>
 <td>エアコン・テレビ・冷蔵庫・洗濯機の4品目を手配する</td>
 <td>買った販売店・引越し業者・郵便局と指定引取場所</td>
 </tr>
 <tr>
-<td>収集日の朝</td>
+<td class="nw">収集日の朝</td>
 <td>指定された場所へ出す（大阪市・札幌市は朝8時30分、横浜市は朝8時まで）</td>
-<td>―</td>
+<td class="nw">―</td>
 </tr>
 <tr>
-<td>前日〜当日</td>
+<td class="nw">前日〜当日</td>
 <td>出し残した物を自分で運ぶ</td>
 <td>市の処理施設（予約が要る市もあります）</td>
 </tr>
@@ -328,10 +331,10 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>会社</th>
-<th>引き取る物</th>
-<th>引き取らない物</th>
-<th>料金の記載</th>
+<th class="nw">会社</th>
+<th class="nw">引き取る物</th>
+<th class="nw">引き取らない物</th>
+<th class="nw">料金の記載</th>
 </tr>
 </thead>
 <tbody>
@@ -348,10 +351,10 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <td>金額の記載なし（見積り時に相談）</td>
 </tr>
 <tr>
-<td>日本通運</td>
-<td>なし</td>
+<td class="nw">日本通運</td>
+<td class="nw">なし</td>
 <td>「当社では不用品（粗大ゴミ）のお引き取りは行っておりません」「当社では家電リサイクル品のお引き取りは行っておりません」</td>
-<td>―</td>
+<td class="nw">―</td>
 </tr>
 </tbody>
 </table></div>
@@ -361,24 +364,24 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>市</th>
+<th class="nw">市</th>
 <th>持ち込みの手数料</th>
-<th>予約・受付</th>
+<th class="nw">予約・受付</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>福岡市</td>
+<td class="nw">福岡市</td>
 <td>10kgまでごとに140円</td>
 <td>搬入希望時刻の30分前までに予約。受入は月曜日から日曜日の8時30分から16時00分まで</td>
 </tr>
 <tr>
-<td>札幌市</td>
+<td class="nw">札幌市</td>
 <td>清掃工場・破砕工場・埋立処理場は10kgあたり210円、ごみ資源化工場は140円</td>
 <td>「事前に予約の必要はありません」。清掃工場・破砕工場は月曜日から土曜日の9時00分から16時00分</td>
 </tr>
 <tr>
-<td>名古屋市</td>
+<td class="nw">名古屋市</td>
 <td>10キログラムまでごとに200円（2026年10月1日から270円）</td>
 <td>ごみが出た区の環境事業所で受付。土曜日・日曜日は搬入できない</td>
 </tr>

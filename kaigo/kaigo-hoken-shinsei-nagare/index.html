@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -277,9 +280,9 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>手順</th>
-<th>誰がやるか</th>
-<th>いつ</th>
+<th class="nw">手順</th>
+<th class="nw">誰がやるか</th>
+<th class="nw">いつ</th>
 </tr>
 </thead>
 <tbody>
@@ -300,23 +303,23 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 </tr>
 <tr>
 <td>4 一次判定</td>
-<td>コンピュータ</td>
+<td class="nw">コンピュータ</td>
 <td>調査結果と主治医意見書の一部の項目から（厚生労働省）</td>
 </tr>
 <tr>
 <td>5 二次判定</td>
-<td>介護認定審査会</td>
+<td class="nw">介護認定審査会</td>
 <td>厚生労働大臣が定める基準に従って審査・判定（27条4項〜7項）</td>
 </tr>
 <tr>
 <td>6 結果の通知</td>
-<td>市町村</td>
+<td class="nw">市町村</td>
 <td>申請のあった日から30日以内（27条11項）</td>
 </tr>
 <tr>
 <td>7 ケアプラン作成</td>
 <td>地域包括支援センターか居宅介護支援事業者</td>
-<td>通知のあと</td>
+<td class="nw">通知のあと</td>
 </tr>
 </tbody>
 </table></div>
@@ -331,44 +334,44 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>区分</th>
+<th class="nw">区分</th>
 <th>区分支給限度基準額</th>
 <th>1単位10円のときの額</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>要支援1</td>
-<td>5,032単位</td>
-<td>50,320円</td>
+<td class="nw">要支援1</td>
+<td class="nw">5,032単位</td>
+<td class="nw">50,320円</td>
 </tr>
 <tr>
-<td>要支援2</td>
+<td class="nw">要支援2</td>
 <td>10,531単位</td>
 <td>105,310円</td>
 </tr>
 <tr>
-<td>要介護1</td>
+<td class="nw">要介護1</td>
 <td>16,765単位</td>
 <td>167,650円</td>
 </tr>
 <tr>
-<td>要介護2</td>
+<td class="nw">要介護2</td>
 <td>19,705単位</td>
 <td>197,050円</td>
 </tr>
 <tr>
-<td>要介護3</td>
+<td class="nw">要介護3</td>
 <td>27,048単位</td>
 <td>270,480円</td>
 </tr>
 <tr>
-<td>要介護4</td>
+<td class="nw">要介護4</td>
 <td>30,938単位</td>
 <td>309,380円</td>
 </tr>
 <tr>
-<td>要介護5</td>
+<td class="nw">要介護5</td>
 <td>36,217単位</td>
 <td>362,170円</td>
 </tr>

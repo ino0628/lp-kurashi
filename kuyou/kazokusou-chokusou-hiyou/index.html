@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -273,17 +276,17 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>形式</th>
+<th class="nw">形式</th>
 <th>公表価格の幅（割引なし）</th>
-<th>割引後の最安</th>
-<th>含まれる物の例</th>
+<th class="nw">割引後の最安</th>
+<th class="nw">含まれる物の例</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>直葬（火葬式）</td>
+<td class="nw">直葬（火葬式）</td>
 <td>99,000〜251,900円</td>
-<td>83,600円</td>
+<td class="nw">83,600円</td>
 <td>寝台車、預かり安置2日分、ドライアイス、棺、骨壺、手続きの代行</td>
 </tr>
 <tr>
@@ -299,7 +302,7 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <td>一日葬の内容に加えて安置4日分、会葬礼状60枚まで</td>
 </tr>
 <tr>
-<td>一般葬</td>
+<td class="nw">一般葬</td>
 <td>676,500〜734,800円</td>
 <td>603,900円</td>
 <td>上に加えて案内看板、送迎バス、会葬礼状200枚まで</td>

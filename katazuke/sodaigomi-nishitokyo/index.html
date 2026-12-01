@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -272,66 +275,66 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>品目</th>
-<th>手数料</th>
+<th class="nw">品目</th>
+<th class="nw">手数料</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>ふとん</td>
-<td>200円</td>
+<td class="nw">ふとん</td>
+<td class="nw">200円</td>
 </tr>
 <tr>
 <td>応接用ソファー1人掛け（スプリング入りを除く）</td>
-<td>500円</td>
+<td class="nw">500円</td>
 </tr>
 <tr>
 <td>応接用ソファー2人掛け（スプリング入りを除く）</td>
-<td>1,000円</td>
+<td class="nw">1,000円</td>
 </tr>
 <tr>
 <td>ベッド（スプリング入りや電動式ベッドを除く）</td>
-<td>1,000円</td>
+<td class="nw">1,000円</td>
 </tr>
 <tr>
 <td><a class="il" href="https://kurashi-annai.com/katazuke/mattress-sofa-futon-shobun/">マットレス</a>（スプリング入りを除く）</td>
-<td>200円</td>
+<td class="nw">200円</td>
 </tr>
 <tr>
 <td>自転車※19インチ以上</td>
-<td>1,000円</td>
+<td class="nw">1,000円</td>
 </tr>
 <tr>
 <td>タンス・食器棚・パイプ棚・本棚（120センチメートル未満）</td>
-<td>500円</td>
+<td class="nw">500円</td>
 </tr>
 <tr>
 <td>タンス・食器棚・パイプ棚・本棚（120センチメートル以上）</td>
-<td>1,000円</td>
+<td class="nw">1,000円</td>
 </tr>
 <tr>
 <td>机（学習机含む）</td>
-<td>1,000円</td>
+<td class="nw">1,000円</td>
 </tr>
 <tr>
-<td>いす・座いす</td>
-<td>200円</td>
+<td class="nw">いす・座いす</td>
+<td class="nw">200円</td>
 </tr>
 <tr>
 <td>プラスチック製の衣装箱・衣装ケース（3個まとめると500円）</td>
-<td>200円</td>
+<td class="nw">200円</td>
 </tr>
 <tr>
 <td>敷物類 ※カーペット、ホットカーペット、ござ等（3畳以上）</td>
-<td>500円</td>
+<td class="nw">500円</td>
 </tr>
 <tr>
 <td>オーブンレンジ・電子レンジ</td>
-<td>500円</td>
+<td class="nw">500円</td>
 </tr>
 <tr>
-<td>テレビ台</td>
-<td>500円</td>
+<td class="nw">テレビ台</td>
+<td class="nw">500円</td>
 </tr>
 </tbody>
 </table></div>
@@ -355,8 +358,8 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>出せない物</th>
-<th>行き先</th>
+<th class="nw">出せない物</th>
+<th class="nw">行き先</th>
 </tr>
 </thead>
 <tbody>

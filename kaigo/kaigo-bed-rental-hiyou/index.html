@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -273,7 +276,7 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>種目</th>
+<th class="nw">種目</th>
 <th>1件あたりの月額（全額）</th>
 <th>1割負担のときの目安</th>
 </tr>
@@ -281,33 +284,33 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <tbody>
 <tr>
 <td>特殊寝台（介護ベッド本体）</td>
-<td>8,424円</td>
-<td>約842円</td>
+<td class="nw">8,424円</td>
+<td class="nw">約842円</td>
 </tr>
 <tr>
 <td>特殊寝台付属品（マットレス・柵など）</td>
-<td>1,251円</td>
-<td>約125円</td>
+<td class="nw">1,251円</td>
+<td class="nw">約125円</td>
 </tr>
 <tr>
-<td>床ずれ防止用具</td>
-<td>6,596円</td>
-<td>約660円</td>
+<td class="nw">床ずれ防止用具</td>
+<td class="nw">6,596円</td>
+<td class="nw">約660円</td>
 </tr>
 <tr>
-<td>車いす</td>
-<td>6,895円</td>
-<td>約690円</td>
+<td class="nw">車いす</td>
+<td class="nw">6,895円</td>
+<td class="nw">約690円</td>
 </tr>
 <tr>
-<td>移動用リフト</td>
-<td>16,654円</td>
-<td>約1,665円</td>
+<td class="nw">移動用リフト</td>
+<td class="nw">16,654円</td>
+<td class="nw">約1,665円</td>
 </tr>
 <tr>
 <td>福祉用具全体・利用者1人あたり</td>
-<td>13,384円</td>
-<td>約1,338円</td>
+<td class="nw">13,384円</td>
+<td class="nw">約1,338円</td>
 </tr>
 </tbody>
 </table></div>

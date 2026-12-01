@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -282,48 +285,48 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>手続き</th>
-<th>どんなとき</th>
-<th>手数料</th>
-<th>主な持ち物</th>
-<th>重量税の還付</th>
+<th class="nw">手続き</th>
+<th class="nw">どんなとき</th>
+<th class="nw">手数料</th>
+<th class="nw">主な持ち物</th>
+<th class="nw">重量税の還付</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>永久抹消登録</td>
+<td class="nw">永久抹消登録</td>
 <td>解体した（一時抹消をしていない）</td>
-<td>無料</td>
+<td class="nw">無料</td>
 <td>車検証・ナンバープレート・印鑑証明書・移動報告番号</td>
 <td>あり（同時に申請）</td>
 </tr>
 <tr>
-<td>一時抹消登録</td>
+<td class="nw">一時抹消登録</td>
 <td>乗るのをやめる（解体はしない）</td>
 <td>500円（OSSは450円）</td>
 <td>車検証・ナンバープレート・印鑑証明書</td>
-<td>なし</td>
+<td class="nw">なし</td>
 </tr>
 <tr>
-<td>解体届出</td>
+<td class="nw">解体届出</td>
 <td>一時抹消のあとで解体した</td>
-<td>無料</td>
+<td class="nw">無料</td>
 <td>登録識別情報等通知書・移動報告番号</td>
 <td>あり（同時に申請）</td>
 </tr>
 <tr>
-<td>解体返納（軽）</td>
+<td class="nw">解体返納（軽）</td>
 <td>解体した（車検証を返納していない）</td>
-<td>無料</td>
+<td class="nw">無料</td>
 <td>車検証・ナンバープレート・移動報告番号</td>
-<td>あり</td>
+<td class="nw">あり</td>
 </tr>
 <tr>
 <td>自動車検査証返納届（軽）</td>
-<td>乗るのをやめる</td>
-<td>450円</td>
+<td class="nw">乗るのをやめる</td>
+<td class="nw">450円</td>
 <td>車検証・ナンバープレート</td>
-<td>なし</td>
+<td class="nw">なし</td>
 </tr>
 </tbody>
 </table></div>

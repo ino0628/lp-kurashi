@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -273,25 +276,25 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>何のお金</th>
-<th>誰が決めるか</th>
+<th class="nw">何のお金</th>
+<th class="nw">誰が決めるか</th>
 <th>公表されている額（税込）</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>① 取り外し工事費</td>
-<td>工事を頼む相手</td>
+<td class="nw">工事を頼む相手</td>
 <td>平地置き・ベランダ置きで4,400円（ビックカメラ.com）／セパレート壁掛型・室外機床置き型で6,600円（ケーズデンキ）</td>
 </tr>
 <tr>
 <td>② リサイクル料金</td>
-<td>メーカー</td>
+<td class="nw">メーカー</td>
 <td>主なメーカーは550円〜990円／アクア1,034円・ヤンマー9,900円／指定法人2,000円（家電製品協会）</td>
 </tr>
 <tr>
 <td>③ 収集運搬料金</td>
-<td>小売業者</td>
+<td class="nw">小売業者</td>
 <td>買い替えと同時なら3,300円／引き取りだけなら9,500円（ビックカメラ.com）</td>
 </tr>
 </tbody>
@@ -310,19 +313,19 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <tbody>
 <tr>
 <td>平地置き・ベランダ置き</td>
-<td>4,400円</td>
+<td class="nw">4,400円</td>
 </tr>
 <tr>
 <td>壁面置き・天吊り・屋根置き</td>
-<td>6,600円〜</td>
+<td class="nw">6,600円〜</td>
 </tr>
 <tr>
 <td>二段置き（1台につき）</td>
-<td>7,700円〜</td>
+<td class="nw">7,700円〜</td>
 </tr>
 <tr>
-<td>窓用エアコン</td>
-<td>3,850円</td>
+<td class="nw">窓用エアコン</td>
+<td class="nw">3,850円</td>
 </tr>
 </tbody>
 </table></div>

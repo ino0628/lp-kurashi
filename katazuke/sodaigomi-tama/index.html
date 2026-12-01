@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -275,66 +278,66 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>品目</th>
-<th>手数料</th>
+<th class="nw">品目</th>
+<th class="nw">手数料</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>ふとん・マットレス※中綿のある物（1枚に付き）</td>
-<td>200円</td>
+<td class="nw">200円</td>
 </tr>
 <tr>
 <td>応接用いす（1人掛け）</td>
-<td>400円</td>
+<td class="nw">400円</td>
 </tr>
 <tr>
 <td>応接用いす（2人掛け以上）</td>
-<td>800円</td>
+<td class="nw">800円</td>
 </tr>
 <tr>
 <td>シングル・セミダブルベッド（ベッドマット除く）</td>
-<td>800円</td>
+<td class="nw">800円</td>
 </tr>
 <tr>
 <td>ベッドマット（スプリング付のもの）</td>
-<td>800円</td>
+<td class="nw">800円</td>
 </tr>
 <tr>
 <td>自転車（大人用）※16インチを超えるもの</td>
-<td>600円</td>
+<td class="nw">600円</td>
 </tr>
 <tr>
 <td>タンス・戸棚類（3辺の和が150センチメートル未満）</td>
-<td>400円</td>
+<td class="nw">400円</td>
 </tr>
 <tr>
 <td>タンス・戸棚類（3辺の和が150センチメートル以上200センチメートル未満）</td>
-<td>600円</td>
+<td class="nw">600円</td>
 </tr>
 <tr>
 <td>いす・座いす（1人掛け）</td>
-<td>200円</td>
+<td class="nw">200円</td>
 </tr>
 <tr>
-<td>衣装箱</td>
-<td>200円</td>
+<td class="nw">衣装箱</td>
+<td class="nw">200円</td>
 </tr>
 <tr>
 <td>敷物（4畳半まで）※木製を除く</td>
-<td>200円</td>
+<td class="nw">200円</td>
 </tr>
 <tr>
 <td>電子レンジ（オーブン含む）</td>
-<td>600円</td>
+<td class="nw">600円</td>
 </tr>
 <tr>
-<td>扇風機</td>
-<td>200円</td>
+<td class="nw">扇風機</td>
+<td class="nw">200円</td>
 </tr>
 <tr>
 <td>ベビーカー（乳母車）</td>
-<td>200円</td>
+<td class="nw">200円</td>
 </tr>
 </tbody>
 </table></div>
@@ -360,8 +363,8 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>出せない物</th>
-<th>行き先</th>
+<th class="nw">出せない物</th>
+<th class="nw">行き先</th>
 </tr>
 </thead>
 <tbody>
@@ -370,7 +373,7 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <td>買い換えるお店または過去に購入したお店へ引き取りを依頼。購入店がわからない・遠方の場合は収集業者（株式会社調布清掃 042-339-7753、多摩興運株式会社 042-374-2415、株式会社加藤商事 03-3480-5111）</td>
 </tr>
 <tr>
-<td>パソコン</td>
+<td class="nw">パソコン</td>
 <td>各メーカーへ申し込み（メーカーがない場合はパソコン3R推進協会 03-5282-7685）。市と協定のリネットジャパン株式会社の宅配便回収（パソコンを含めば回収料金無料）</td>
 </tr>
 <tr>
@@ -378,7 +381,7 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <td>廃棄二輪車取扱店またはメーカー等が指定する指定引取場所（二輪車リサイクルコールセンター 050-3000-0727）</td>
 </tr>
 <tr>
-<td>消火器</td>
+<td class="nw">消火器</td>
 <td>一般社団法人日本消火器工業会の特定窓口（市内：株式会社ふじ消防設備 042-376-6511）またはゆうパック専用コールセンター 0120-822-306</td>
 </tr>
 </tbody>

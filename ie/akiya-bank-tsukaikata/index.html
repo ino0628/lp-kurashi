@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -294,46 +297,46 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>自治体</th>
-<th>何に出るか</th>
-<th>上限</th>
+<th class="nw">自治体</th>
+<th class="nw">何に出るか</th>
+<th class="nw">上限</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>五島市</td>
+<td class="nw">五島市</td>
 <td>登録物件の改修・UIターン者（補助対象経費の2分の1以内）</td>
-<td>50万円</td>
+<td class="nw">50万円</td>
 </tr>
 <tr>
-<td>五島市</td>
+<td class="nw">五島市</td>
 <td>登録物件の改修・新婚家庭／貸す側の所有者（2分の1以内）</td>
-<td>100万円</td>
+<td class="nw">100万円</td>
 </tr>
 <tr>
-<td>五島市</td>
+<td class="nw">五島市</td>
 <td>家財処分・運搬と処分、処分後の清掃（2分の1以内）</td>
-<td>20万円</td>
+<td class="nw">20万円</td>
 </tr>
 <tr>
-<td>北杜市</td>
+<td class="nw">北杜市</td>
 <td>所有者の家財処分と、購入者・賃借者のリフォーム</td>
 <td>合算して100万円</td>
 </tr>
 <tr>
-<td>加古川市</td>
+<td class="nw">加古川市</td>
 <td>登録物件の改修・市街化区域、工事費100万円以上（3分の1）</td>
-<td>50万円</td>
+<td class="nw">50万円</td>
 </tr>
 <tr>
-<td>御殿場市</td>
+<td class="nw">御殿場市</td>
 <td>移住者が買った空き家のリフォームや建替えの解体（3分の1）</td>
-<td>50万円</td>
+<td class="nw">50万円</td>
 </tr>
 <tr>
-<td>御殿場市</td>
+<td class="nw">御殿場市</td>
 <td>同じ工事で、中学生未満の子がいる世帯（2分の1）</td>
-<td>80万円</td>
+<td class="nw">80万円</td>
 </tr>
 </tbody>
 </table></div>

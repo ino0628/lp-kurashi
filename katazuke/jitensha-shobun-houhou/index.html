@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -263,10 +266,10 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>方法</th>
-<th>費用の目安</th>
-<th>手間</th>
-<th>向いている場合</th>
+<th class="nw">方法</th>
+<th class="nw">費用の目安</th>
+<th class="nw">手間</th>
+<th class="nw">向いている場合</th>
 </tr>
 </thead>
 <tbody>
@@ -280,10 +283,10 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <td>販売店に持ち込む</td>
 <td>有料（額は店で確認）</td>
 <td>店まで自分で運ぶ</td>
-<td>買い替えと同時</td>
+<td class="nw">買い替えと同時</td>
 </tr>
 <tr>
-<td>買取に出す</td>
+<td class="nw">買取に出す</td>
 <td>0円〜（値が付けば収入）</td>
 <td>査定に出す。年式と車種の条件がある</td>
 <td>4年以内のスポーツ車、7年以内の電動アシスト</td>
@@ -292,11 +295,11 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <td>人に譲る・フリマで売る</td>
 <td>0円（送料は別）</td>
 <td>譲渡証明書を渡し、相手が登録し直す</td>
-<td>まだ乗れる</td>
+<td class="nw">まだ乗れる</td>
 </tr>
 <tr>
-<td><a class="il" href="https://kurashi-annai.com/katazuke/fuyouhin-kaishu-ryokin-gyousha/">不用品回収</a>業者</td>
-<td>見積で確認</td>
+<td class="nw"><a class="il" href="https://kurashi-annai.com/katazuke/fuyouhin-kaishu-ryokin-gyousha/">不用品回収</a>業者</td>
+<td class="nw">見積で確認</td>
 <td>敷地から運び出してもらえる</td>
 <td>量が多い。運び出せない</td>
 </tr>
@@ -311,34 +314,34 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>市</th>
-<th>自転車</th>
+<th class="nw">市</th>
+<th class="nw">自転車</th>
 <th>電動アシスト自転車のバッテリー</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>大阪市</td>
-<td>400円</td>
+<td class="nw">大阪市</td>
+<td class="nw">400円</td>
 <td>はずして出す（本体は700円）</td>
 </tr>
 <tr>
-<td>さいたま市</td>
-<td>550円</td>
+<td class="nw">さいたま市</td>
+<td class="nw">550円</td>
 <td>付けたまま出せる</td>
 </tr>
 <tr>
-<td>千葉市</td>
+<td class="nw">千葉市</td>
 <td>780円（15インチ以上）</td>
-<td>―</td>
+<td class="nw">―</td>
 </tr>
 <tr>
-<td>名古屋市</td>
+<td class="nw">名古屋市</td>
 <td>500円。2026年10月の収集分から1,000円</td>
-<td>―</td>
+<td class="nw">―</td>
 </tr>
 <tr>
-<td>横浜市</td>
+<td class="nw">横浜市</td>
 <td>大人用・子供用・電動を問わず粗大ごみ</td>
 <td>市では収集しない</td>
 </tr>

@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -265,36 +268,36 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>項目</th>
-<th>何の費用か</th>
+<th class="nw">項目</th>
+<th class="nw">何の費用か</th>
 <th>木造30坪での目安</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>本体工事</td>
+<td class="nw">本体工事</td>
 <td>建物の解体、基礎の撤去、整地</td>
 <td>坪2.5万〜3万円（30坪で75万〜90万円）</td>
 </tr>
 <tr>
-<td>廃棄物の処分</td>
+<td class="nw">廃棄物の処分</td>
 <td>木くず・コンクリート殻の運搬と処分</td>
 <td><strong>20万〜40万円</strong></td>
 </tr>
 <tr>
-<td>養生・足場</td>
+<td class="nw">養生・足場</td>
 <td>防音・防じんのシートと足場</td>
 <td>10万〜20万円</td>
 </tr>
 <tr>
-<td>付帯工事</td>
+<td class="nw">付帯工事</td>
 <td>塀・庭木・物置・カーポート・浄化槽</td>
 <td>10万〜20万円</td>
 </tr>
 <tr>
-<td>諸経費</td>
-<td>届出、現場管理</td>
-<td>5万〜10万円</td>
+<td class="nw">諸経費</td>
+<td class="nw">届出、現場管理</td>
+<td class="nw">5万〜10万円</td>
 </tr>
 </tbody>
 </table></div>

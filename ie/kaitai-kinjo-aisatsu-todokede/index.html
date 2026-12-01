@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -267,17 +270,17 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>法律</th>
+<th class="nw">法律</th>
 <th>解体で関係しやすい作業</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>騒音規制法</td>
+<td class="nw">騒音規制法</td>
 <td>バックホウ（定格出力80kW以上）、トラクターショベル（70kW以上）、ブルドーザー（40kW以上）、さく岩機、空気圧縮機（15kW以上）ほか</td>
 </tr>
 <tr>
-<td>振動規制法</td>
+<td class="nw">振動規制法</td>
 <td>鋼球を使用して建築物その他の工作物を破壊する作業、ブレーカー（手持式のものを除く）ほか</td>
 </tr>
 </tbody>
@@ -295,27 +298,27 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>自治体</th>
-<th>対象</th>
-<th>近隣説明の期限</th>
-<th>説明する範囲</th>
+<th class="nw">自治体</th>
+<th class="nw">対象</th>
+<th class="nw">近隣説明の期限</th>
+<th class="nw">説明する範囲</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>江東区</td>
+<td class="nw">江東区</td>
 <td>解体床面積の合計80㎡以上</td>
 <td>工事開始の7日前まで</td>
 <td>敷地境界線から建物の高さの水平距離（10mに満たない場合は10m）の範囲内の居住者・事業者・公共施設の管理者</td>
 </tr>
 <tr>
-<td>世田谷区</td>
+<td class="nw">世田谷区</td>
 <td>特定建設作業を伴う解体、建設リサイクル法の届出が必要な工事、大気汚染防止法の石綿除去の届出が必要な工事</td>
 <td>工事開始日から3日前まで</td>
 <td>建築物等の高さの2倍の範囲（30mを超える場合は30mの範囲内）</td>
 </tr>
 <tr>
-<td>千代田区</td>
+<td class="nw">千代田区</td>
 <td>解体床面積80㎡以上</td>
 <td>規模により14日前または5日前（高さ20m超かつ3,000㎡以上は14日前、それ以外は5日前）</td>
 <td>木造は敷地境界から10m、それ以外は建物の高さの範囲＋その中の町会</td>

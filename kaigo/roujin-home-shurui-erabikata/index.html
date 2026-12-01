@@ -60,7 +60,10 @@ h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
 .body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
 .body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
 .body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px}.tw>table{margin:0}
+/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
+@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
 .lead{font-size:16px;color:var(--ink);margin:0 0 20px}
 .sec{font-size:20px;margin:28px 0 10px}
 /* トップ */
@@ -264,10 +267,10 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <div class="tw"><table>
 <thead>
 <tr>
-<th>種類</th>
-<th>根拠法</th>
-<th>入れる条件</th>
-<th>特徴</th>
+<th class="nw">種類</th>
+<th class="nw">根拠法</th>
+<th class="nw">入れる条件</th>
+<th class="nw">特徴</th>
 </tr>
 </thead>
 <tbody>
@@ -280,13 +283,13 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <tr>
 <td>介護老人保健施設（老健）</td>
 <td>介護保険法8条28項（都道府県知事の許可）</td>
-<td>要介護1以上</td>
+<td class="nw">要介護1以上</td>
 <td>家に帰るための支援が必要な人が対象</td>
 </tr>
 <tr>
-<td>介護医療院</td>
+<td class="nw">介護医療院</td>
 <td>介護保険法8条29項（都道府県知事の許可）</td>
-<td>要介護1以上</td>
+<td class="nw">要介護1以上</td>
 <td>長期の療養が必要な人が対象</td>
 </tr>
 <tr>
@@ -304,7 +307,7 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <tr>
 <td>住宅型有料老人ホーム</td>
 <td>老人福祉法29条（届出）</td>
-<td>ホームごと</td>
+<td class="nw">ホームごと</td>
 <td>介護は外部の事業者と別に契約する</td>
 </tr>
 <tr>
