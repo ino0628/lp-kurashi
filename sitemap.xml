@@ -4,7 +4,7 @@
   <url><loc>https://kurashi-annai.com/junban/</loc><lastmod>2026-09-09</lastmod><priority>0.9</priority></url>
   <url><loc>https://kurashi-annai.com/ie/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://kurashi-annai.com/katazuke/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
-  <url><loc>https://kurashi-annai.com/kuyou/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority></url>
+  <url><loc>https://kurashi-annai.com/kuyou/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://kurashi-annai.com/souzoku/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority></url>
   <url><loc>https://kurashi-annai.com/kaigo/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority></url>
   <url><loc>https://kurashi-annai.com/hikkoshi/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority></url>
@@ -13,10 +13,14 @@
   <url><loc>https://kurashi-annai.com/haka/</loc><lastmod>2026-09-09</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/jikka/</loc><lastmod>2026-09-09</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/kaitai/</loc><lastmod>2026-09-09</lastmod><priority>0.7</priority></url>
+  <url><loc>https://kurashi-annai.com/katazuke/sodaigomi-dashikata-ryokin/</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/ie/octopus-energy-hyouban/</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/ie/kyutouki-koukan-dokoni-tanomu/</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/ie/kinraisa-oyugadenai-chigai/</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
+  <url><loc>https://kurashi-annai.com/katazuke/jitensha-shobun-houhou/</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/katazuke/jikka-gakki-piano-audio-uru/</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
+  <url><loc>https://kurashi-annai.com/katazuke/hikkoshi-fuyouhin-shobun/</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
+  <url><loc>https://kurashi-annai.com/kuyou/butsudan-shobun-houhou-hiyou/</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/katazuke/audio-kaitoriya-hyouban/</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/ie/toilet-koukan-hiyou/</loc><lastmod>2026-12-03</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/hikkoshi/tenshutsu-todoke-tennyu-todoke/</loc><lastmod>2026-12-03</lastmod><priority>0.7</priority></url>
@@ -72,7 +76,6 @@
   <url><loc>https://kurashi-annai.com/katazuke/sodaigomi-hachioji/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/katazuke/sodaigomi-fuchu/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/katazuke/sodaigomi-edogawa/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
-  <url><loc>https://kurashi-annai.com/katazuke/sodaigomi-dashikata-ryokin/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/katazuke/sodaigomi-chuo/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/katazuke/sodaigomi-chofu/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/katazuke/sodaigomi-chiyoda/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
@@ -106,7 +109,6 @@
   <url><loc>https://kurashi-annai.com/ie/kagi-koukan-hiyou/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/katazuke/kaden-4hinmoku-shobun-ryokin/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/souzoku/jun-kakutei-shinkoku-toha/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
-  <url><loc>https://kurashi-annai.com/katazuke/jitensha-shobun-houhou/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/souzoku/jihitsu-yuigon-kakikata-hokan/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/souzoku/isan-bunkatsu-kyougisho-kakikata/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/souzoku/iryuubun-toha-keisan/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
@@ -119,7 +121,6 @@
   <url><loc>https://kurashi-annai.com/hikkoshi/hikkoshi-ikkatsu-mitsumori-hikaku/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/hikkoshi/hikkoshi-hiyou-souba/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/hikkoshi/hikkoshi-hikari-kaisen/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
-  <url><loc>https://kurashi-annai.com/katazuke/hikkoshi-fuyouhin-shobun/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/hikkoshi/hikkoshi-denki-gas-suido/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/kuyou/hakajimai-hojokin-jichitai/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/kuyou/hakajimai-hiyou-dare-ga-harau/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
@@ -132,7 +133,6 @@
   <url><loc>https://kurashi-annai.com/katazuke/fuyouhin-uru-kaitori-furima/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/katazuke/fuyouhin-kaishu-ryokin-gyousha/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/ie/denryoku-gaisha-hikaku/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
-  <url><loc>https://kurashi-annai.com/kuyou/butsudan-shobun-houhou-hiyou/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/kuyou/boseki-nedan-souba/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/ie/akiya-kasai-hoken/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/ie/akiya-bank-tsukaikata/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
