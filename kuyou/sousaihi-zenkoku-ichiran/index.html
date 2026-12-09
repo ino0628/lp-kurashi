@@ -21,249 +21,495 @@
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://kurashi-annai.com/#org", "name": "くらし案内ドットコム", "url": "https://kurashi-annai.com/"}, {"@type": "WebSite", "@id": "https://kurashi-annai.com/#website", "url": "https://kurashi-annai.com/", "name": "くらし案内ドットコム", "inLanguage": "ja", "publisher": {"@id": "https://kurashi-annai.com/#org"}}, {"@type": "Article", "@id": "https://kurashi-annai.com/kuyou/sousaihi-zenkoku-ichiran/#article", "headline": "葬祭費はいくら？ 全国の市区と都道府県の一覧。国民健康保険は2万〜7万円、後期高齢者医療は2万〜5万円", "description": "葬祭費の額を、東京23区・政令市・県庁所在地の74市区と47都道府県の後期高齢者医療で一覧にしました。国民健康保険は2万〜7万円、後期高齢者医療は2万〜5万円。火葬だけで出るかも市区町村で違います。", "inLanguage": "ja", "mainEntityOfPage": "https://kurashi-annai.com/kuyou/sousaihi-zenkoku-ichiran/", "image": "https://kurashi-annai.com/img/cat_kuyou.jpg", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "author": {"@type": "Organization", "name": "くらし案内ドットコム事務局", "url": "https://kurashi-annai.com/"}, "publisher": {"@id": "https://kurashi-annai.com/#org"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "くらし案内ドットコム", "item": "https://kurashi-annai.com/"}, {"@type": "ListItem", "position": 2, "name": "お墓と供養", "item": "https://kurashi-annai.com/kuyou/"}, {"@type": "ListItem", "position": 3, "name": "葬祭費はいくら？ 全国の市区と都道府県の一覧。国民健康保険は2万〜7万円、後期高齢者医療は2万〜5万円", "item": "https://kurashi-annai.com/kuyou/sousaihi-zenkoku-ichiran/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "葬祭費は全国一律ですか", "acceptedAnswer": {"@type": "Answer", "text": "一律ではありません。国民健康保険は市区町村が、後期高齢者医療は都道府県ごとの広域連合が額を決め、国民健康保険は2万〜7万円、後期高齢者医療は2万〜5万円です。"}}, {"@type": "Question", "name": "東京23区の葬祭費はいくら？", "acceptedAnswer": {"@type": "Answer", "text": "国民健康保険の葬祭費は23区どこも7万円です。75歳以上の後期高齢者医療は広域連合の5万円で、目黒区のように区が上乗せして7万円にしている所もあります。"}}, {"@type": "Question", "name": "75歳以上の葬祭費はいくら？", "acceptedAnswer": {"@type": "Answer", "text": "後期高齢者医療の葬祭費は都道府県で決まり、27都府県が5万円、11道県が3万円、9県が2万円です。"}}, {"@type": "Question", "name": "直葬（火葬だけ）でも葬祭費はもらえる？", "acceptedAnswer": {"@type": "Answer", "text": "市区町村で違います。相模原市・岡山市は火葬だけでも対象、津市は火葬だけ・直葬を対象外と案内しています。住んでいた市区町村の窓口で確かめてください。"}}, {"@type": "Question", "name": "葬祭費の申請期限はいつまで？", "acceptedAnswer": {"@type": "Answer", "text": "葬儀を行った日の翌日から2年です。過ぎると時効で受け取れません。"}}]}]}</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3135938323875469" crossorigin="anonymous"></script><script async src="https://www.googletagmanager.com/gtag/js?id=G-NTZ29WC1BH"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());var __tt={};try{var __q=new URLSearchParams(location.search);if(__q.get('me')==='1')localStorage.setItem('kai_internal','1');if(__q.get('me')==='0')localStorage.removeItem('kai_internal');if(localStorage.getItem('kai_internal')==='1')__tt={'traffic_type':'internal'};if(location.hostname.indexOf('kurashi-annai.com')===-1)__tt={'traffic_type':'internal'};}catch(e){}gtag("config","G-NTZ29WC1BH",Object.assign({"send_page_view":true},__tt));</script><script type="text/javascript">try{if(localStorage.getItem("kai_internal")!=="1"&&location.hostname.indexOf("kurashi-annai.com")!==-1){(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", "yfoi6i7z3t");}}catch(e){}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#243b53;--sub:#5b6b7b;--line:#e6e2da;--accent:#2a7f62;--accent-dk:#2f6f4e;--bg:#fbf8f3;--card:#fff;--soft:#eaf4ef;--warm:#fff4e5;--r:16px}
+/* くらし案内ドットコム の見た目の正本（12-09 業界の型で作り直し）。
+   hub.py（本体）と build.py（LP・図）がビルドで <style> に差し込む。外から読ませない（LP は別のドメイン）。
+   値はこのファイルの :root だけで持つ。主色・書体はオーナーの選択で差し替える（設計図 3章）。
+   区切り: 「@tokens」の印から「@end」の印までは LP にも入る。「@fig」の区画は記事の図（本体と箱の記事）。残りは本体だけ。 */
+
+/*@tokens*/
+:root{
+  /* 色（設計図 3章の表の外の色は使わない） */
+  --bg:#ffffff;--ink:#2b2b2b;--sub:#666666;--line:#d9ddda;--field:#949494;--face:#f4f5f3;
+  --accent:#1f6b52;--accent-dk:#17533f;--tint:#e9f2ee;--act:#c2410c;--act-dk:#9a3412;--mark:#fff1a8;--h3line:#c4cbc7;--tline:#d0d5d2;
+  /* 書体（案A＝OS のゴシック。Web フォントは読まない） */
+  --font:"Hiragino Kaku Gothic ProN","Hiragino Sans",Meiryo,sans-serif;
+  /* 文字の段 */
+  --f12:12px;--f14:14px;--f15:15px;--f16:16px;--fbody:17px;--fh3:20px;--fh2:22px;--fh1:28px;
+  /* 角丸は2つだけ */
+  --r0:0;--r4:4px;
+  /* 組 */
+  --wrap:1120px;--colmain:760px;--colside:300px;--colgap:60px;
+  /* 昔の名前（図と LP の部品が読む）→ 新しい値へ */
+  --soft:var(--tint);--card:#fff;--r:var(--r4);--accent-ink:#fff;--muted:var(--sub)
+}
+@media (max-width:720px){:root{--fbody:16px;--fh3:18px;--fh2:20px;--fh1:20px}}  /* スマホの h1 は 20px（AA・FF の実測・12-09 v2） */
+/*@end*/
+
+/* ---------- 土台 ---------- */
 *{box-sizing:border-box}
-body{margin:0;font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic",Meiryo,sans-serif;color:var(--ink);background:var(--bg);line-height:1.85;-webkit-text-size-adjust:100%}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--font);color:var(--ink);background:var(--bg);font-size:var(--f16);line-height:1.8;word-break:normal;line-break:strict;overflow-wrap:break-word}
 a{color:var(--accent)}
 img{max-width:100%;height:auto;display:block}
-header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:40}
-.wrap{max-width:880px;margin:0 auto;padding:0 20px}
-.brand{display:flex;align-items:center;justify-content:space-between;gap:10px;height:58px}
-.brand a.name{font-weight:800;font-size:17px;color:var(--ink);text-decoration:none;white-space:nowrap;display:flex;align-items:center;gap:8px}
-.brand a.name .mark{width:28px;height:28px;display:inline-flex}.mk{width:100%;height:100%;display:block}
-.brand .tag{font-size:12px;color:var(--sub);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-nav.hubs{border-top:1px solid var(--line);background:#fff}
-nav.hubs ul{list-style:none;margin:0 auto;padding:0 20px;display:flex;gap:2px;overflow-x:auto;max-width:880px;scrollbar-width:none}
-nav.hubs ul::-webkit-scrollbar{display:none}
-nav.hubs li{flex:0 0 auto}
-nav.hubs a{display:block;padding:10px 10px;font-size:13px;font-weight:700;color:var(--sub);text-decoration:none;border-bottom:3px solid transparent;white-space:nowrap}
-nav.hubs a.on,nav.hubs a:hover{color:var(--accent);border-bottom-color:var(--accent)}
-main{padding:20px 0 40px}
-.crumb{font-size:12px;color:var(--sub);margin:0 0 12px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wrap{max-width:calc(var(--wrap) + 48px);margin:0 auto;padding:0 24px}
+/* BudouX の <wbr> を入れた見出しとカードの題だけ、文節で折る */
+.bx,.body h2,.body h3{word-break:keep-all;overflow-wrap:anywhere}
+
+/* ---------- ヘッダー（白64）＋分類の帯（主色44） ---------- */
+header.hd{background:#fff;border-bottom:1px solid var(--line)}
+.hd-in{display:flex;align-items:center;justify-content:space-between;gap:24px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);min-width:0}
+.logo .mk{width:30px;height:30px;flex:0 0 30px;color:var(--accent)}
+.logo .ln{display:block;font-size:20px;line-height:1.3;font-weight:700;white-space:nowrap;letter-spacing:0}
+.logo .ln b{color:var(--accent);font-weight:700}
+.srch{display:flex;width:360px;height:40px;border:1px solid var(--field);border-radius:var(--r4);background:#fff;overflow:hidden}
+.srch input{flex:1;min-width:0;border:0;padding:0 12px;font:inherit;font-size:var(--f15);color:var(--ink);background:transparent;-webkit-appearance:none;appearance:none}
+.srch input:focus{outline:none}
+.srch:focus-within{outline:2px solid var(--accent);outline-offset:1px}
+.srch button{flex:0 0 44px;border:0;background:none;color:var(--ink);cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
+.srch button svg,.hd-s svg,.hd-m summary svg{width:20px;height:20px}
+.hd-s,.hd-m{display:none}
+nav.cats{background:var(--accent);position:sticky;top:0;z-index:40}
+nav.cats ul{list-style:none;margin:0 auto;padding:0 24px;max-width:calc(var(--wrap) + 48px);display:flex;height:44px;overflow-x:auto;scrollbar-width:none}
+nav.cats ul::-webkit-scrollbar{display:none}
+nav.cats li{flex:0 0 auto;display:flex}
+nav.cats li+li{border-left:1px solid rgba(255,255,255,.3)}
+nav.cats a{display:flex;align-items:center;padding:0 18px;color:#fff;font-size:var(--f15);font-weight:700;text-decoration:none;white-space:nowrap;line-height:1}
+nav.cats a:hover{background:var(--accent-dk)}
+nav.cats a.on{background:var(--accent-dk)}
+
+/* ---------- 2列組（760＋300・1120） ---------- */
+main{padding:24px 0 48px}
+.full{margin-bottom:32px}
+.cols{display:grid;grid-template-columns:minmax(0,var(--colmain)) var(--colside);gap:var(--colgap);justify-content:space-between}
+.cols>.main{min-width:0}
+.side{min-width:0}
+@media (max-width:1024px){.cols{grid-template-columns:minmax(0,1fr)}.side{margin-top:24px}}
+
+/* ---------- 区画の見出し（トップ・分類・記事の終わり）＝ h2 と同じ形 ---------- */
+.sec{font-size:var(--fh2);line-height:1.45;font-weight:700;margin:48px 0 16px;padding:10px 16px;border-left:6px solid var(--accent)}
+.main>.sec:first-child,.main>section:first-child>.sec:first-child,.cols>.main>section:first-child>.sech:first-child{margin-top:0}
+.sech{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:48px 0 16px;padding:10px 16px;border-left:6px solid var(--accent)}
+.sech h2{font-size:var(--fh2);line-height:1.45;font-weight:700;margin:0}
+.sech a{font-size:var(--f14);font-weight:700;text-decoration:none;white-space:nowrap}
+.go{font-size:var(--f14);font-weight:700;margin:12px 0 0}
+.go a{text-decoration:none}
+.lead{font-size:var(--fbody);margin:0 0 24px}
+
+/* ---------- パンくず・分類名・h1・発信元 ---------- */
+.crumb{font-size:var(--f12);line-height:1.6;color:var(--sub);margin:0 0 16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .crumb a{color:var(--sub);text-decoration:none}
-h1{font-size:25px;line-height:1.4;margin:0 0 10px;letter-spacing:.01em}
-.meta{font-size:12.5px;color:var(--sub);margin:0 0 16px;display:flex;gap:8px;align-items:center}.meta .mk{width:18px;height:18px}
-.meta .edition{font-weight:700;color:var(--accent)}
-.banner{border-radius:var(--r);overflow:hidden;margin:0 0 18px;background:#eee}
-.banner img{width:100%;aspect-ratio:1344/768;object-fit:cover}
-.prnote{font-size:12.5px;color:var(--muted,#6b7280);margin:-4px 0 12px}
-.answer{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;margin:0 0 22px;font-size:15.5px;line-height:1.9;box-shadow:0 1px 0 rgba(0,0,0,.02)}
-.answer b{display:block;font-size:12px;color:var(--accent);margin:0 0 4px;letter-spacing:.06em}
-.answer p{margin:0}
-.body h2{font-size:20px;margin:34px 0 12px;padding:2px 0 2px 12px;border-left:5px solid var(--accent);border-radius:2px;line-height:1.45}
-.body h3{font-size:16.5px;margin:22px 0 8px}
-.body p{margin:0 0 14px;font-size:15.5px}
-.body ul,.body ol{padding-left:22px;font-size:15.5px}
-.body li{margin:0 0 6px}
-.body table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
-.body th{background:#f3efe7;text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line)}
-.body td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
-.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 16px;background:linear-gradient(to right,var(--bg) 30%,rgba(251,248,243,0)) left center,linear-gradient(to left,var(--bg) 30%,rgba(251,248,243,0)) right center,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.16),rgba(0,0,0,0)) left center,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.16),rgba(0,0,0,0)) right center;background-repeat:no-repeat;background-size:40px 100%,40px 100%,14px 100%,14px 100%;background-attachment:local,local,scroll,scroll}/* 右に続きがある時だけ端に影（横に動かせる合図） */.tw>table{margin:0}
-/* 12-01 スマホで表の列が細く縮み、1行1〜2文字の縦書きのように崩れた（オーナー指摘）→ マスに最低限の幅。入りきらない表は .tw の中だけ横に動く */
-.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}.body .nw{white-space:nowrap;min-width:0}
-@media (max-width:560px){.body th,.body td{padding:7px 8px}.body table{font-size:13.5px}}
-.lead{font-size:16px;color:var(--ink);margin:0 0 20px}
-.sec{font-size:20px;margin:28px 0 10px}
-/* トップ */
-.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:22px;align-items:center;padding:8px 0 6px}
-.hero h1{font-size:clamp(22px,3.2vw,28px);line-height:1.35;margin:0 0 12px;white-space:nowrap}
-.hero h1 .nw{display:inline-block;white-space:nowrap}
-.hero .lead{font-size:15.5px;margin:0 0 16px;color:var(--sub)}
-.hero img{border-radius:var(--r);aspect-ratio:1344/768;object-fit:cover}
-.btns{display:flex;gap:10px;flex-wrap:wrap}
-.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:22px 0 6px}
-.trust div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:12.5px;color:var(--sub);text-align:center}
-.trust b{display:block;font-size:15px;color:var(--ink)}
-.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:12px 0 0}
-.tile{display:block;background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;text-decoration:none;color:var(--ink);transition:transform .15s}
-.tile:hover{transform:translateY(-2px)}
-.tile img{aspect-ratio:1/1;object-fit:cover;width:100%}
-.tile .t{padding:12px 14px 14px}
-.tile b{display:block;font-size:16px;margin:0 0 2px}
-.tile span{font-size:12.5px;color:var(--sub);line-height:1.6;display:block}
-.boxes{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:6px 0 0}
-.boxc{display:block;background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;text-decoration:none;color:var(--ink)}
-.boxc img{aspect-ratio:4/3;object-fit:cover;width:100%}
-.boxc .t{padding:12px 14px 14px}
-.boxc b{display:block;font-size:16px;margin:0 0 4px}
-.boxc span{display:block;font-size:12.5px;color:var(--sub);line-height:1.6;margin:0 0 10px}
-.boxc em{display:inline-block;font-style:normal;background:var(--accent);color:#fff;font-weight:700;font-size:13px;padding:9px 14px;border-radius:9px}
-@media (max-width:720px){.boxes{grid-template-columns:1fr}.boxc{display:grid;grid-template-columns:110px 1fr}.boxc img{aspect-ratio:1/1;height:100%}}
-.about{background:var(--warm);border-radius:var(--r);padding:20px 22px;margin:26px 0 0;font-size:15px}
-.about b{display:block;font-size:17px;margin:0 0 6px}
-.about p{margin:0 0 8px}
-.feature{display:grid;grid-template-columns:1fr 1.4fr;gap:16px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:16px;margin:22px 0 0}
-.feature img{border-radius:12px;aspect-ratio:1344/768;object-fit:cover}
-.feature .fl{font-size:12px;font-weight:700;color:var(--accent);letter-spacing:.06em}
-.feature h2{font-size:18px;margin:4px 0 6px}
-.feature h2 a{color:var(--ink);text-decoration:none}
-.feature p{margin:0 0 8px;font-size:14px;color:var(--sub)}
-.more{font-size:13.5px;font-weight:700;text-decoration:none}
-/* 順番の1画面 */
-ol.order{list-style:none;padding:0;margin:0 0 8px;counter-reset:s}
-ol.order li{position:relative;padding:0 0 22px 56px;margin:0}
-ol.order li::before{counter-increment:s;content:counter(s);position:absolute;left:0;top:2px;width:40px;height:40px;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;font-size:17px;display:flex;align-items:center;justify-content:center}
-ol.order li::after{content:"";position:absolute;left:19px;top:46px;bottom:0;width:2px;background:var(--line)}
-ol.order li:last-child::after{display:none}
-ol.order .when{font-size:12.5px;font-weight:700;color:var(--sub);letter-spacing:.04em}
-ol.order h2{font-size:18px;margin:2px 0 6px;padding:0;border:0}
-ol.order h2 a{color:var(--ink);text-decoration:none}
-ol.order p{margin:0 0 8px;font-size:14.5px}
-.chips{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 4px}
-.chip{display:inline-block;font-size:12px;font-weight:700;color:var(--accent);background:var(--soft);border-radius:999px;padding:2px 10px}
-.chip.lnk{text-decoration:none}
-.soonchip{color:#9aa5b1;background:#f0efe9}
-.go{font-size:13.5px;font-weight:700}
-/* 分類・章 */
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0 0}
-.hub{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;text-decoration:none;color:var(--ink)}
-.hub b{display:block;font-size:15.5px;margin:0 0 4px;color:var(--accent)}
-.hub span{font-size:13px;color:var(--sub)}
-.hub.soon{color:#9aa5b1;border-style:dashed;background:transparent}
-.hub.soon b{color:#9aa5b1}
-/* 記事カード */
-.cards{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:10px 0 0}
-.card{display:block;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none;color:var(--ink)}
-.card img{aspect-ratio:1344/768;object-fit:cover;width:100%;background:#eee}
-.card .t{padding:12px 14px 14px}.card:not(:has(img)){border-top:4px solid var(--soft)}.card:not(:has(img)) .t{padding:14px 16px 16px}
-.card b{display:block;font-size:15px;line-height:1.5;margin:0 0 4px}
-.card span{font-size:12.5px;color:var(--sub);display:block;line-height:1.6}
-.ctabox{background:var(--soft);border-radius:var(--r);padding:20px 18px;margin:26px 0 0;text-align:center}
-.ctabox p{margin:0 0 10px;font-size:14.5px;font-weight:700}
-.cta{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;padding:13px 22px;border-radius:10px;font-size:15px}
-.cta.ghost{background:#fff;color:var(--ink);border:2px solid var(--accent)}
-.soon{background:#fff;border:1px dashed var(--line);border-radius:14px;padding:16px;font-size:14px;color:var(--sub);margin:18px 0 0}
-.srcs{font-size:12px;color:var(--sub);margin:26px 0 0;border-top:1px dashed var(--line);padding-top:10px}
-.srcs ol{padding-left:18px;margin:6px 0 0}
-.srcs li{margin:0 0 4px;word-break:break-all}
-.author{display:flex;gap:14px;align-items:flex-start;font-size:13.5px;color:var(--sub);background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:24px 0 0}
-.author .av{flex:0 0 44px;width:44px;height:44px}
-.author b{color:var(--ink)}
-footer{border-top:1px solid var(--line);background:#fff;padding:22px 0 30px;font-size:12.5px;color:var(--sub)}
-footer .cols{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-footer a{color:var(--sub)}
-footer ul{list-style:none;padding:0;margin:6px 0 0}
-footer li{margin:0 0 4px}
-footer .copy{margin:18px 0 0;padding-top:12px;border-top:1px solid var(--line);font-size:12px;color:#9aa5b1;text-align:center}
-@media (max-width:720px){h1{font-size:22px}.hero{grid-template-columns:1fr}.hero h1{font-size:24px;white-space:normal}.hero img{order:-1}.trust{grid-template-columns:1fr 1fr}.tiles{grid-template-columns:1fr 1fr;gap:10px}.tile b{font-size:15px}.grid,.cards{grid-template-columns:1fr}.feature{grid-template-columns:1fr}footer .cols{grid-template-columns:1fr}ol.order li{padding-left:50px}ol.order li::before{width:36px;height:36px;font-size:15px}ol.order li::after{left:17px}}
-/* 検索 */
-.srch{display:flex;gap:8px;padding:0 0 10px}
-.srch input{flex:1;min-width:0;height:42px;border:1.5px solid var(--line);border-radius:12px;padding:0 14px;font-size:15px;background:#fff;color:var(--ink);-webkit-appearance:none;appearance:none}
-.srch input:focus{outline:2px solid var(--accent);border-color:transparent}
-.srch button{height:42px;padding:0 16px;border:0;border-radius:12px;background:var(--accent);color:#fff;font-weight:700;font-size:14px;cursor:pointer;white-space:nowrap}
-.srch.big{padding:0;margin:0 0 6px}
-.srch.big input{height:52px;font-size:16px;border-color:var(--accent);box-shadow:0 2px 10px rgba(0,0,0,.05)}
-.srch.big input::placeholder{color:#9aa5b1}
-.srch.big button{height:52px;padding:0 20px;font-size:15px}
-.ex{font-size:12.5px;color:var(--sub);margin:6px 0 0;line-height:2}
-.ex a{color:var(--accent);text-decoration:none;margin-right:10px;white-space:nowrap}
-.rs{margin:14px 0 0}
-.rs .cnt{font-size:14px;color:var(--sub);margin:0 0 8px}
-.rs .r{display:block;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:0 0 10px;text-decoration:none;color:var(--ink)}
-.rs .r:hover{border-color:var(--accent)}
-.rs .r b{display:block;font-size:15.5px;line-height:1.5;margin:0 0 4px}
-.rs .r span{display:block;font-size:13px;color:var(--sub);line-height:1.6}
-.rs .r em{display:inline-block;font-style:normal;font-size:11.5px;font-weight:700;color:var(--accent);background:var(--soft);border-radius:999px;padding:1px 8px;margin:6px 0 0}
-mark{background:#fff0b3;color:inherit;padding:0 1px;border-radius:3px}
-.fchips{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 0}
-.fchips button{border:1px solid var(--line);background:#fff;color:var(--sub);font-size:12.5px;font-weight:700;border-radius:999px;padding:4px 12px;cursor:pointer}
-.fchips button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
-@media (max-width:720px){.srch button{padding:0 13px}.srch.big input{height:48px;font-size:15px}.srch.big button{height:48px}}
-/* ===== 11-14 デザイナーの UI 点検（AI 感を減らす）: 書体・文字の段・箱を減らす・印の形・開閉・数字 ===== */
-body{font-family:"Inter","Noto Sans JP","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;font-size:16px;line-height:1.8;font-feature-settings:"palt" 0}
-h1{font-size:28px;line-height:1.35;font-weight:700}
-h1,h2,.tile b,.card b,.hub b{word-break:keep-all;overflow-wrap:anywhere}
-.body{font-size:16px}
-.body h2{font-size:24px;line-height:1.35;font-weight:700;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:0 0 10px;margin:48px 0 16px}
-.body h3{font-size:18px;line-height:1.45;font-weight:700;border:0;padding:0;margin:28px 0 10px}
-.sec{font-size:20px;line-height:1.4;font-weight:700}
-.crumb,.meta,.ex,.chip,.srcs,footer{font-size:12px}
-.card span,.tile span,.hub span,.boxc span{font-size:14px;line-height:1.6}
-.card b{font-size:16px;line-height:1.5}
-.answer .a1{font-size:16px}.answer .a2{font-size:14px}
-/* 一覧は角丸の箱でなく、線で区切る行に */
-.cards{gap:0 32px;border-top:1px solid var(--line)}
-.card{background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:16px 0}
-.card:not(:has(img)){border-top:0}.card:not(:has(img)) .t,.card .t{padding:0}
-.card img{border-radius:12px;margin:0 0 10px}
-.grid{gap:0 32px;border-top:1px solid var(--line)}
-.hub{background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:14px 2px}
-.hub b{color:var(--ink);font-size:16px}
-.hub:hover b{color:var(--accent)}
-.author{background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:18px 0 0}
-.tile{border-radius:12px}.tile:hover{transform:none;border-color:var(--accent)}
-/* 番号は丸の塗りをやめ、数字だけ */
-ol.order li::before{background:none;color:var(--accent);font:700 20px/40px "Inter",sans-serif;border:1px solid var(--line)}
-/* 開閉は印を1つ（下向きの山）にそろえ、開いた中身は一段沈んだ面で */
+.crumb a:hover{text-decoration:underline}
+.crumb .gt{margin:0 6px}
+.catl{display:block;font-size:var(--f12);font-weight:700;color:var(--accent);margin:0 0 4px;text-decoration:none}
+h1{font-size:var(--fh1);line-height:1.45;font-weight:700;margin:0 0 12px;letter-spacing:0}
+.meta{display:flex;align-items:center;gap:8px;font-size:var(--f14);color:var(--sub);margin:0 0 16px;line-height:1.6}
+.meta .mk{width:18px;height:18px;color:var(--accent);flex:0 0 18px}
+.meta .srcn{margin-left:auto;font-size:var(--f14);text-decoration:none;white-space:nowrap}
+.prnote{font-size:var(--f12);color:var(--sub);margin:-8px 0 16px}
+
+/* ---------- 記事の頭の絵（16:9・760×428・角丸4） ---------- */
+.ahero{margin:0 0 24px}
+.ahero img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:var(--r4);background:var(--face)}
+
+/* ---------- 要点（枠1px・角丸0・白地） ---------- */
+.answer{border:1px solid var(--line);border-radius:var(--r0);background:#fff;padding:20px 24px;margin:0 0 24px;font-size:var(--fbody);line-height:1.8;font-variant-numeric:tabular-nums}
+.answer .a1{font-weight:700;margin:0}
+.answer ul{list-style:none;padding:0;margin:12px 0 0}
+.answer li{position:relative;padding-left:1.6em;margin:4px 0 0}
+.answer li::before{content:"✓";position:absolute;left:0;top:0;color:var(--accent);font-weight:700}
+
+/* ---------- 目次（灰の面・角丸0・枠なし） ---------- */
+.toc{background:var(--face);border-radius:var(--r0);padding:20px 24px;margin:0 0 32px}
+.toc-h{font-size:var(--f16);font-weight:700;margin:0 0 8px}
+.toc ol{margin:0;padding-left:1.8em;font-size:var(--f15);line-height:1.6}
+.toc li{margin:6px 0}
+.toc a{color:var(--ink);text-decoration:none}
+.toc a:hover{color:var(--accent);text-decoration:underline}
+.toc-all{display:none}
+
+/* ---------- 本文 ---------- */
+.body{font-size:var(--fbody);line-height:1.8;letter-spacing:.03em}
+.body p{margin:0 0 1em}
+.body ul,.body ol{padding-left:1.5em;margin:0 0 1em}
+.body li{margin:0 0 .4em}
+/* h2 の面＝あり（FF・葬儀・墓・介護の型。2〜3行の長い h2 を左線だけにすると引用の箱に見えるため・12-09 v2）。区画の見出し .sech（トップ・分類）は面なし */
+.body h2,.faq>.sec,.related>.sec{font-size:var(--fh2);line-height:1.45;font-weight:700;letter-spacing:0;margin:48px 0 16px;padding:12px 16px;border-left:6px solid var(--accent);background:var(--tint)}
+.body h3{font-size:var(--fh3);line-height:1.45;font-weight:700;letter-spacing:0;margin:32px 0 12px;padding:0 0 0 12px;border-left:4px solid var(--h3line)}
+.body h4{font-size:var(--fbody);font-weight:700;margin:24px 0 8px;letter-spacing:0}
+.body strong{font-weight:700;background:linear-gradient(transparent 60%,var(--mark) 60%)}
+.body strong.nm{background:none}
+.body a{color:var(--accent)}
+.body blockquote{margin:0 0 1em;padding:4px 0 4px 16px;border-left:3px solid var(--line);color:var(--sub);background:none;font-size:var(--f15)}
+.body .note{background:var(--face);border-radius:var(--r0);padding:16px 20px;margin:0 0 1em;color:var(--ink);border:0;font-size:var(--fbody)}
+.body .note .note-h{display:block;font-size:var(--f14);font-weight:700;margin:0 0 4px}
+mark{background:var(--mark);color:inherit;padding:0 1px}
+
+/* 表（th＝主色10%・td 15px・線 #d0d5d2・角丸0・数字だけのセルは右寄せ＋太字＋桁そろえ） */
+.body table{width:100%;border-collapse:collapse;font-size:var(--f15);line-height:1.6;margin:0 0 1em;letter-spacing:0}
+.body th{background:var(--tint);text-align:left;font-size:var(--f14);font-weight:700;padding:10px 14px;border:1px solid var(--tline);vertical-align:top}
+.body td{padding:10px 14px;border:1px solid var(--tline);vertical-align:top;background:#fff}
+.body th,.body td{min-width:6em;word-break:normal;overflow-wrap:anywhere}
+.body .nw{white-space:nowrap;min-width:0}
+.body td.num{font-weight:700;font-variant-numeric:tabular-nums;text-align:right}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 1em;background:linear-gradient(to right,#fff 30%,rgba(255,255,255,0)) left center,linear-gradient(to left,#fff 30%,rgba(255,255,255,0)) right center,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.16),rgba(0,0,0,0)) left center,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.16),rgba(0,0,0,0)) right center;background-repeat:no-repeat;background-size:40px 100%,40px 100%,14px 100%,14px 100%;background-attachment:local,local,scroll,scroll}
+.tw>table{margin:0}
+/* 6列以上の表（hub.py の table_classes が class="wide"）: マスの最小幅 8em・1列目を左に固定（md は直さない・12-09 v2） */
+.body table.wide th,.body table.wide td{min-width:8em}
+.body table.wide tr>:first-child{position:sticky;left:0;z-index:1;background:#fff}
+.body table.wide tr>th:first-child{background:var(--tint)}
+@media (max-width:720px){.body th,.body td{padding:8px;min-width:7em}.body table{font-size:var(--f14)}}
+
+/* ---------- 開閉（印は下向きの山1つ。開いた中身は灰の面） ---------- */
 details>summary{list-style:none;cursor:pointer;position:relative;padding-right:28px}
 details>summary::-webkit-details-marker{display:none}
-details>summary::after{content:"";position:absolute;right:6px;top:50%;width:8px;height:8px;border-right:2px solid var(--sub);border-bottom:2px solid var(--sub);transform:translateY(-70%) rotate(45deg);transition:transform .15s}
+details>summary::after{content:"";position:absolute;right:6px;top:50%;width:8px;height:8px;border-right:2px solid var(--sub);border-bottom:2px solid var(--sub);transform:translateY(-70%) rotate(45deg)}
 details[open]>summary::after{transform:translateY(-30%) rotate(-135deg)}
 
-.faq details{background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:14px 0;margin:0}
-.faq details[open]>p,.toc[open] ol{background:#f6f3ec;border:1px solid var(--line);border-radius:12px;padding:12px 16px 12px 32px}
-.faq details[open]>p{padding:12px 16px}
-/* 数字の桁をそろえる */
-.body td,.answer,.card span{font-variant-numeric:tabular-nums}
-.srch input{border-color:#a7b0ba}
-/* 補助金・給付金（名前＋金額＋記事へ） */
-.hjs{display:grid;grid-template-columns:1fr 1fr;gap:0 32px;border-top:1px solid var(--line)}
-.hj{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 2px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
-.hj b{font-size:16px;line-height:1.5;font-weight:700}
-.hj .amt{flex:0 0 auto;font-size:15px;font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums;text-align:right;max-width:52%}
-.hj:hover b{color:var(--accent)}
-@media (max-width:720px){.hjs{grid-template-columns:1fr}}
-/* 制度の変わり目（施行の時期＋何が変わるか＋記事へ） */
-.chgs{border-top:1px solid var(--line)}
-.chg{display:grid;grid-template-columns:9.5em 1fr;gap:4px 16px;padding:14px 2px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
-.chg .w{font-size:14px;font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums;padding-top:1px}
-.chg b{display:block;font-size:16px;line-height:1.5}
-.chg .t span{display:block;font-size:14px;color:var(--sub);line-height:1.6}
-.chg:hover b{color:var(--accent)}
-@media (max-width:720px){.chg{grid-template-columns:1fr}}
-@media (max-width:720px){h1{font-size:24px}.body h2{font-size:20px}.cards,.grid{grid-template-columns:1fr}}
+/* よくある質問＝線の行・開いた中身は灰の面 */
+.faq details{border-bottom:1px solid var(--line);padding:0;margin:0}
+.faq details:first-of-type{border-top:1px solid var(--line)}
+.faq summary{font-size:var(--fbody);font-weight:700;line-height:1.6;padding:16px 32px 16px 0}
+.faq details>p{background:var(--face);margin:0 0 16px;padding:16px 20px;font-size:var(--fbody);line-height:1.8;color:var(--ink)}
 
-.ahero{margin:0 0 22px}.ahero img{display:block;width:100%;height:auto;border-radius:12px}.ahero figcaption{font-size:12px;color:var(--sub);margin:6px 2px 0}
-.fig{margin:0 0 22px}.fig h3{font-size:15px;margin:0 0 10px;color:var(--ink)}
-.cta-box.mid{margin:26px 0;padding:16px 16px 12px}.cta-box.mid .t{font-size:15px;margin:0 0 10px}.cta-box.mid .note{font-size:12px;color:var(--sub);margin:8px 0 0}
-.author{display:flex;gap:14px;align-items:flex-start;font-size:13.5px;color:var(--sub);background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:24px 0}.author .av{flex:0 0 44px;width:44px;height:44px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px}.author b{color:var(--ink)}
-.rcards{display:grid;grid-template-columns:1fr 1fr;gap:12px}.rcard{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;text-decoration:none;color:var(--ink)}.rcard img{aspect-ratio:1344/768;object-fit:cover;width:100%;display:block;background:#eee}.rcard b{display:block;font-size:14px;line-height:1.5;padding:10px 12px 12px}@media (max-width:480px){.rcards{grid-template-columns:1fr}}
-.fig .src{font-size:12px;color:var(--sub);margin:8px 0 0;padding-top:6px;border-top:1px dashed var(--line)}
-.fig .tnote{font-size:13.5px;margin:10px 0 0;background:#f6f8fa;border-left:3px solid var(--line);padding:10px 12px;border-radius:0 6px 6px 0}
+/* 出典（機関名とページ名だけ・PC は2列・6件目から畳む） */
+.srcs{margin:48px 0 0;padding:16px 0 0;border-top:1px solid var(--line);font-size:var(--f14);line-height:1.6;color:var(--sub)}
+.srcs-h{font-size:var(--f16);font-weight:700;color:var(--ink);margin:0 0 8px}
+.srcs ol{margin:0;padding-left:1.8em;columns:2;column-gap:32px}
+.srcs li{margin:0 0 6px;break-inside:avoid}
+.srcs a{color:var(--sub)}
+.srcs details{margin:8px 0 0}
+.srcs summary{display:inline-block;font-weight:700;color:var(--accent);padding:4px 28px 4px 0}
+.srcs details[open]>ol{background:var(--face);padding:12px 16px 12px 2.6em;margin:8px 0 0}
+@media (max-width:720px){.srcs ol{columns:1}}
+
+/* ---------- 一覧の部品 ---------- */
+/* カード（16:9・角丸4・枠と影なし。絵→分類名→題） */
+.cards3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 20px}
+.card{display:block;text-decoration:none;color:var(--ink)}
+.card img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:var(--r4);background:var(--face);margin:0 0 8px}
+.card .cl{display:block;font-size:var(--f12);font-weight:700;color:var(--accent);margin:0 0 2px}
+.card b{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-size:var(--f16);line-height:1.5;font-weight:700}
+.card:hover b{color:var(--accent);text-decoration:underline}
+/* 大カード（新しい記事の1本目） */
+.bigc{display:block;text-decoration:none;color:var(--ink);margin:0 0 8px}
+.bigc img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:var(--r4);background:var(--face);margin:0 0 12px}
+.bigc b{display:block;font-size:var(--fh2);line-height:1.45;font-weight:700}
+.bigc span{display:block;font-size:var(--f14);color:var(--sub);line-height:1.6;margin:6px 0 0}
+.bigc:hover b{color:var(--accent);text-decoration:underline}
+/* 行（左に絵 200×113・右に題＋抜粋2行・区切りは1px線） */
+.rows{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:200px minmax(0,1fr);gap:16px;align-items:start;padding:16px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.row.ni{grid-template-columns:minmax(0,1fr)}
+.rows:has(img) .row.ni{padding-left:216px}
+.row img{width:200px;aspect-ratio:16/9;object-fit:cover;border-radius:var(--r4);background:var(--face)}
+.row .cl{display:block;font-size:var(--f12);font-weight:700;color:var(--accent);margin:0 0 2px}
+.row b{display:block;font-size:var(--f16);line-height:1.5;font-weight:700}
+.row span.ex{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:var(--f14);line-height:1.6;color:var(--sub);margin:4px 0 0}
+.row:hover b{color:var(--accent);text-decoration:underline}
+.more-rows>summary{display:block;text-align:center;font-size:var(--f15);font-weight:700;color:var(--accent);padding:14px 28px 14px 0;border-bottom:1px solid var(--line)}
+.more-rows[open]>summary{display:none}
+.more-rows[open]{background:var(--face);padding:0 12px}
+/* 字のリンクの行 */
+.tlinks{list-style:none;padding:0;margin:16px 0 0;border-top:1px solid var(--line)}
+.tlinks li{border-bottom:1px solid var(--line)}
+.tlinks a{display:block;padding:10px 20px 10px 0;font-size:var(--f15);line-height:1.6;color:var(--ink);text-decoration:none;position:relative}
+.tlinks a::after{content:"›";position:absolute;right:4px;top:50%;transform:translateY(-55%);color:var(--sub);font-size:var(--f16)}
+.tlinks a:hover{color:var(--accent);text-decoration:underline}
+
+/* ---------- トップ：分類の入口7つ（PC は横一列 148×84） ---------- */
+.entries{display:grid;grid-template-columns:repeat(7,148px);gap:14px;justify-content:space-between;list-style:none;padding:0;margin:0}
+.entries a{display:block;text-decoration:none;color:var(--ink)}
+.entries img{width:148px;height:84px;object-fit:cover;border-radius:var(--r4);background:var(--face);margin:0 0 6px}
+.entries .noimg{display:block;width:148px;height:84px;border-radius:var(--r4);background:var(--tint);margin:0 0 6px}
+.entries b{display:block;font-size:var(--f14);font-weight:700;line-height:1.4}
+.entries a:hover b{color:var(--accent);text-decoration:underline}
+
+/* ---------- 分類ページ：帯（主色10%）と下位項目の札 ---------- */
+.band{display:flex;align-items:center;justify-content:space-between;gap:24px;background:var(--tint);padding:20px 24px;margin:0}
+.band-t{min-width:0}
+.band h1{margin:0}
+.band img{width:160px;height:90px;object-fit:cover;border-radius:var(--r4);flex:0 0 160px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.band .tags{margin:12px 0 0}
+.tags a{display:inline-block;border:1px solid var(--line);border-radius:var(--r4);padding:6px 12px;font-size:var(--f14);line-height:1.5;color:var(--ink);text-decoration:none;background:#fff}
+.tags a:hover{border-color:var(--accent);color:var(--accent)}
+.cnt{font-size:var(--f14);color:var(--sub);margin:0 0 8px}
+
+/* ---------- 補助金（名前＋金額）・制度の変わり目 ---------- */
+.hjs{display:grid;grid-template-columns:1fr 1fr;gap:0 32px;border-top:1px solid var(--line)}
+.hj{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.hj b{font-size:var(--f16);line-height:1.5;font-weight:700}
+.hj .amt{flex:0 0 auto;font-size:var(--f15);font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums;text-align:right;max-width:52%}
+.hj:hover b{color:var(--accent);text-decoration:underline}
+.chgs{border-top:1px solid var(--line)}
+.chg{display:grid;grid-template-columns:9.5em 1fr;gap:4px 16px;padding:14px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.chg .w{font-size:var(--f14);font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums;padding-top:1px}
+.chg b{display:block;font-size:var(--f16);line-height:1.5}
+.chg .t span{display:block;font-size:var(--f14);color:var(--sub);line-height:1.6}
+.chg:hover b{color:var(--accent);text-decoration:underline}
+
+/* ---------- 見送ったあとの順番（トップのいちばん下の行・順番のページ） ---------- */
+.tail .junsec{max-width:var(--colmain)}
+.junrow{display:block;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:16px 0;text-decoration:none;color:var(--ink)}
+.junrow b{display:block;font-size:var(--f16);font-weight:700;line-height:1.5}
+.junrow span{display:block;font-size:var(--f14);color:var(--sub);line-height:1.6;margin:4px 0 0}
+.junrow:hover b{color:var(--accent);text-decoration:underline}
+ol.order{list-style:none;padding:0;margin:0 0 8px;counter-reset:s}
+ol.order li{position:relative;padding:0 0 24px 56px;margin:0}
+ol.order li::before{counter-increment:s;content:counter(s);position:absolute;left:0;top:2px;width:40px;height:40px;border:1px solid var(--line);border-radius:50%;color:var(--accent);font-weight:700;font-size:20px;line-height:38px;text-align:center;background:#fff}
+ol.order li::after{content:"";position:absolute;left:19px;top:46px;bottom:0;width:2px;background:var(--line)}
+ol.order li:last-child::after{display:none}
+ol.order .when{font-size:var(--f12);font-weight:700;color:var(--sub)}
+ol.order h2{font-size:var(--fh3);line-height:1.45;margin:2px 0 6px;padding:0;border:0}
+ol.order h2 a{color:var(--ink);text-decoration:none}
+ol.order p{margin:0 0 8px;font-size:var(--f16)}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 4px}
+.chip{display:inline-block;font-size:var(--f12);font-weight:700;color:var(--accent);border:1px solid var(--line);border-radius:var(--r4);padding:1px 8px;text-decoration:none}
+
+/* ---------- 申込・見積（行動色・角丸4。会社が並ぶ箱は全部同じ枠線の形） ---------- */
+.cta{display:inline-flex;align-items:center;justify-content:center;min-height:48px;background:var(--act);color:#fff;text-decoration:none;font-weight:700;font-size:var(--f16);line-height:1.4;padding:10px 24px;border-radius:var(--r4);border:2px solid var(--act)}
+.cta:hover{background:var(--act-dk);border-color:var(--act-dk)}
+.cta.ghost{background:#fff;color:var(--act);border:2px solid var(--act)}
+.cta.ghost:hover{background:#fff;color:var(--act-dk);border-color:var(--act-dk)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.ctabox{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:24px 0;margin:48px 0 0;text-align:left}
+.ctabox p{margin:0 0 12px;font-size:var(--fbody);font-weight:700;line-height:1.6}
+.ctabox p.note,.cta-box .note{font-size:var(--f12);font-weight:400;color:var(--sub);margin:8px 0 0}
+.cta-box.mid{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:24px 0;margin:32px 0;text-align:left}
+.cta-box.mid .t{font-size:var(--fbody);font-weight:700;margin:0 0 12px;line-height:1.6}
+.matbox{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:24px 0;margin:32px 0 0}
+.matbox b{display:block;font-size:var(--fbody);margin:0 0 4px}
+.matbox p{margin:0 0 12px;color:var(--sub);font-size:var(--f15);line-height:1.7}
+.matbox a{display:inline-flex;align-items:center;min-height:48px;font-weight:700;color:var(--act);text-decoration:none;border:2px solid var(--act);border-radius:var(--r4);padding:8px 20px;font-size:var(--f16)}
+.matbox .note{margin:8px 0 0;font-size:var(--f12)}
+/* アフィの申込（A8 の文言そのまま。見た目だけボタン） */
+.affus{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0 24px}
+.affu{flex:1 1 260px;text-align:center;min-width:0}
+.affl{margin:0 0 6px !important;font-weight:700;font-size:var(--f15);line-height:1.5;color:var(--ink)}
+.affl span{display:block;font-weight:400;font-size:var(--f12);color:var(--sub)}
+.affa{display:flex;align-items:center;justify-content:center;min-height:48px;background:var(--act);color:#fff !important;text-decoration:none !important;font-weight:700;font-size:var(--f16);line-height:1.45;padding:10px 14px;border-radius:var(--r4);border:2px solid var(--act)}
+.affa:hover{background:var(--act-dk);border-color:var(--act-dk)}
+.affo{display:flex;align-items:center;justify-content:center;min-height:48px;background:#fff;color:var(--act) !important;border:2px solid var(--act);text-decoration:none !important;font-weight:700;font-size:var(--f16);line-height:1.45;padding:10px 14px;border-radius:var(--r4)}
+.affus.multi .affa,.affbox.multi .affa{background:#fff;color:var(--act) !important}
+.affbox.multi :is(.affa,.affo),.affus.multi :is(.affa,.affo){min-height:70px}
+.affus.multi .affa:hover,.affbox.multi .affa:hover{background:#fff;color:var(--act-dk) !important}
+.affbn{display:inline-block;line-height:0}
+.affpx{position:absolute;width:1px;height:1px;opacity:0}
+.affn{display:block;font-size:var(--f12);color:var(--sub);margin:6px 0 0 !important;line-height:1.6}
+.affj{display:inline-block;font-weight:700;font-size:var(--f14);white-space:nowrap}
+.affbox{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:16px 0 4px;margin:24px 0}
+.affbox .t{font-weight:700;font-size:var(--fbody);margin:0 0 4px}
+.affrow{display:flex;gap:16px;align-items:center;justify-content:space-between;padding:12px 0;border-top:1px solid var(--line)}
+.affbox .t+.affrow{border-top:0}
+.affrow .fit{margin:0;font-size:var(--f15);flex:1 1 40%}
+.affrow .affu{flex:0 1 320px}
+@media (max-width:640px){.affrow{flex-direction:column;align-items:stretch;gap:8px}.affrow .affu{flex:1 1 auto}}
+
+/* ---------- 記事の終わり：あわせて読みたい（3列×2） ---------- */
+.related .cards3{margin:0}
+.related .cards3+.rows{margin-top:24px}
+.back{font-size:var(--f14);font-weight:700;margin:24px 0 0}
+.back a{text-decoration:none;margin-right:16px}
+
+/* ---------- 右の列（幅300） ---------- */
+.sbox{margin:0 0 32px}
+.sbox-h{background:var(--accent);color:#fff;font-size:var(--f15);font-weight:700;line-height:36px;height:36px;padding:0 12px;margin:0}
+.sbox-h.plain{background:none;color:var(--ink);padding:0 0 0 10px;border-left:4px solid var(--accent);line-height:1.5;height:auto;font-size:var(--f16);margin:0 0 4px}
+.sarts{list-style:none;padding:0;margin:0}
+.sarts li{border-bottom:1px solid var(--line)}
+.sarts a{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;align-items:start;padding:10px 0;text-decoration:none;color:var(--ink);font-size:var(--f14);line-height:1.5;font-weight:700}
+.sarts a.ni{grid-template-columns:minmax(0,1fr)}
+.sarts img{width:96px;height:54px;object-fit:cover;border-radius:var(--r4);background:var(--face)}
+.sarts a:hover span{color:var(--accent);text-decoration:underline}
+.scats{list-style:none;padding:0;margin:0;border:1px solid var(--line);border-top:0}
+.scats li+li{border-top:1px solid var(--line)}
+.scats a{display:block;position:relative;padding:10px 28px 10px 12px;font-size:var(--f14);line-height:1.5;color:var(--ink);text-decoration:none}
+.scats a::after{content:"›";position:absolute;right:12px;top:50%;transform:translateY(-55%);color:var(--sub);font-size:var(--f16)}
+.scats a:hover{color:var(--accent);background:var(--face)}
+.stoc{position:sticky;top:60px;display:none;max-height:calc(100vh - 80px);overflow:auto}
+.stoc.show{display:block}
+.stoc ol{margin:0;padding:8px 8px 8px 2em;background:var(--face);font-size:var(--f14);line-height:1.5}
+.stoc li{margin:6px 0}
+.stoc a{color:var(--ink);text-decoration:none}
+.stoc a:hover{color:var(--accent);text-decoration:underline}
+.sbx{font-size:var(--f14);line-height:1.6;color:var(--ink);border-top:1px solid var(--line);padding:12px 0 0}
+.schg,.shj{list-style:none;padding:0;margin:0}
+.schg li,.shj li{border-bottom:1px solid var(--line)}
+.schg a{display:block;padding:10px 0;text-decoration:none;color:var(--ink);font-size:var(--f14);line-height:1.5}
+.schg .w{display:block;font-size:var(--f12);font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums}
+.schg a:hover span:last-child{color:var(--accent);text-decoration:underline}
+.shj a{display:block;padding:10px 0;text-decoration:none;color:var(--ink)}
+.shj b{display:block;font-size:var(--f14);line-height:1.5}
+.shj .amt{display:block;font-size:var(--f14);font-weight:700;font-variant-numeric:tabular-nums}
+.shj a:hover b{color:var(--accent);text-decoration:underline}
+.smore{margin:8px 0 0;font-size:var(--f14);font-weight:700;text-align:right}
+.smore a{text-decoration:none}
+.sbx a{font-weight:700}
+.sstick{position:sticky;top:60px}
+@media (max-width:1024px){.stoc{display:none !important}.sstick{position:static}}
+
+/* ---------- 検索のページ ---------- */
+.srch.big{width:100%;height:48px;margin:0 0 8px}
+.srch.big input{font-size:var(--f16)}
+.ex{font-size:var(--f14);color:var(--sub);margin:8px 0 0;line-height:2}
+.ex a{color:var(--accent);text-decoration:none;margin-right:12px;white-space:nowrap}
+.rs{margin:16px 0 0}
+.rs .cnt{font-size:var(--f14);color:var(--sub);margin:0 0 8px}
+.rs .r{display:block;border-bottom:1px solid var(--line);padding:14px 0;text-decoration:none;color:var(--ink)}
+.rs .r:first-of-type{border-top:1px solid var(--line)}
+.rs .r b{display:block;font-size:var(--f16);line-height:1.5}
+.rs .r span{display:block;font-size:var(--f14);color:var(--sub);line-height:1.6}
+.rs .r em{display:inline-block;font-style:normal;font-size:var(--f12);font-weight:700;color:var(--accent);margin:4px 0 0}
+.rs .r:hover b{color:var(--accent);text-decoration:underline}
+.fchips{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0 0}
+.fchips button{border:1px solid var(--line);background:#fff;color:var(--ink);font:inherit;font-size:var(--f14);border-radius:var(--r4);padding:4px 12px;cursor:pointer}
+.fchips button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:0 32px;border-top:1px solid var(--line)}
+.hub{display:block;border-bottom:1px solid var(--line);padding:14px 0;text-decoration:none;color:var(--ink)}
+.hub b{display:block;font-size:var(--f16);margin:0 0 2px}
+.hub span{font-size:var(--f14);color:var(--sub)}
+.hub:hover b{color:var(--accent);text-decoration:underline}
+.soon{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:16px 0;font-size:var(--f15);color:var(--sub);margin:24px 0 0}
+
+/* ---------- フッター（主色の濃い版・白字） ---------- */
+footer.ft{background:var(--accent-dk);color:#fff;padding:32px 0 24px;font-size:var(--f14);line-height:1.6}
+footer.ft a{color:#fff}
+.ft-top{display:flex;gap:32px;align-items:flex-start;justify-content:space-between;padding:0 0 20px;border-bottom:1px solid rgba(255,255,255,.3)}
+.ft .logo{color:#fff}
+.ft .logo .ln b{color:#fff}
+.ft .logo .mk{color:#fff}
+.ft-cats{display:flex;flex-wrap:wrap;gap:8px 20px;list-style:none;padding:0;margin:4px 0 0;max-width:720px;justify-content:flex-end}
+.ft-cats a{text-decoration:none;font-weight:700}
+.ft-cats a:hover,.ft-links a:hover{text-decoration:underline}
+.ft-links{display:flex;flex-wrap:wrap;gap:6px 20px;list-style:none;padding:0;margin:16px 0 0}
+.ft-links a{text-decoration:none}
+.ft .disc{font-size:var(--f12);margin:16px 0 0}
+.ft .copy{font-size:var(--f12);margin:8px 0 0}
+
+/* ---------- スマホ（720px 以下で1列。固定はヘッダー52だけ・分類のタブは流す） ---------- */
+@media (max-width:720px){
+  .wrap{padding:0 16px}
+  header.hd{position:sticky;top:0;z-index:50}
+  .hd .logo,.ft .logo{min-height:44px}
+  .hd-in{height:52px;gap:8px}
+  .logo{gap:8px}
+  .logo .mk{width:24px;height:24px;flex-basis:24px}
+  .logo .ln{font-size:var(--f16);line-height:1.3}
+  .hd .srch{display:none}
+  .hd-s,.hd-m{display:flex;align-items:center;justify-content:center;width:44px;height:44px;color:var(--ink)}
+  .hd-tools{display:flex;gap:0;margin-left:auto}
+  .hd-m{position:static}
+  .hd-m summary{display:flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0}
+  .hd-m summary::after{display:none}
+  .hd-m[open]>.hd-mp{position:absolute;left:0;right:0;top:52px;background:#fff;border-bottom:1px solid var(--line);padding:8px 16px 16px;z-index:60}
+  .hd-mp ul{list-style:none;padding:0;margin:0}
+  .hd-mp li{border-bottom:1px solid var(--line)}
+  .hd-mp a{display:block;padding:12px 0;color:var(--ink);text-decoration:none;font-weight:700;font-size:var(--f15)}
+  /* 分類のタブ: 下へ読む間は隠し（hub.py の CATS_JS が .hide）、上へ戻すとヘッダーの下に出す。読む間の固定はヘッダー 53px だけ */
+  nav.cats{position:sticky;top:53px;z-index:39;background:#fff;border-bottom:1px solid var(--line);transition:transform .2s ease}
+  nav.cats.hide{transform:translateY(-110%)}
+  nav.cats ul{height:44px;padding:0 8px}
+  nav.cats li+li{border-left:0}
+  nav.cats a{color:var(--ink);font-size:var(--f14);padding:0 10px;border-bottom:3px solid transparent;border-top:3px solid transparent}
+  nav.cats a:hover{background:none}
+  nav.cats a.on{background:none;color:var(--accent);border-bottom-color:var(--accent)}
+  main{padding:16px 0 40px}
+  .full{margin-bottom:24px}
+  /* 入口7つは横に送る1列（3列×3段だと最後の1枚だけ3段目に残る・12-09 v4。総合3社のスマホの型） */
+  .entries{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:128px;gap:8px;justify-content:start;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;padding-bottom:2px}
+  .entries::-webkit-scrollbar{display:none}
+  .entries li{scroll-snap-align:start}
+  .entries a{display:block}
+  .entries img,.entries .noimg{width:100%;height:auto;aspect-ratio:16/9;margin:0 0 6px}
+  .entries b{font-size:var(--f14);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .cards3{grid-template-columns:minmax(0,1fr);gap:0;border-top:1px solid var(--line)}
+  .cards3 .card{display:grid;grid-template-columns:120px minmax(0,1fr);gap:12px;align-items:start;padding:12px 0;border-bottom:1px solid var(--line)}
+  .cards3 .card.ni{grid-template-columns:minmax(0,1fr)}
+  .cards3 .card img{width:120px;margin:0}
+  .row{grid-template-columns:120px minmax(0,1fr);gap:12px;padding:12px 0}
+  .row img{width:120px}
+  .row span.ex{display:none}
+  .row b{font-size:var(--f15);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .rows:has(img) .row.ni{padding-left:132px}
+  .related .cards3+.rows{margin-top:0;border-top:0}
+  .band{display:grid;grid-template-columns:minmax(0,1fr) 96px;gap:12px;padding:16px;align-items:start}
+  .band-t{display:contents}
+  .band h1{grid-column:1;grid-row:1}
+  .band img{grid-column:2;grid-row:1;width:96px;height:54px}
+  .band .tags{grid-column:1/-1;grid-row:2}
+  .tags{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:0 16px}
+  .band .tags{margin:0 -16px}
+  .tags::-webkit-scrollbar{display:none}
+  .tags li{flex:0 0 auto}
+  .hjs{grid-template-columns:1fr}
+  .chg{grid-template-columns:1fr}
+  .grid{grid-template-columns:1fr}
+  .answer{padding:16px}
+  .toc{padding:16px}
+  .toc.cut li.x{display:none}
+  .toc.cut .toc-all{display:block;margin:8px 0 0;border:0;background:none;padding:12px 0;min-height:44px;font:inherit;font-size:var(--f15);font-weight:700;color:var(--accent);cursor:pointer}
+  .sech{padding:8px 12px}
+  .sec{padding:8px 12px}
+  .body h2,.faq>.sec,.related>.sec{padding:10px 12px}
+  /* 押せる物は 44px 以上（C7・12-09 v2）。見た目の位置は変えず、押せる範囲だけ広げる */
+  .tags a{min-height:44px;display:inline-flex;align-items:center}
+  .scats a{padding:12px 28px 12px 12px}
+  .sarts a{min-height:44px}
+  .catl{width:max-content;max-width:100%;padding:12px 0;margin:-12px 0 -8px}
+  .meta .srcn{padding:12px 0;margin:-12px 0 -12px auto}
+  .affj{padding:11px 0;margin:-11px 0}
+  .sech a{display:inline-flex;align-items:center;min-height:44px;margin:-8px 0}
+  .srcs summary{display:flex;align-items:center;min-height:44px;padding:0 28px 0 0}
+  .back a{display:inline-block;padding:11px 0}
+  .ft-cats{gap:0 20px}
+  .ft-cats a,.ft-links a{display:inline-block;padding:11px 0}
+  .ft-links{gap:0 20px}
+  .fchips button{min-height:44px}
+  .ex a{display:inline-block;padding:8px 0}
+  .smore a{display:inline-block;padding:11px 0}
+  .ft-top{flex-direction:column;gap:16px}
+  .ft-cats{justify-content:flex-start}
+  .crumb{margin:0 0 12px}
+  ol.order li{padding-left:50px}
+}
+
+/*@fig*/
+/* 記事の図（articles/<box>/_figures/<slug>.json）。番号は主色の数字だけ・太さは700まで・角丸0/4・影なし */
+.fig{margin:0 0 24px}.fig h3{font-size:var(--f16);margin:0 0 12px;color:var(--ink);padding:0;border:0}
+.fig .src{font-size:var(--f12);color:var(--sub);margin:8px 0 0;padding-top:6px;border-top:1px solid var(--line)}
+.fig .tnote{font-size:var(--f15);margin:12px 0 0;background:var(--face);padding:12px 16px}
 .fig ol.tl{list-style:none;padding:0;margin:0 0 0 8px;border-left:2px solid var(--line)}.fig ol.tl li{position:relative;padding:0 0 14px 20px;margin:0}
 .fig ol.tl li::before{content:"";position:absolute;left:-7px;top:9px;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--line)}.fig ol.tl li.you::before{border-color:var(--accent)}
-.fig .tl-when{font-weight:700;font-size:15px}.fig .tl-who{display:inline-block;font-size:11px;font-weight:700;color:#fff;background:#829ab1;border-radius:999px;padding:1px 9px;margin-left:6px;vertical-align:2px}.fig li.you .tl-who{background:var(--accent)}.fig .tl-what{margin:2px 0 0;font-size:14.5px}
-.fig .dl{display:grid;grid-template-columns:1fr 1fr;gap:8px}.fig .dl-i{border:1px solid var(--line);border-left:4px solid #b42318;border-radius:0 8px 8px 0;padding:10px 12px;background:#fff6f5}
-.fig .dl-when{font-weight:700;font-size:14px;color:#b42318}.fig .dl-what{font-weight:700;font-size:14.5px;margin:2px 0 0}.fig .dl-who{display:inline-block;font-size:11px;font-weight:700;color:#fff;background:#829ab1;border-radius:999px;padding:1px 9px;margin:5px 0 0}.fig .dl-law{font-size:12.5px;color:var(--sub);margin:5px 0 0;line-height:1.6}
-.fig .tw{overflow-x:auto}.fig table{width:100%;border-collapse:collapse;font-size:14px;background:#fff;display:table}.fig th{background:var(--soft);text-align:left;font-size:12.5px;padding:8px 10px;border:1px solid var(--line);white-space:nowrap}.fig td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}.fig td:first-child{font-weight:700}
-.fig ul.pt{padding:0;margin:0;list-style:none}.fig ul.pt li{position:relative;padding:0 0 8px 18px;font-size:14.5px}.fig ul.pt li::before{content:"";position:absolute;left:2px;top:11px;width:7px;height:7px;border-radius:50%;background:var(--accent)}
-.fig ul.ck{list-style:none;margin:0;border:1px solid var(--line);border-radius:10px;padding:12px 14px;background:#fff}.fig ul.ck li{position:relative;padding:0 0 8px 28px;font-size:14.5px}.fig ul.ck li:last-child{padding-bottom:0}.fig ul.ck li::before{content:"";position:absolute;left:2px;top:6px;width:14px;height:14px;border:2px solid var(--accent);border-radius:3px;background:#fff}
-.fig .nb{font-size:14.5px;border:1px solid var(--line);border-radius:10px;padding:12px 14px;background:#fff;margin:0}
-.fig .cds{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.fig .cd{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 12px 10px}.fig .cd-big{font-size:22px;font-weight:800;color:var(--accent);line-height:1.2}.fig .cd-t{font-weight:700;font-size:14px;margin:4px 0 2px}.fig .cd-b{font-size:12.5px;color:var(--sub);line-height:1.6}
-.fig ol.st{list-style:none;padding:0;margin:0}.fig ol.st li{display:flex;gap:10px;align-items:flex-start;padding:0 0 10px}.fig .st-n{flex:0 0 26px;height:26px;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center;margin-top:2px}.fig .st-t{font-weight:700;font-size:15px}.fig .st-b{font-size:14px;color:var(--sub);line-height:1.65}
+.fig .tl-when{font-weight:700;font-size:var(--f15)}.fig .tl-who{display:inline-block;font-size:var(--f12);font-weight:700;color:var(--sub);border:1px solid var(--line);border-radius:var(--r4);padding:0 6px;margin-left:6px;vertical-align:2px;line-height:1.6}.fig li.you .tl-who{color:var(--accent);border-color:var(--accent)}.fig .tl-what{margin:2px 0 0;font-size:var(--f15)}
+.fig .dl{display:grid;grid-template-columns:1fr 1fr;gap:8px}.fig .dl-i{border-left:4px solid var(--h3line);padding:10px 12px;background:var(--face)}
+.fig .dl-when{font-weight:700;font-size:var(--f14);color:var(--ink)}.fig .dl-what{font-weight:700;font-size:var(--f15);margin:2px 0 0}.fig .dl-who{display:inline-block;font-size:var(--f12);font-weight:700;color:var(--sub);border:1px solid var(--line);border-radius:var(--r4);padding:0 6px;margin:5px 0 0;background:#fff}.fig .dl-law{font-size:var(--f12);color:var(--sub);margin:5px 0 0;line-height:1.6}
+.fig .tw{overflow-x:auto}.fig table{width:100%;border-collapse:collapse;font-size:var(--f14);background:#fff;display:table}.fig th{background:var(--tint);text-align:left;font-size:var(--f14);padding:8px 10px;border:1px solid var(--tline);white-space:nowrap}.fig td{padding:8px 10px;border:1px solid var(--tline);vertical-align:top}.fig td:first-child{font-weight:700}
+.fig ul.pt{padding:0;margin:0;list-style:none}.fig ul.pt li{position:relative;padding:0 0 8px 18px;font-size:var(--f15)}.fig ul.pt li::before{content:"";position:absolute;left:2px;top:11px;width:7px;height:7px;background:var(--accent)}
+.fig ul.ck{list-style:none;margin:0;border:1px solid var(--line);padding:12px 16px;background:#fff}.fig ul.ck li{position:relative;padding:0 0 8px 28px;font-size:var(--f15)}.fig ul.ck li:last-child{padding-bottom:0}.fig ul.ck li::before{content:"";position:absolute;left:2px;top:6px;width:14px;height:14px;border:2px solid var(--accent);border-radius:var(--r4);background:#fff}
+.fig .nb{font-size:var(--f15);border:1px solid var(--line);padding:12px 16px;background:#fff;margin:0}
+.fig .cds{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.fig .cd{background:#fff;border:1px solid var(--line);padding:12px 12px 10px}.fig .cd-big{font-size:var(--fh2);font-weight:700;color:var(--ink);line-height:1.3;font-variant-numeric:tabular-nums}.fig .cd-t{font-weight:700;font-size:var(--f14);margin:4px 0 2px}.fig .cd-b{font-size:var(--f14);color:var(--sub);line-height:1.6}
+.fig ol.st{list-style:none;padding:0;margin:0}.fig ol.st li{display:flex;gap:10px;align-items:flex-start;padding:0 0 10px}.fig .st-n{flex:0 0 28px;height:28px;border:1px solid var(--line);border-radius:50%;background:#fff;color:var(--accent);font-weight:700;font-size:var(--f14);display:flex;align-items:center;justify-content:center;margin-top:2px}.fig .st-t{font-weight:700;font-size:var(--f15)}.fig .st-b{font-size:var(--f14);color:var(--sub);line-height:1.65}
 @media (max-width:560px){.fig .dl{grid-template-columns:1fr}.fig th{white-space:normal}}
+/*@end*/
 
-.affus{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0 22px}.affu{flex:1 1 260px;text-align:center;min-width:0}.affl{margin:0 0 6px !important;font-weight:700;font-size:15px;line-height:1.45;color:var(--ink)}.affl span{display:block;font-weight:400;font-size:12px;color:var(--sub)}.affa{display:block;background:var(--accent);color:#fff !important;text-decoration:none !important;font-weight:700;font-size:15px;line-height:1.45;padding:12px 14px;border-radius:10px;box-shadow:0 2px 0 rgba(0,0,0,.12)}.affa:hover{filter:brightness(1.06)}.affo{display:block;background:#fff;color:var(--accent) !important;border:2px solid var(--accent);text-decoration:none !important;font-weight:700;font-size:15px;line-height:1.45;padding:10px 14px;border-radius:10px}.affbn{display:inline-block;line-height:0}.affpx{position:absolute;width:1px;height:1px;opacity:0}.affn{display:block;font-size:13px;color:var(--sub);margin:6px 0 0 !important;line-height:1.5}.affj{display:inline-block;font-weight:700;font-size:13px;white-space:nowrap}.affbox{background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:14px 16px 6px;margin:22px 0}.affbox .t{font-weight:700;font-size:15.5px;margin:0 0 4px}.affrow{display:flex;gap:14px;align-items:center;justify-content:space-between;padding:12px 0;border-top:1px solid var(--line)}.affbox .t+.affrow{border-top:0}.affrow .fit{margin:0;font-size:14.5px;flex:1 1 40%}.affrow .affu{flex:0 1 320px}@media (max-width:640px){.affrow{flex-direction:column;align-items:stretch;gap:8px}.affrow .affu{flex:1 1 auto}}
-.toc{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 18px;margin:0 0 22px}.toc summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--ink);list-style:none}.toc ol{margin:8px 0 2px !important}.toc ol{margin:0;padding-left:20px;font-size:14.5px}.toc li{margin:3px 0}.toc a{text-decoration:none;color:var(--ink)}
-.faq details{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:8px 0}.faq summary{cursor:pointer;font-weight:700;font-size:15px}.faq details p{margin:8px 0 0;color:var(--sub);font-size:14.5px}
-.cta-box.mid{background:var(--soft);border-radius:var(--r);padding:16px 16px 12px;margin:26px 0;text-align:center}.cta-box.mid .t{font-size:15px;font-weight:700;margin:0 0 10px}.cta-box.mid .note{font-size:12px;color:var(--sub);margin:8px 0 0}
-.body blockquote{margin:0 0 14px;padding:10px 14px;border-left:3px solid var(--line);color:var(--sub);background:#fff;font-size:14.5px}
-.rcards{margin:10px 0 0}
-main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer .a1{font-size:17px;font-weight:700;line-height:1.7;margin:0 0 8px}.answer .a2{font-size:14.5px;color:var(--sub);margin:0}.rcard img{aspect-ratio:1344/768;object-fit:cover;width:100%}
-.matbox{border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:16px 18px;margin:22px 0 0;background:#fff}.matbox b{display:block;font-size:16px;margin:0 0 4px}.matbox p{margin:0 0 10px;color:var(--sub);font-size:14px;line-height:1.7}.matbox a{display:inline-block;font-weight:700;color:var(--accent);text-decoration:none;border:1px solid var(--accent);border-radius:8px;padding:9px 14px;font-size:14.5px}.matbox .note{margin:8px 0 0;font-size:12px}
 
 </style>
 </head>
 <body>
-<header>
-<div class="wrap"><div class="brand"><a class="name" href="https://kurashi-annai.com/"><span class="mark"><svg class="mk" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="var(--accent)"/><path d="M8 15.6 16 9l8 6.6V23.6a1.4 1.4 0 0 1-1.4 1.4H19v-5.2h-6V25H9.4A1.4 1.4 0 0 1 8 23.6z" fill="#fff"/><circle cx="22.6" cy="9.6" r="2.4" fill="#f3d58a"/></svg></span>くらし案内ドットコム</a><span class="tag">ふだんの暮らしの困りごと、ここで分かります</span></div><form class="srch" action="https://kurashi-annai.com/search/" method="get" role="search"><input type="search" name="q" value="" placeholder="記事を検索（例：相続放棄 期限）" aria-label="記事を検索" autocomplete="off" enterkeyhint="search"><button type="submit">検索</button></form></div>
-<nav class="hubs"><ul><li><a href="https://kurashi-annai.com/ie/">家と土地</a></li><li><a href="https://kurashi-annai.com/katazuke/">片付け・不用品</a></li><li><a href="https://kurashi-annai.com/kuyou/" class="on">お墓・供養</a></li><li><a href="https://kurashi-annai.com/souzoku/">相続・手続き</a></li><li><a href="https://kurashi-annai.com/kaigo/">介護</a></li><li><a href="https://kurashi-annai.com/hikkoshi/">引っ越し・車</a></li><li><a href="https://kurashi-annai.com/hojokin/">補助金・給付金</a></li></ul></nav>
-</header>
-<main><div class="wrap">
-<p class="crumb"><a href="https://kurashi-annai.com/">くらし案内ドットコム</a> › <a href="https://kurashi-annai.com/kuyou/">お墓と供養</a> › 葬祭費はいくら？ 全国の市区と都道府県の一覧。国民健康保険は2万〜7万円、後期高齢者医療は2万〜5万円</p><h1>葬祭費はいくら？ 全国の市区と都道府県の一覧。国民健康保険は2万〜7万円、後期高齢者医療は2万〜5万円</h1><p class="meta"><svg class="mk" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="var(--accent)"/><path d="M8 15.6 16 9l8 6.6V23.6a1.4 1.4 0 0 1-1.4 1.4H19v-5.2h-6V25H9.4A1.4 1.4 0 0 1 8 23.6z" fill="#fff"/><circle cx="22.6" cy="9.6" r="2.4" fill="#f3d58a"/></svg><span>くらし案内ドットコム編集部</span></p><figure class="ahero"><img src="https://kurashi-annai.com/img/cat_kuyou.jpg" alt="" width="768" height="768" fetchpriority="high"></figure><div class="answer"><p class="a1">葬祭費は、国民健康保険なら市区町村ごとに2万〜7万円、75歳以上の後期高齢者医療なら都道府県ごとに2万〜5万円です。</p><p class="a2">東京23区の国民健康保険はどの区も7万円、政令市は2万〜5万円で、後期高齢者医療は27都府県が5万円です。申請できるのは葬儀を行った人で、期限は葬儀の翌日から2年です。</p></div><details class="toc"><summary>この記事の流れ（7項目）</summary><ol><li><a href="#2725">葬祭費は、国民健康保険なら2万〜7万円、後期高齢者医療なら2万〜5万円</a></li><li><a href="#7527511392">後期高齢者医療（75歳以上）の葬祭費は、27都府県が5万円、11道県が3万円、9県が2万円</a></li><li><a href="#23725">国民健康保険の葬祭費は、東京23区が7万円、政令市は2万〜5万円</a></li><li><a href="#26">県庁所在地の国民健康保険の葬祭費は、2万〜6万円</a></li><li><a href="#_1">火葬だけ（直葬）で出るかは、市区町村で違う</a></li><li><a href="#2">申請は葬儀の翌日から2年以内に、市区町村の窓口へ</a></li><li><a href="#_2">まとめ</a></li></ol></details><div class="body"><p>家族が亡くなって葬祭費の申請をするけれど、自分の市ではいくら出るのか。葬祭費は、国民健康保険なら市区町村ごとに2万〜7万円、75歳以上の後期高齢者医療なら都道府県ごとに2万〜5万円で、住んでいた所で額が変わります。</p>
-<h2 data-sec="h2_1" id="2725">葬祭費は、国民健康保険なら2万〜7万円、後期高齢者医療なら2万〜5万円</h2>
+<header class="hd"><div class="wrap hd-in">
+<a class="logo" href="https://kurashi-annai.com/" aria-label="くらし案内ドットコム"><svg class="mk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.2 12 4l9 7.2"/><path d="M5.5 9.6V20h13V9.6"/><path d="M10 20v-5.5h4V20"/></svg><span><span class="ln"><b>くらし</b>案内ドットコム</span></span></a>
+<form class="srch" action="https://kurashi-annai.com/search/" method="get" role="search"><input type="search" name="q" value="" placeholder="記事を検索（例：相続放棄 期限）" aria-label="記事を検索" autocomplete="off" enterkeyhint="search"><button type="submit" aria-label="検索"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></button></form>
+<div class="hd-tools"><a class="hd-s" href="https://kurashi-annai.com/search/" aria-label="記事を検索"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></a>
+<details class="hd-m"><summary aria-label="メニュー"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><div class="hd-mp"><ul><li><a href="https://kurashi-annai.com/ie/">家と土地</a></li><li><a href="https://kurashi-annai.com/katazuke/">片付け・不用品</a></li><li><a href="https://kurashi-annai.com/hikkoshi/">引っ越し・車</a></li><li><a href="https://kurashi-annai.com/hojokin/">補助金・給付金</a></li><li><a href="https://kurashi-annai.com/kaigo/">介護</a></li><li><a href="https://kurashi-annai.com/souzoku/">相続・手続き</a></li><li><a href="https://kurashi-annai.com/kuyou/">お墓・供養</a></li><li><a href="https://kurashi-annai.com/articles/">記事一覧</a></li></ul></div></details></div>
+</div></header>
+<nav class="cats" aria-label="分類"><ul><li><a href="https://kurashi-annai.com/ie/">家と土地</a></li><li><a href="https://kurashi-annai.com/katazuke/">片付け・不用品</a></li><li><a href="https://kurashi-annai.com/hikkoshi/">引っ越し・車</a></li><li><a href="https://kurashi-annai.com/hojokin/">補助金・給付金</a></li><li><a href="https://kurashi-annai.com/kaigo/">介護</a></li><li><a href="https://kurashi-annai.com/souzoku/">相続・手続き</a></li><li><a href="https://kurashi-annai.com/kuyou/" class="on" aria-current="page">お墓・供養</a></li></ul></nav>
+<main>
+<div class="wrap cols"><div class="main">
+<p class="crumb"><a href="https://kurashi-annai.com/">くらし案内ドットコム</a><span class="gt">›</span><a href="https://kurashi-annai.com/kuyou/">お墓と供養</a><span class="gt">›</span>葬祭費はいくら？ 全国の市区と都道府県の一覧</p><a class="catl" href="https://kurashi-annai.com/kuyou/">お墓・供養</a><h1 class="bx">葬祭費は<wbr>いくら？<wbr> 全国の<wbr>市区と<wbr>都道府県の<wbr>一覧。<wbr>国民健康保険は<wbr>2万〜7万円、<wbr>後期高齢者医療は<wbr>2万〜5万円</h1><p class="meta"><svg class="mk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.2 12 4l9 7.2"/><path d="M5.5 9.6V20h13V9.6"/><path d="M10 20v-5.5h4V20"/></svg><span>くらし案内ドットコム編集部</span><a class="srcn" href="#srcs">出典 123件 ↓</a></p><figure class="ahero"><img src="https://kurashi-annai.com/img/photo/sousaihi-zenkoku-ichiran.jpg" srcset="https://kurashi-annai.com/img/photo/thumb/sousaihi-zenkoku-ichiran.jpg 640w, https://kurashi-annai.com/img/photo/sousaihi-zenkoku-ichiran.jpg 1600w" sizes="(max-width: 720px) calc(100vw - 32px), 760px" width="1600" height="900" alt="木の机に置いた白い封筒とボールペン。" fetchpriority="high" decoding="async"></figure><div class="answer"><p class="a1">葬祭費は、国民健康保険なら市区町村ごとに2万〜7万円、75歳以上の後期高齢者医療なら都道府県ごとに2万〜5万円です。</p><ul><li>東京23区の国民健康保険はどの区も7万円、政令市は2万〜5万円で、後期高齢者医療は27都府県が5万円です。</li><li>申請できるのは葬儀を行った人で、期限は葬儀の翌日から2年です。</li></ul></div><nav class="toc cut" id="toc" aria-label="目次"><p class="toc-h">目次</p><ol><li><a href="#2725" class="bx">葬祭費は、<wbr>国民健康保険なら<wbr>2万〜7万円、<wbr>後期高齢者医療なら<wbr>2万〜5万円</a></li><li><a href="#7527511392" class="bx">後期高齢者医療<wbr>（75歳以上）の<wbr>葬祭費は、<wbr>27都府県が<wbr>5万円、<wbr>11道県が<wbr>3万円、<wbr>9県が<wbr>2万円</a></li><li><a href="#23725" class="bx">国民健康保険の<wbr>葬祭費は、<wbr>東京23区が<wbr>7万円、<wbr>政令市は<wbr>2万〜5万円</a></li><li><a href="#26" class="bx">県庁所在地の<wbr>国民健康保険の<wbr>葬祭費は、<wbr>2万〜6万円</a></li><li><a href="#_1" class="bx">火葬だけ<wbr>（直葬）で<wbr>出るかは、<wbr>市区町村で<wbr>違う</a></li><li class="x"><a href="#2" class="bx">申請は<wbr>葬儀の<wbr>翌日から<wbr>2年以内に、<wbr>市区町村の<wbr>窓口へ</a></li><li class="x"><a href="#_2" class="bx">まとめ</a></li></ol><button type="button" class="toc-all">すべて見る（7項目）</button></nav><div class="body"><p>家族が亡くなって葬祭費の申請をするけれど、自分の市ではいくら出るのか。葬祭費は、国民健康保険なら市区町村ごとに2万〜7万円、75歳以上の後期高齢者医療なら都道府県ごとに2万〜5万円で、住んでいた所で額が変わります。</p>
+<h2 data-sec="h2_1" id="2725">葬祭費は、<wbr>国民健康保険なら<wbr>2万〜7万円、<wbr>後期高齢者医療なら<wbr>2万〜5万円</h2>
 <p>葬祭費は、国民健康保険の加入者が亡くなると市区町村から2万〜7万円、後期高齢者医療の加入者が亡くなると都道府県ごとの広域連合から2万〜5万円が、葬儀を行った人に出ます。額は全国一律ではなく、国民健康保険は市区町村が、後期高齢者医療は都道府県ごとの広域連合が決めているためです。東京23区・政令市・県庁所在地の74市区と、47都道府県の広域連合の額は次のとおりです。</p>
 <div class="tw"><table>
 <thead>
@@ -275,39 +521,39 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 </thead>
 <tbody>
 <tr>
-<td class="nw">7万円</td>
+<td class="num nw">7万円</td>
 <td class="nw">23市区</td>
 <td class="nw">—</td>
 </tr>
 <tr>
-<td class="nw">6万円</td>
+<td class="num nw">6万円</td>
 <td class="nw">1市区</td>
 <td class="nw">—</td>
 </tr>
 <tr>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">29市区</td>
 <td class="nw">27都道府県</td>
 </tr>
 <tr>
-<td class="nw">3万円</td>
+<td class="num nw">3万円</td>
 <td class="nw">13市区</td>
 <td class="nw">11都道府県</td>
 </tr>
 <tr>
-<td class="nw">2万5千円</td>
+<td class="num nw">2万5千円</td>
 <td class="nw">1市区</td>
 <td class="nw">—</td>
 </tr>
 <tr>
-<td class="nw">2万円</td>
+<td class="num nw">2万円</td>
 <td class="nw">7市区</td>
 <td class="nw">9都道府県</td>
 </tr>
 </tbody>
 </table></div>
 <p>亡くなった人が75歳以上なら後期高齢者医療、74歳以下で会社の健康保険に入っていなければ国民健康保険の葬祭費です。会社の健康保険に入っていた人は、葬祭費ではなく埋葬料の5万円になります。</p>
-<h2 data-sec="h2_2" id="7527511392">後期高齢者医療（75歳以上）の葬祭費は、27都府県が5万円、11道県が3万円、9県が2万円</h2>
+<h2 data-sec="h2_2" id="7527511392">後期高齢者医療<wbr>（75歳以上）の<wbr>葬祭費は、<wbr>27都府県が<wbr>5万円、<wbr>11道県が<wbr>3万円、<wbr>9県が<wbr>2万円</h2>
 <p>75歳以上の人が亡くなった時の葬祭費は、27都府県が5万円、11道県が3万円、9県が2万円です。額は都道府県ごとの後期高齢者医療広域連合が決め、同じ都道府県の中ならどの市町村でも基本の額は同じです。東京都は広域連合の5万円に区市町村が上乗せする所があり、目黒区は区の2万円を足して7万円と案内しています。</p>
 <div class="tw"><table>
 <thead>
@@ -321,290 +567,290 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <tbody>
 <tr>
 <td class="nw">北海道</td>
-<td class="nw">3万円</td>
+<td class="num nw">3万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://iryokouiki-hokkaido.jp/hotnews/detail/00000151.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">青森県</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="http://www.aomori-kouikirengou.jp/kyufu/sousai.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">岩手県</td>
-<td class="nw">3万円</td>
+<td class="num nw">3万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://iwate-kouiki.jp/system/benefit/other/">公式</a></td>
 </tr>
 <tr>
 <td class="nw">宮城県</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td>葬儀をしない時は火葬を行った人に支給</td>
 <td class="nw"><a href="https://www.miyagi-kouiki.jp/seido/kyufu3.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">秋田県</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://akita-kouiki.jp/easysearchs/benefits/">公式</a></td>
 </tr>
 <tr>
 <td class="nw">山形県</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.yamagata-kouiki.jp/filing/entry-110.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">福島県</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.fukushima.fukushima.jp/kurashi/kokikoreishairyo/8250.html">福島市の案内</a></td>
 </tr>
 <tr>
 <td class="nw">茨城県</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.kouiki-ibaraki.jp/page/page000017.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">栃木県</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.kouikirengo-tochigi.jp/seido/kyufu.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">群馬県</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.gunma-kouiki.jp/scene/kyuhu/sousai/">公式</a></td>
 </tr>
 <tr>
 <td class="nw">埼玉県</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.saitama-koukikourei.org/seido/kyufu/sousaihi/">公式</a></td>
 </tr>
 <tr>
 <td class="nw">千葉県</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.kouiki-chiba.jp/site/seido/140.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">東京都</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td>区市町村が上乗せする所あり（目黒区は計7万円）</td>
 <td class="nw"><a href="https://www.city.meguro.tokyo.jp/kokuho/kurashi/koureisha/koukisousaihi.html">目黒区の案内</a></td>
 </tr>
 <tr>
 <td class="nw">神奈川県</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.union.kanagawa.lg.jp/1000010/1000642.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">新潟県</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.niigata-kouiki.jp/system/payment/sousai.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">富山県</td>
-<td class="nw">3万円</td>
+<td class="num nw">3万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.takaoka.toyama.jp/soshiki/hokennenkinka/2/3/1/3025.html">高岡市の案内</a></td>
 </tr>
 <tr>
 <td class="nw">石川県</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.ishikawa-kouiki.jp/healthcare/insurance/payment/">公式</a></td>
 </tr>
 <tr>
 <td class="nw">福井県</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.fukui-kouiki.or.jp/system/payment/insureddies.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">山梨県</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.yamanashi-iryoukouiki.jp/gaiyou/gaiyou4/">公式</a></td>
 </tr>
 <tr>
 <td class="nw">長野県</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.koukikourei-nagano.jp/docs/312.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">岐阜県</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.gikouiki.jp/seido/kyufu/sousaihi/">公式</a></td>
 </tr>
 <tr>
 <td class="nw">静岡県</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.shizuoka-ki.jp/insured/benefit/others/">公式</a></td>
 </tr>
 <tr>
 <td class="nw">愛知県</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.aichi-kouiki.jp/iryou/kyufu/1001598.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">三重県</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://mie-kouiki.jp/kouki/iryoukyuuhu/">公式</a></td>
 </tr>
 <tr>
 <td class="nw">滋賀県</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.shigakouiki.jp/0000000052.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">京都府</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://kouiki-kyoto.jp/about_system/payment/funeral_expenses/">公式</a></td>
 </tr>
 <tr>
 <td class="nw">大阪府</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.kouikirengo-osaka.jp/longlife/supply/sousaihi/">公式</a></td>
 </tr>
 <tr>
 <td class="nw">兵庫県</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.kouiki-hyogo.jp/seido/1001472/1001547.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">奈良県</td>
-<td class="nw">3万円</td>
+<td class="num nw">3万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.nara-kouiki.jp/seido_kyuufu.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">和歌山県</td>
-<td class="nw">3万円</td>
+<td class="num nw">3万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://kouiki-wakayama.jp/healthcare-sys/payment/funeral">公式</a></td>
 </tr>
 <tr>
 <td class="nw">鳥取県</td>
-<td class="nw">2万円</td>
+<td class="num nw">2万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="http://www.koureikouiki-tottori.jp/medical-care/169">公式</a></td>
 </tr>
 <tr>
 <td class="nw">島根県</td>
-<td class="nw">3万円</td>
+<td class="num nw">3万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="http://www.shimane-kouiki.jp/iryou/index.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">岡山県</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.kouiki-okayama.jp/?p=13659">公式</a></td>
 </tr>
 <tr>
 <td class="nw">広島県</td>
-<td class="nw">3万円</td>
+<td class="num nw">3万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.kouiki-hiroshima.jp/seido/kyuhu.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">山口県</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="http://yamaguchi-kouiki.jp/ko/ko01-3/ko0113-3">公式</a></td>
 </tr>
 <tr>
 <td class="nw">徳島県</td>
-<td class="nw">2万円</td>
+<td class="num nw">2万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.koukikourei-tokushima.jp/docs/koukikourei_iryou/">公式</a></td>
 </tr>
 <tr>
 <td class="nw">香川県</td>
-<td class="nw">3万円</td>
+<td class="num nw">3万円</td>
 <td>平成30年3月31日までに亡くなった人は5万円</td>
 <td class="nw"><a href="https://kagawa-kouiki.jp/provision/page-398">公式</a></td>
 </tr>
 <tr>
 <td class="nw">愛媛県</td>
-<td class="nw">2万円</td>
+<td class="num nw">2万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.ehime-kouiki.jp/kyufu/other.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">高知県</td>
-<td class="nw">3万円</td>
+<td class="num nw">3万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.kochi-kouiki.or.jp/life/dtl.php?hdnKey=280">公式</a></td>
 </tr>
 <tr>
 <td class="nw">福岡県</td>
-<td class="nw">3万円</td>
+<td class="num nw">3万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.fukuoka-kouki.jp/seido01.php">公式</a></td>
 </tr>
 <tr>
 <td class="nw">佐賀県</td>
-<td class="nw">3万円</td>
+<td class="num nw">3万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.saga.lg.jp/kenko-fukushi/hoken-nenkin/1/3/3955.html">佐賀市の案内</a></td>
 </tr>
 <tr>
 <td class="nw">長崎県</td>
-<td class="nw">2万円</td>
+<td class="num nw">2万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.nagasaki-kouiki.net/seido-hokenjigyo/hokenkyufu-2-2">公式</a></td>
 </tr>
 <tr>
 <td class="nw">熊本県</td>
-<td class="nw">2万円</td>
+<td class="num nw">2万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.kumamoto-kouikirengo.jp/system2/benefit.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">大分県</td>
-<td class="nw">2万円</td>
+<td class="num nw">2万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="http://oita-kouiki.jp/%e5%8c%bb%e7%99%82%e7%b5%a6%e4%bb%98%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/">公式</a></td>
 </tr>
 <tr>
 <td class="nw">宮崎県</td>
-<td class="nw">2万円</td>
+<td class="num nw">2万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.miyazaki-kourei-kouiki.jp/system/benefits/funeral/">公式</a></td>
 </tr>
 <tr>
 <td class="nw">鹿児島県</td>
-<td class="nw">2万円</td>
+<td class="num nw">2万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.kagoshima-kouiki.jp/iryoukyuuhu/">公式</a></td>
 </tr>
 <tr>
 <td class="nw">沖縄県</td>
-<td class="nw">2万円</td>
+<td class="num nw">2万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.kouiki-okinawa.com/caresystem.php">公式</a></td>
 </tr>
 </tbody>
 </table></div>
 <p>申請の窓口は、亡くなった人が住んでいた市区町村の後期高齢者医療の担当です。</p>
-<h2 data-sec="h2_3" id="23725">国民健康保険の葬祭費は、東京23区が7万円、政令市は2万〜5万円</h2>
+<h2 data-sec="h2_3" id="23725">国民健康保険の<wbr>葬祭費は、<wbr>東京23区が<wbr>7万円、<wbr>政令市は<wbr>2万〜5万円</h2>
 <p>74歳以下の人が亡くなった時の国民健康保険の葬祭費は、東京23区はどの区も7万円、政令市は2万〜5万円です。政令市では仙台市・さいたま市・千葉市・横浜市・川崎市・相模原市・新潟市・静岡市・浜松市・名古屋市・京都市・大阪市・堺市・神戸市・岡山市が5万円、札幌市・広島市・北九州市・福岡市が3万円、熊本市が2万円です。</p>
 <p>東京23区の7万円は、千代田区・中央区・港区・新宿区・文京区・台東区・墨田区・江東区・品川区・目黒区・大田区・世田谷区・渋谷区・中野区・杉並区・豊島区・北区・荒川区・板橋区・練馬区・足立区・葛飾区・江戸川区の23区で同じです。区ごとの公式ページは次のとおりです。</p>
 <div class="tw"><table>
@@ -619,139 +865,139 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <tbody>
 <tr>
 <td class="nw">千代田区</td>
-<td class="nw">7万円</td>
+<td class="num nw">7万円</td>
 <td>故人の保険料に未納があると出ない</td>
 <td class="nw"><a href="https://www.city.chiyoda.lg.jp/koho/kurashi/hoken/kenkohoken/kyuhu/sosaihishikyu.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">中央区</td>
-<td class="nw">7万円</td>
+<td class="num nw">7万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.chuo.lg.jp/a0024/faq/kurashi/kokuho/0032.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">港区</td>
-<td class="nw">7万円</td>
+<td class="num nw">7万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.minato.tokyo.jp/kyufu/kurashi/hoken/kenkohoken/k-kyufu/sosaihi.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">新宿区</td>
-<td class="nw">7万円</td>
+<td class="num nw">7万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.shinjuku.lg.jp/hoken/file02_04_00008.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">文京区</td>
-<td class="nw">7万円</td>
+<td class="num nw">7万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.bunkyo.lg.jp/tetsuzuki/kokuho/kyuufu/sousaihi.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">台東区</td>
-<td class="nw">7万円</td>
+<td class="num nw">7万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.taito.lg.jp/kurashi/zeikin/kokuminkenkohoken/kyuufujigyou/sosaihi.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">墨田区</td>
-<td class="nw">7万円</td>
+<td class="num nw">7万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.sumida.lg.jp/kurashi/kenkouhoken/kokuminkenkouhoken/sousaihi.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">江東区</td>
-<td class="nw">7万円</td>
+<td class="num nw">7万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.koto.lg.jp/250104/fukushi/kokumin/kyufu/5169.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">品川区</td>
-<td class="nw">7万円</td>
+<td class="num nw">7万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.shinagawa.tokyo.jp/PC/procedure/procedure-kenkouhoken/procedure-kenkouhoken-hokenkyuuhu/hpg000001525.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">目黒区</td>
-<td class="nw">7万円</td>
+<td class="num nw">7万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.meguro.tokyo.jp/kokuho/kurashi/kokuho/sosaihi.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">大田区</td>
-<td class="nw">7万円</td>
+<td class="num nw">7万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.ota.tokyo.jp/seikatsu/kokunen/kokuho/ukerareru/sousai.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">世田谷区</td>
-<td class="nw">7万円</td>
+<td class="num nw">7万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.setagaya.lg.jp/02060/329.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">渋谷区</td>
-<td class="nw">7万円</td>
+<td class="num nw">7万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.shibuya.tokyo.jp/kurashi/kokuho/hokenkyufu/qfu07.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">中野区</td>
-<td class="nw">7万円</td>
+<td class="num nw">7万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.tokyo-nakano.lg.jp/kurashi/hoken/kyufu/sosaihi.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">杉並区</td>
-<td class="nw">7万円</td>
+<td class="num nw">7万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.suginami.tokyo.jp/s035/12554.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">豊島区</td>
-<td class="nw">7万円</td>
+<td class="num nw">7万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.toshima.lg.jp/112/tetsuzuki/nenkin/kenkohoken/kyufu/012709.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">北区</td>
-<td class="nw">7万円</td>
+<td class="num nw">7万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.kita.lg.jp/living/insurance-pension/1001703/1001744/1001755.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">荒川区</td>
-<td class="nw">7万円</td>
+<td class="num nw">7万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.arakawa.tokyo.jp/a031/kenkouhoken/kokuho/sousaihi.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">板橋区</td>
-<td class="nw">7万円</td>
+<td class="num nw">7万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.itabashi.tokyo.jp/kenko/kokuho/kokuho/kyufu/1003148.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">練馬区</td>
-<td class="nw">7万円</td>
+<td class="num nw">7万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.nerima.tokyo.jp/kurashi/nenkinhoken/kokuminkenkohoken/hoken_kyufu/sosaihi.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">足立区</td>
-<td class="nw">7万円</td>
+<td class="num nw">7万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.adachi.tokyo.jp/kokuho/kurashi/hoken/2701kokuhonokyuufu.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">葛飾区</td>
-<td class="nw">7万円</td>
+<td class="num nw">7万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.katsushika.lg.jp/kurashi/1000049/1001691/1001764.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">江戸川区</td>
-<td class="nw">7万円</td>
+<td class="num nw">7万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.edogawa.tokyo.jp/e053/kurashi/iryohoken/kokuho/kyuhu/sinsei/kyuhu09.html">公式</a></td>
 </tr>
@@ -769,127 +1015,127 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <tbody>
 <tr>
 <td class="nw">札幌市</td>
-<td class="nw">3万円</td>
+<td class="num nw">3万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.sapporo.jp/hoken-iryo/kokuho/sosai.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">仙台市</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td>葬儀をしない時は火葬を行った人に支給</td>
 <td class="nw"><a href="https://www.city.sendai.jp/kenko-hoken/kurashi/tetsuzuki/kokumin/kenkohoken/kyufu.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">さいたま市</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.saitama.lg.jp/001/153/002/003/p001383.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">千葉市</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.chiba.jp/faq/hokenfukushi/iryoeisei/hoken/736.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">横浜市</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.yokohama.lg.jp/kurashi/koseki-zei-hoken/kokuho/iryo/konnatoki/funeral.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">川崎市</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.kawasaki.jp/350/page/0000017102.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">相模原市</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td>火葬場で直接行う場合も対象</td>
 <td class="nw"><a href="https://www.city.sagamihara.kanagawa.jp/kurashi/1026448/kokuho/1026465/kyufu/1007863.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">新潟市</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.niigata.lg.jp/kurashi/hoken/kokuho/kokuhokyufu/sousaihi.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">静岡市</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://call.city.shizuoka.jp/20709">公式</a></td>
 </tr>
 <tr>
 <td class="nw">浜松市</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.hamamatsu.shizuoka.jp/kokuho/kokuho_nenkin/kokuho/kokuho_tetuduki/sousaihi.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">名古屋市</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.nagoya.jp/kurashi/hoken/1011736/1011758/1011763/1011764.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">京都市</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.kyoto.lg.jp/hokenfukushi/page/0000033377.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">大阪市</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.osaka.lg.jp/fukushi/page/0000369684.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">堺市</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.sakai.lg.jp/kurashi/honen/kokuho/kyufu/sousai.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">神戸市</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.kobe.lg.jp/a52670/kurashi/support/insurance/sosaihi/sosaihishinsei.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">岡山市</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td>火葬だけの場合も対象</td>
 <td class="nw"><a href="https://www.city.okayama.jp/kurashi/0000011270.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">広島市</td>
-<td class="nw">3万円</td>
+<td class="num nw">3万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.hiroshima.lg.jp/living/hoken-nenkin/1021143/1025567/1022635.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">北九州市</td>
-<td class="nw">3万円</td>
+<td class="num nw">3万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.kitakyushu.lg.jp/contents/924_10153.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">福岡市</td>
-<td class="nw">3万円</td>
+<td class="num nw">3万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.fukuoka.lg.jp/hofuku/hokennenkin/hp/kokuminkenkouhoken/07-03-02.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">熊本市</td>
-<td class="nw">2万円</td>
+<td class="num nw">2万円</td>
 <td>葬祭を行ったことが条件</td>
 <td class="nw"><a href="https://www.city.kumamoto.jp/kiji00337/index.html">公式</a></td>
 </tr>
 </tbody>
 </table></div>
-<h2 data-sec="h2_4" id="26">県庁所在地の国民健康保険の葬祭費は、2万〜6万円</h2>
+<h2 data-sec="h2_4" id="26">県庁所在地の<wbr>国民健康保険の<wbr>葬祭費は、<wbr>2万〜6万円</h2>
 <p>政令市ではない県庁所在地31市の国民健康保険の葬祭費は、2万〜6万円です。甲府市が6万円、青森市・秋田市・山形市・福島市・水戸市・宇都宮市・前橋市・長野市・金沢市・福井市・岐阜市・津市・大津市・山口市が5万円、盛岡市・富山市・奈良市・和歌山市・鳥取市・松江市・高松市・高知市・佐賀市が3万円、那覇市が2万5千円、徳島市・松山市・長崎市・大分市・宮崎市・鹿児島市が2万円です。</p>
 <div class="tw"><table>
 <thead>
@@ -903,199 +1149,199 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <tbody>
 <tr>
 <td>青森市（青森県）</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.aomori.aomori.jp/kokuhoiryo-nenkin/fukushi-kenkou/kokumin-kenkouhoken/hokenkyuufu/17.html">公式</a></td>
 </tr>
 <tr>
 <td>盛岡市（岩手県）</td>
-<td class="nw">3万円</td>
+<td class="num nw">3万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.morioka.iwate.jp/faq/hoken/1036936/kokuho/1012869.html">公式</a></td>
 </tr>
 <tr>
 <td>秋田市（秋田県）</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.akita.lg.jp/kurashi/hoken-nenkin/1005311/1010001/1004002.html">公式</a></td>
 </tr>
 <tr>
 <td>山形市（山形県）</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.yamagata-yamagata.lg.jp/kurashi/kokuho/1006489/1006494/1003926.html">公式</a></td>
 </tr>
 <tr>
 <td>福島市（福島県）</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td>国保に3か月以上入っていた人が対象</td>
 <td class="nw"><a href="https://www.city.fukushima.fukushima.jp/soshiki/7/1030/1/3622.html">公式</a></td>
 </tr>
 <tr>
 <td>水戸市（茨城県）</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.mito.lg.jp/site/kokuho/4759.html">公式</a></td>
 </tr>
 <tr>
 <td>宇都宮市（栃木県）</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.utsunomiya.lg.jp/kurashi/hokennenkin/kokuho/1003763.html">公式</a></td>
 </tr>
 <tr>
 <td>前橋市（群馬県）</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.maebashi.gunma.jp/soshiki/kenko/kokuminkenkohoken/gyomu/1/4/6838.html">公式</a></td>
 </tr>
 <tr>
 <td>甲府市（山梨県）</td>
-<td class="nw">6万円</td>
+<td class="num nw">6万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.kofu.lg.jp/k044/p000243.html">公式</a></td>
 </tr>
 <tr>
 <td>長野市（長野県）</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.nagano.nagano.jp/n104500/contents/p000325.html">公式</a></td>
 </tr>
 <tr>
 <td>富山市（富山県）</td>
-<td class="nw">3万円</td>
+<td class="num nw">3万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.toyama.lg.jp/kurashi/kokuho/1010198/1010201/1003851.html">公式</a></td>
 </tr>
 <tr>
 <td>金沢市（石川県）</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www4.city.kanazawa.lg.jp/soshikikarasagasu/iryohokenka/gyomuannai/1/2/7156.html">公式</a></td>
 </tr>
 <tr>
 <td>福井市（福井県）</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.fukui.lg.jp/fukusi/hoken/kyufu/kokuho_kyufu.html">公式</a></td>
 </tr>
 <tr>
 <td>岐阜市（岐阜県）</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.gifu.lg.jp/kurashi/kokuminnenkin/1001829/1001844/1001873.html">公式</a></td>
 </tr>
 <tr>
 <td class="nw">津市（三重県）</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td>火葬だけ・直葬は対象外</td>
 <td class="nw"><a href="https://www.info.city.tsu.mie.jp/www/contents/1726038645731/index.html">公式</a></td>
 </tr>
 <tr>
 <td>大津市（滋賀県）</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.otsu.lg.jp/soshiki/020/1403/g/kokuho/kyufu/1389077917747.html">公式</a></td>
 </tr>
 <tr>
 <td>奈良市（奈良県）</td>
-<td class="nw">3万円</td>
+<td class="num nw">3万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.nara.lg.jp/site/kokuminkenkouhoken/8896.html">公式</a></td>
 </tr>
 <tr>
 <td>和歌山市（和歌山県）</td>
-<td class="nw">3万円</td>
+<td class="num nw">3万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.wakayama.wakayama.jp/kurashi/kokuho_nenkin/1001090/1049468.html">公式</a></td>
 </tr>
 <tr>
 <td>鳥取市（鳥取県）</td>
-<td class="nw">3万円</td>
+<td class="num nw">3万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.tottori.lg.jp/page/4717.html">公式</a></td>
 </tr>
 <tr>
 <td>松江市（島根県）</td>
-<td class="nw">3万円</td>
+<td class="num nw">3万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.matsue.lg.jp/soshikikarasagasu/kenkofukushibu_hokennenkinka/kokuho_kokuminnenkin/1/1/1878.html">公式</a></td>
 </tr>
 <tr>
 <td>山口市（山口県）</td>
-<td class="nw">5万円</td>
+<td class="num nw">5万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.yamaguchi.lg.jp/site/korei/7162.html">公式</a></td>
 </tr>
 <tr>
 <td>徳島市（徳島県）</td>
-<td class="nw">2万円</td>
+<td class="num nw">2万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.tokushima.tokushima.jp/smph/faq/kokuho_nenkin/kokuho/noufu/shussan_ichijikin.html">公式</a></td>
 </tr>
 <tr>
 <td>高松市（香川県）</td>
-<td class="nw">3万円</td>
+<td class="num nw">3万円</td>
 <td>令和8年3月31日までに亡くなった人は5万円</td>
 <td class="nw"><a href="https://www.city.takamatsu.kagawa.jp/kurashi/kurashi/nenkin/kokuho/kyuhu/sosaihi.html">公式</a></td>
 </tr>
 <tr>
 <td>松山市（愛媛県）</td>
-<td class="nw">2万円</td>
+<td class="num nw">2万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.matsuyama.ehime.jp/kurashi/tetsuzuki/kokuho/kokuhokyuhu/sousai.html">公式</a></td>
 </tr>
 <tr>
 <td>高知市（高知県）</td>
-<td class="nw">3万円</td>
+<td class="num nw">3万円</td>
 <td>令和6年3月31日までに亡くなった人は額が違う</td>
 <td class="nw"><a href="https://www.city.kochi.kochi.jp/soshiki/25/sousaihi.html">公式</a></td>
 </tr>
 <tr>
 <td>佐賀市（佐賀県）</td>
-<td class="nw">3万円</td>
+<td class="num nw">3万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.saga.lg.jp/kenko-fukushi/hoken-nenkin/1/3/3955.html">公式</a></td>
 </tr>
 <tr>
 <td>長崎市（長崎県）</td>
-<td class="nw">2万円</td>
+<td class="num nw">2万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.nagasaki.lg.jp/page/4745.html">公式</a></td>
 </tr>
 <tr>
 <td>大分市（大分県）</td>
-<td class="nw">2万円</td>
+<td class="num nw">2万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.oita.oita.jp/o052/kurashi/kokumin/1230428571421.html">公式</a></td>
 </tr>
 <tr>
 <td>宮崎市（宮崎県）</td>
-<td class="nw">2万円</td>
+<td class="num nw">2万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.miyazaki.miyazaki.jp/health/national_health_insurance/funeralexpenses/311341.html">公式</a></td>
 </tr>
 <tr>
 <td>鹿児島市（鹿児島県）</td>
-<td class="nw">2万円</td>
+<td class="num nw">2万円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.kagoshima.lg.jp/shimin/shiminbunka/kokuho/kurashi/hoken/hoken/ryoyohi/sosai.html">公式</a></td>
 </tr>
 <tr>
 <td>那覇市（沖縄県）</td>
-<td class="nw">2万5千円</td>
+<td class="num nw">2万5千円</td>
 <td class="nw">—</td>
 <td class="nw"><a href="https://www.city.naha.okinawa.jp/kurasitetuduki/okuyami/1004978.html">公式</a></td>
 </tr>
 </tbody>
 </table></div>
 <p>高松市は令和8年4月1日から5万円を3万円にしたので、亡くなった日で額が変わります。</p>
-<h2 data-sec="h2_5" id="_1">火葬だけ（直葬）で出るかは、市区町村で違う</h2>
+<h2 data-sec="h2_5" id="_1">火葬だけ<wbr>（直葬）で<wbr>出るかは、<wbr>市区町村で<wbr>違う</h2>
 <p>通夜や告別式をせず火葬だけを行った時に葬祭費が出るかは、市区町村で扱いが違います。相模原市は火葬場で直接行う場合も、岡山市は火葬だけの場合も対象と案内しています。津市は火葬だけ・直葬を対象外とし、富山県の高岡市も通夜・葬儀を行わない直葬は後期高齢者医療の葬祭費の対象外と案内しています。</p>
 <p>仙台市と宮城県の後期高齢者医療は、葬儀をしない時は火葬を行った人に出すと案内しています。熊本市は、亡くなっただけでは出ず、葬祭を行ったことが条件です。直葬にする前に、住んでいた市区町村の窓口に対象になるかを聞いておくと確実です。</p>
 <p>ほかにも、千代田区は故人の国民健康保険料に未納があると使えない、福島市は国民健康保険に3か月以上入っていた人が対象、宇都宮市と岐阜市は交通事故など加害者から葬儀の費用を受け取る場合は対象外と案内しています。</p>
-<p>直葬や<a class="il" href="https://kurashi-annai.com/kuyou/kazokusou-chokusou-hiyou/">家族葬</a>を定額プランで頼む人は、小さなお葬式・よりそうお葬式・イオンのお葬式の違いで、割引後の価格と払い方・返金の保証の違いを並べています。</p>
-<h2 data-sec="h2_6" id="2">申請は葬儀の翌日から2年以内に、市区町村の窓口へ</h2>
+<p>直葬や<a class="il" href="https://kurashi-annai.com/kuyou/kazokusou-chokusou-hiyou/">家族葬</a>を定額プランで頼む人は、<a href="https://kurashi-annai.com/kuyou/osoushiki-3sha-chigai/">小さなお葬式・よりそうお葬式・イオンのお葬式の違い</a>で、割引後の価格と払い方・返金の保証の違いを並べています。</p>
+<h2 data-sec="h2_6" id="2">申請は<wbr>葬儀の<wbr>翌日から<wbr>2年以内に、<wbr>市区町村の<wbr>窓口へ</h2>
 <p>葬祭費の申請は、葬儀を行った日の翌日から2年以内に、亡くなった人が住んでいた市区町村の窓口に出します。2年を過ぎると時効で受け取れません。受け取れるのは、喪主など葬儀を行った人です。水戸市は、葬儀を行った人が複数でも支給は1人だけと案内しています。</p>
 <p>申請に要る書類と、会社の健康保険の埋葬料との違いは、<a href="https://kurashi-annai.com/kuyou/sousaihi-maisouryou-shinsei/">葬祭費と埋葬料の申請</a>にあります。</p>
 <h2 data-sec="h2_7" id="_2">まとめ</h2>
@@ -1104,15 +1350,15 @@ main .wrap{max-width:720px}.ahero img{aspect-ratio:21/9;object-fit:cover}.answer
 <li>東京23区の国民健康保険は7万円、後期高齢者医療は27都府県が5万円</li>
 <li>火葬だけ（直葬）で出るかは市区町村で違うので、葬儀の形を決める前に窓口で聞く</li>
 <li>次にやる事：葬儀の領収書をそろえ、葬儀の翌日から2年以内に、住んでいた市区町村の窓口へ申請する</li>
-</ul></div><section class="faq"><h2 class="sec">よくある質問</h2><details><summary>葬祭費は全国一律ですか</summary><p>一律ではありません。国民健康保険は市区町村が、後期高齢者医療は都道府県ごとの広域連合が額を決め、国民健康保険は2万〜7万円、後期高齢者医療は2万〜5万円です。</p></details><details><summary>東京23区の葬祭費はいくら？</summary><p>国民健康保険の葬祭費は23区どこも7万円です。75歳以上の後期高齢者医療は広域連合の5万円で、目黒区のように区が上乗せして7万円にしている所もあります。</p></details><details><summary>75歳以上の葬祭費はいくら？</summary><p>後期高齢者医療の葬祭費は都道府県で決まり、27都府県が5万円、11道県が3万円、9県が2万円です。</p></details><details><summary>直葬（火葬だけ）でも葬祭費はもらえる？</summary><p>市区町村で違います。相模原市・岡山市は火葬だけでも対象、津市は火葬だけ・直葬を対象外と案内しています。住んでいた市区町村の窓口で確かめてください。</p></details><details><summary>葬祭費の申請期限はいつまで？</summary><p>葬儀を行った日の翌日から2年です。過ぎると時効で受け取れません。</p></details></section><div class="srcs"><b>出典</b><ol><li>e-Gov 国民健康保険法 <a href="https://laws.e-gov.go.jp/law/333AC0000000192" rel="nofollow noopener" target="_blank">https://laws.e-gov.go.jp/law/333AC0000000192</a></li><li>e-Gov 高齢者の医療の確保に関する法律 <a href="https://laws.e-gov.go.jp/law/357AC0000000080" rel="nofollow noopener" target="_blank">https://laws.e-gov.go.jp/law/357AC0000000080</a></li><li>北海道後期高齢者医療広域連合「葬祭費とは？」 <a href="https://iryokouiki-hokkaido.jp/hotnews/detail/00000151.html" rel="nofollow noopener" target="_blank">https://iryokouiki-hokkaido.jp/hotnews/detail/00000151.html</a></li><li>青森県後期高齢者医療広域連合「葬祭費」 <a href="http://www.aomori-kouikirengou.jp/kyufu/sousai.html" rel="nofollow noopener" target="_blank">http://www.aomori-kouikirengou.jp/kyufu/sousai.html</a></li><li>岩手県後期高齢者医療広域連合「岩手県後期高齢者医療広域連合（その他の給付）」 <a href="https://iwate-kouiki.jp/system/benefit/other/" rel="nofollow noopener" target="_blank">https://iwate-kouiki.jp/system/benefit/other/</a></li><li>宮城県後期高齢者医療広域連合「後期高齢者医療制度 / 給付事業－こんなときも給付が受けられます :::宮城県後」 <a href="https://www.miyagi-kouiki.jp/seido/kyufu3.html" rel="nofollow noopener" target="_blank">https://www.miyagi-kouiki.jp/seido/kyufu3.html</a></li><li>秋田県後期高齢者医療広域連合「受けられる給付について」 <a href="https://akita-kouiki.jp/easysearchs/benefits/" rel="nofollow noopener" target="_blank">https://akita-kouiki.jp/easysearchs/benefits/</a></li><li>山形県後期高齢者医療広域連合「医療給付に関わるもの」 <a href="https://www.yamagata-kouiki.jp/filing/entry-110.html" rel="nofollow noopener" target="_blank">https://www.yamagata-kouiki.jp/filing/entry-110.html</a></li><li>福島市「こんな時はお手続きを／福島市公式ホームページ」 <a href="https://www.city.fukushima.fukushima.jp/kurashi/kokikoreishairyo/8250.html" rel="nofollow noopener" target="_blank">https://www.city.fukushima.fukushima.jp/kurashi/kokikoreishairyo/8250.html</a></li><li>茨城県後期高齢者医療広域連合「葬祭費」 <a href="https://www.kouiki-ibaraki.jp/page/page000017.html" rel="nofollow noopener" target="_blank">https://www.kouiki-ibaraki.jp/page/page000017.html</a></li><li>栃木県後期高齢者医療広域連合「給付事業について」 <a href="https://www.kouikirengo-tochigi.jp/seido/kyufu.html" rel="nofollow noopener" target="_blank">https://www.kouikirengo-tochigi.jp/seido/kyufu.html</a></li><li>群馬県後期高齢者医療広域連合「葬祭費」 <a href="https://www.gunma-kouiki.jp/scene/kyuhu/sousai/" rel="nofollow noopener" target="_blank">https://www.gunma-kouiki.jp/scene/kyuhu/sousai/</a></li><li>埼玉県後期高齢者医療広域連合「葬祭費の支給」 <a href="https://www.saitama-koukikourei.org/seido/kyufu/sousaihi/" rel="nofollow noopener" target="_blank">https://www.saitama-koukikourei.org/seido/kyufu/sousaihi/</a></li><li>千葉県後期高齢者医療広域連合「千葉県後期高齢者医療広域連合」 <a href="https://www.kouiki-chiba.jp/site/seido/140.html" rel="nofollow noopener" target="_blank">https://www.kouiki-chiba.jp/site/seido/140.html</a></li><li>目黒区「後期高齢者医療葬祭費及び葬祭給付金の支給」 <a href="https://www.city.meguro.tokyo.jp/kokuho/kurashi/koureisha/koukisousaihi.html" rel="nofollow noopener" target="_blank">https://www.city.meguro.tokyo.jp/kokuho/kurashi/koureisha/koukisousaihi.html</a></li><li>神奈川県後期高齢者医療広域連合「葬祭費」 <a href="https://www.union.kanagawa.lg.jp/1000010/1000642.html" rel="nofollow noopener" target="_blank">https://www.union.kanagawa.lg.jp/1000010/1000642.html</a></li><li>新潟県後期高齢者医療広域連合「葬祭費」 <a href="https://www.niigata-kouiki.jp/system/payment/sousai.html" rel="nofollow noopener" target="_blank">https://www.niigata-kouiki.jp/system/payment/sousai.html</a></li><li>高岡市「後期高齢者医療制度の給付／高岡市公式ホームページ」 <a href="https://www.city.takaoka.toyama.jp/soshiki/hokennenkinka/2/3/1/3025.html" rel="nofollow noopener" target="_blank">https://www.city.takaoka.toyama.jp/soshiki/hokennenkinka/2/3/1/3025.html</a></li><li>石川県後期高齢者医療広域連合「給付・届出について-保険のしくみ」 <a href="https://www.ishikawa-kouiki.jp/healthcare/insurance/payment/" rel="nofollow noopener" target="_blank">https://www.ishikawa-kouiki.jp/healthcare/insurance/payment/</a></li><li>福井県後期高齢者医療広域連合「被保険者が亡くなられたとき - 福井県後期高齢者医療広域連合」 <a href="https://www.fukui-kouiki.or.jp/system/payment/insureddies.html" rel="nofollow noopener" target="_blank">https://www.fukui-kouiki.or.jp/system/payment/insureddies.html</a></li><li>山梨県後期高齢者医療広域連合「IV 医療給付について」 <a href="https://www.yamanashi-iryoukouiki.jp/gaiyou/gaiyou4/" rel="nofollow noopener" target="_blank">https://www.yamanashi-iryoukouiki.jp/gaiyou/gaiyou4/</a></li><li>長野県後期高齢者医療広域連合「葬祭費（被保険者が死亡したとき） - 長野県後期高齢者医療広域連合」 <a href="https://www.koukikourei-nagano.jp/docs/312.html" rel="nofollow noopener" target="_blank">https://www.koukikourei-nagano.jp/docs/312.html</a></li><li>岐阜県後期高齢者医療広域連合「葬祭費」 <a href="https://www.gikouiki.jp/seido/kyufu/sousaihi/" rel="nofollow noopener" target="_blank">https://www.gikouiki.jp/seido/kyufu/sousaihi/</a></li><li>静岡県後期高齢者医療広域連合「その他の給付 - 静岡県後期高齢者医療広域連合」 <a href="https://www.shizuoka-ki.jp/insured/benefit/others/" rel="nofollow noopener" target="_blank">https://www.shizuoka-ki.jp/insured/benefit/others/</a></li><li>愛知県後期高齢者医療広域連合「葬祭費」 <a href="https://www.aichi-kouiki.jp/iryou/kyufu/1001598.html" rel="nofollow noopener" target="_blank">https://www.aichi-kouiki.jp/iryou/kyufu/1001598.html</a></li><li>三重県後期高齢者医療広域連合「医療給付等」 <a href="https://mie-kouiki.jp/kouki/iryoukyuuhu/" rel="nofollow noopener" target="_blank">https://mie-kouiki.jp/kouki/iryoukyuuhu/</a></li><li>滋賀県後期高齢者医療広域連合「葬祭費」 <a href="https://www.shigakouiki.jp/0000000052.html" rel="nofollow noopener" target="_blank">https://www.shigakouiki.jp/0000000052.html</a></li><li>京都府後期高齢者医療広域連合「京都府後期高齢者医療広域連合」 <a href="https://kouiki-kyoto.jp/about_system/payment/funeral_expenses/" rel="nofollow noopener" target="_blank">https://kouiki-kyoto.jp/about_system/payment/funeral_expenses/</a></li><li>大阪府後期高齢者医療広域連合「大阪府後期高齢者医療広域連合」 <a href="https://www.kouikirengo-osaka.jp/longlife/supply/sousaihi/" rel="nofollow noopener" target="_blank">https://www.kouikirengo-osaka.jp/longlife/supply/sousaihi/</a></li><li>兵庫県後期高齢者医療広域連合「葬祭費」 <a href="https://www.kouiki-hyogo.jp/seido/1001472/1001547.html" rel="nofollow noopener" target="_blank">https://www.kouiki-hyogo.jp/seido/1001472/1001547.html</a></li><li>奈良県後期高齢者医療広域連合「給付について」 <a href="https://www.nara-kouiki.jp/seido_kyuufu.html" rel="nofollow noopener" target="_blank">https://www.nara-kouiki.jp/seido_kyuufu.html</a></li><li>和歌山県後期高齢者医療広域連合「葬祭費」 <a href="https://kouiki-wakayama.jp/healthcare-sys/payment/funeral" rel="nofollow noopener" target="_blank">https://kouiki-wakayama.jp/healthcare-sys/payment/funeral</a></li><li>鳥取県後期高齢者医療広域連合「給付（高額療養費、高額医療・高額介護合算制度など）」 <a href="http://www.koureikouiki-tottori.jp/medical-care/169" rel="nofollow noopener" target="_blank">http://www.koureikouiki-tottori.jp/medical-care/169</a></li><li>島根県後期高齢者医療広域連合「受けられる給付」 <a href="http://www.shimane-kouiki.jp/iryou/index.html" rel="nofollow noopener" target="_blank">http://www.shimane-kouiki.jp/iryou/index.html</a></li><li>岡山県後期高齢者医療広域連合「岡山県後期高齢者医療広域連合 » 給付について」 <a href="https://www.kouiki-okayama.jp/?p=13659" rel="nofollow noopener" target="_blank">https://www.kouiki-okayama.jp/?p=13659</a></li><li>広島県後期高齢者医療広域連合「医療給付」 <a href="https://www.kouiki-hiroshima.jp/seido/kyuhu.html" rel="nofollow noopener" target="_blank">https://www.kouiki-hiroshima.jp/seido/kyuhu.html</a></li><li>山口県後期高齢者医療広域連合「受けられる給付」 <a href="http://yamaguchi-kouiki.jp/ko/ko01-3/ko0113-3" rel="nofollow noopener" target="_blank">http://yamaguchi-kouiki.jp/ko/ko01-3/ko0113-3</a></li><li>徳島県後期高齢者医療広域連合「医療給付について」 <a href="https://www.koukikourei-tokushima.jp/docs/koukikourei_iryou/" rel="nofollow noopener" target="_blank">https://www.koukikourei-tokushima.jp/docs/koukikourei_iryou/</a></li><li>香川県後期高齢者医療広域連合「葬祭費」 <a href="https://kagawa-kouiki.jp/provision/page-398" rel="nofollow noopener" target="_blank">https://kagawa-kouiki.jp/provision/page-398</a></li><li>愛媛県後期高齢者医療広域連合「後期高齢者医療制度」 <a href="https://www.ehime-kouiki.jp/kyufu/other.html" rel="nofollow noopener" target="_blank">https://www.ehime-kouiki.jp/kyufu/other.html</a></li><li>高知県後期高齢者医療広域連合「高知県後期高齢者医療広域連合 : 被保険者が亡くなられたとき（葬祭費）」 <a href="https://www.kochi-kouiki.or.jp/life/dtl.php?hdnKey=280" rel="nofollow noopener" target="_blank">https://www.kochi-kouiki.or.jp/life/dtl.php?hdnKey=280</a></li><li>福岡県後期高齢者医療広域連合「福岡県後期高齢者医療広域連合」 <a href="https://www.fukuoka-kouki.jp/seido01.php" rel="nofollow noopener" target="_blank">https://www.fukuoka-kouki.jp/seido01.php</a></li><li>佐賀市「被保険者の方が亡くなられたとき／佐賀市公式ホームページ」 <a href="https://www.city.saga.lg.jp/kenko-fukushi/hoken-nenkin/1/3/3955.html" rel="nofollow noopener" target="_blank">https://www.city.saga.lg.jp/kenko-fukushi/hoken-nenkin/1/3/3955.html</a></li><li>長崎県後期高齢者医療広域連合「保険給付」 <a href="https://www.nagasaki-kouiki.net/seido-hokenjigyo/hokenkyufu-2-2" rel="nofollow noopener" target="_blank">https://www.nagasaki-kouiki.net/seido-hokenjigyo/hokenkyufu-2-2</a></li><li>熊本県後期高齢者医療広域連合「医療給付はどうなるの？」 <a href="https://www.kumamoto-kouikirengo.jp/system2/benefit.html" rel="nofollow noopener" target="_blank">https://www.kumamoto-kouikirengo.jp/system2/benefit.html</a></li><li>大分県後期高齢者医療広域連合「医療給付について」 <a href="http://oita-kouiki.jp/%e5%8c%bb%e7%99%82%e7%b5%a6%e4%bb%98%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/" rel="nofollow noopener" target="_blank">http://oita-kouiki.jp/%e5%8c%bb%e7%99%82%e7%b5%a6%e4%bb%98%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/</a></li><li>宮崎県後期高齢者医療広域連合「葬祭費 – 宮崎県後期高齢者医療広域連合」 <a href="https://www.miyazaki-kourei-kouiki.jp/system/benefits/funeral/" rel="nofollow noopener" target="_blank">https://www.miyazaki-kourei-kouiki.jp/system/benefits/funeral/</a></li><li>鹿児島県後期高齢者医療広域連合「医療給付について」 <a href="https://www.kagoshima-kouiki.jp/iryoukyuuhu/" rel="nofollow noopener" target="_blank">https://www.kagoshima-kouiki.jp/iryoukyuuhu/</a></li><li>沖縄県後期高齢者医療広域連合「後期高齢者医療制度」 <a href="https://www.kouiki-okinawa.com/caresystem.php" rel="nofollow noopener" target="_blank">https://www.kouiki-okinawa.com/caresystem.php</a></li><li>千代田区「国民健康保険の加入者が亡くなり、葬祭を行ったとき（葬祭費の支給申請）」 <a href="https://www.city.chiyoda.lg.jp/koho/kurashi/hoken/kenkohoken/kyuhu/sosaihishikyu.html" rel="nofollow noopener" target="_blank">https://www.city.chiyoda.lg.jp/koho/kurashi/hoken/kenkohoken/kyuhu/sosaihishikyu.html</a></li><li>中央区「国民健康保険の葬祭費について教えてください。」 <a href="https://www.city.chuo.lg.jp/a0024/faq/kurashi/kokuho/0032.html" rel="nofollow noopener" target="_blank">https://www.city.chuo.lg.jp/a0024/faq/kurashi/kokuho/0032.html</a></li><li>港区「国民健康保険に加入していた人の葬祭費の手続き」 <a href="https://www.city.minato.tokyo.jp/kyufu/kurashi/hoken/kenkohoken/k-kyufu/sosaihi.html" rel="nofollow noopener" target="_blank">https://www.city.minato.tokyo.jp/kyufu/kurashi/hoken/kenkohoken/k-kyufu/sosaihi.html</a></li><li>新宿区「葬祭費（0歳～74歳）」 <a href="https://www.city.shinjuku.lg.jp/hoken/file02_04_00008.html" rel="nofollow noopener" target="_blank">https://www.city.shinjuku.lg.jp/hoken/file02_04_00008.html</a></li><li>文京区「葬祭費の支給について」 <a href="https://www.city.bunkyo.lg.jp/tetsuzuki/kokuho/kyuufu/sousaihi.html" rel="nofollow noopener" target="_blank">https://www.city.bunkyo.lg.jp/tetsuzuki/kokuho/kyuufu/sousaihi.html</a></li><li>台東区「葬祭費の支給」 <a href="https://www.city.taito.lg.jp/kurashi/zeikin/kokuminkenkohoken/kyuufujigyou/sosaihi.html" rel="nofollow noopener" target="_blank">https://www.city.taito.lg.jp/kurashi/zeikin/kokuminkenkohoken/kyuufujigyou/sosaihi.html</a></li><li>墨田区「葬祭費の支給申請(74歳以下）」 <a href="https://www.city.sumida.lg.jp/kurashi/kenkouhoken/kokuminkenkouhoken/sousaihi.html" rel="nofollow noopener" target="_blank">https://www.city.sumida.lg.jp/kurashi/kenkouhoken/kokuminkenkouhoken/sousaihi.html</a></li><li>江東区「国民健康保険加入者が死亡したときの葬祭費の支給」 <a href="https://www.city.koto.lg.jp/250104/fukushi/kokumin/kyufu/5169.html" rel="nofollow noopener" target="_blank">https://www.city.koto.lg.jp/250104/fukushi/kokumin/kyufu/5169.html</a></li><li>品川区「被保険者が亡くなったとき（葬祭費）」 <a href="https://www.city.shinagawa.tokyo.jp/PC/procedure/procedure-kenkouhoken/procedure-kenkouhoken-hokenkyuuhu/hpg000001525.html" rel="nofollow noopener" target="_blank">https://www.city.shinagawa.tokyo.jp/PC/procedure/procedure-kenkouhoken/procedure-kenkouhoken-hokenkyuuhu/hpg000001525.html</a></li><li>目黒区「国民健康保険　葬祭費」 <a href="https://www.city.meguro.tokyo.jp/kokuho/kurashi/kokuho/sosaihi.html" rel="nofollow noopener" target="_blank">https://www.city.meguro.tokyo.jp/kokuho/kurashi/kokuho/sosaihi.html</a></li><li>大田区「葬祭費」 <a href="https://www.city.ota.tokyo.jp/seikatsu/kokunen/kokuho/ukerareru/sousai.html" rel="nofollow noopener" target="_blank">https://www.city.ota.tokyo.jp/seikatsu/kokunen/kokuho/ukerareru/sousai.html</a></li><li>世田谷区「葬祭費の支給」 <a href="https://www.city.setagaya.lg.jp/02060/329.html" rel="nofollow noopener" target="_blank">https://www.city.setagaya.lg.jp/02060/329.html</a></li><li>渋谷区「葬祭費（74歳以下）」 <a href="https://www.city.shibuya.tokyo.jp/kurashi/kokuho/hokenkyufu/qfu07.html" rel="nofollow noopener" target="_blank">https://www.city.shibuya.tokyo.jp/kurashi/kokuho/hokenkyufu/qfu07.html</a></li><li>中野区「葬祭費の支給」 <a href="https://www.city.tokyo-nakano.lg.jp/kurashi/hoken/kyufu/sosaihi.html" rel="nofollow noopener" target="_blank">https://www.city.tokyo-nakano.lg.jp/kurashi/hoken/kyufu/sosaihi.html</a></li><li>杉並区「亡くなったとき（葬祭費）」 <a href="https://www.city.suginami.tokyo.jp/s035/12554.html" rel="nofollow noopener" target="_blank">https://www.city.suginami.tokyo.jp/s035/12554.html</a></li><li>豊島区「葬祭費（国民健康保険）」 <a href="https://www.city.toshima.lg.jp/112/tetsuzuki/nenkin/kenkohoken/kyufu/012709.html" rel="nofollow noopener" target="_blank">https://www.city.toshima.lg.jp/112/tetsuzuki/nenkin/kenkohoken/kyufu/012709.html</a></li><li>北区「葬祭費（国民健康保険）」 <a href="https://www.city.kita.lg.jp/living/insurance-pension/1001703/1001744/1001755.html" rel="nofollow noopener" target="_blank">https://www.city.kita.lg.jp/living/insurance-pension/1001703/1001744/1001755.html</a></li><li>荒川区「葬祭費」 <a href="https://www.city.arakawa.tokyo.jp/a031/kenkouhoken/kokuho/sousaihi.html" rel="nofollow noopener" target="_blank">https://www.city.arakawa.tokyo.jp/a031/kenkouhoken/kokuho/sousaihi.html</a></li><li>板橋区「亡くなられたとき（葬祭費）（75歳未満の方）」 <a href="https://www.city.itabashi.tokyo.jp/kenko/kokuho/kokuho/kyufu/1003148.html" rel="nofollow noopener" target="_blank">https://www.city.itabashi.tokyo.jp/kenko/kokuho/kokuho/kyufu/1003148.html</a></li><li>練馬区「国保に加入している方が亡くなったとき（葬祭費の支給）」 <a href="https://www.city.nerima.tokyo.jp/kurashi/nenkinhoken/kokuminkenkohoken/hoken_kyufu/sosaihi.html" rel="nofollow noopener" target="_blank">https://www.city.nerima.tokyo.jp/kurashi/nenkinhoken/kokuminkenkohoken/hoken_kyufu/sosaihi.html</a></li><li>足立区「国保の給付」 <a href="https://www.city.adachi.tokyo.jp/kokuho/kurashi/hoken/2701kokuhonokyuufu.html" rel="nofollow noopener" target="_blank">https://www.city.adachi.tokyo.jp/kokuho/kurashi/hoken/2701kokuhonokyuufu.html</a></li><li>葛飾区「給付の種類等について（2）」 <a href="https://www.city.katsushika.lg.jp/kurashi/1000049/1001691/1001764.html" rel="nofollow noopener" target="_blank">https://www.city.katsushika.lg.jp/kurashi/1000049/1001691/1001764.html</a></li><li>江戸川区「亡くなったとき（葬祭費）」 <a href="https://www.city.edogawa.tokyo.jp/e053/kurashi/iryohoken/kokuho/kyuhu/sinsei/kyuhu09.html" rel="nofollow noopener" target="_blank">https://www.city.edogawa.tokyo.jp/e053/kurashi/iryohoken/kokuho/kyuhu/sinsei/kyuhu09.html</a></li><li>札幌市「死亡したとき（葬祭費）」 <a href="https://www.city.sapporo.jp/hoken-iryo/kokuho/sosai.html" rel="nofollow noopener" target="_blank">https://www.city.sapporo.jp/hoken-iryo/kokuho/sosai.html</a></li><li>仙台市「療養費・出産育児一時金・葬祭費について」 <a href="https://www.city.sendai.jp/kenko-hoken/kurashi/tetsuzuki/kokumin/kenkohoken/kyufu.html" rel="nofollow noopener" target="_blank">https://www.city.sendai.jp/kenko-hoken/kurashi/tetsuzuki/kokumin/kenkohoken/kyufu.html</a></li><li>さいたま市「さいたま市国民健康保険の葬祭費の支給について」 <a href="https://www.city.saitama.lg.jp/001/153/002/003/p001383.html" rel="nofollow noopener" target="_blank">https://www.city.saitama.lg.jp/001/153/002/003/p001383.html</a></li><li>千葉市「国民健康保険加入者が死亡したときの給付金について知りたいのですが。」 <a href="https://www.city.chiba.jp/faq/hokenfukushi/iryoeisei/hoken/736.html" rel="nofollow noopener" target="_blank">https://www.city.chiba.jp/faq/hokenfukushi/iryoeisei/hoken/736.html</a></li><li>横浜市「葬祭費の支給」 <a href="https://www.city.yokohama.lg.jp/kurashi/koseki-zei-hoken/kokuho/iryo/konnatoki/funeral.html" rel="nofollow noopener" target="_blank">https://www.city.yokohama.lg.jp/kurashi/koseki-zei-hoken/kokuho/iryo/konnatoki/funeral.html</a></li><li>川崎市「葬祭費」 <a href="https://www.city.kawasaki.jp/350/page/0000017102.html" rel="nofollow noopener" target="_blank">https://www.city.kawasaki.jp/350/page/0000017102.html</a></li><li>相模原市「葬祭費」 <a href="https://www.city.sagamihara.kanagawa.jp/kurashi/1026448/kokuho/1026465/kyufu/1007863.html" rel="nofollow noopener" target="_blank">https://www.city.sagamihara.kanagawa.jp/kurashi/1026448/kokuho/1026465/kyufu/1007863.html</a></li><li>新潟市「葬祭費」 <a href="https://www.city.niigata.lg.jp/kurashi/hoken/kokuho/kokuhokyufu/sousaihi.html" rel="nofollow noopener" target="_blank">https://www.city.niigata.lg.jp/kurashi/hoken/kokuho/kokuhokyufu/sousaihi.html</a></li><li>静岡市「国民健康保険の加入者が死亡したとき、葬祭費が支給されますか。」 <a href="https://call.city.shizuoka.jp/20709" rel="nofollow noopener" target="_blank">https://call.city.shizuoka.jp/20709</a></li><li>浜松市「国民健康保険／葬祭費を請求するときは」 <a href="https://www.city.hamamatsu.shizuoka.jp/kokuho/kokuho_nenkin/kokuho/kokuho_tetuduki/sousaihi.html" rel="nofollow noopener" target="_blank">https://www.city.hamamatsu.shizuoka.jp/kokuho/kokuho_nenkin/kokuho/kokuho_tetuduki/sousaihi.html</a></li><li>名古屋市「さまざまな給付」 <a href="https://www.city.nagoya.jp/kurashi/hoken/1011736/1011758/1011763/1011764.html" rel="nofollow noopener" target="_blank">https://www.city.nagoya.jp/kurashi/hoken/1011736/1011758/1011763/1011764.html</a></li><li>京都市「その他の給付について」 <a href="https://www.city.kyoto.lg.jp/hokenfukushi/page/0000033377.html" rel="nofollow noopener" target="_blank">https://www.city.kyoto.lg.jp/hokenfukushi/page/0000033377.html</a></li><li>大阪市「葬祭費の支給」 <a href="https://www.city.osaka.lg.jp/fukushi/page/0000369684.html" rel="nofollow noopener" target="_blank">https://www.city.osaka.lg.jp/fukushi/page/0000369684.html</a></li><li>堺市「【葬祭費】死亡されたとき」 <a href="https://www.city.sakai.lg.jp/kurashi/honen/kokuho/kyufu/sousai.html" rel="nofollow noopener" target="_blank">https://www.city.sakai.lg.jp/kurashi/honen/kokuho/kyufu/sousai.html</a></li><li>神戸市「葬祭費の支給（国保）」 <a href="https://www.city.kobe.lg.jp/a52670/kurashi/support/insurance/sosaihi/sosaihishinsei.html" rel="nofollow noopener" target="_blank">https://www.city.kobe.lg.jp/a52670/kurashi/support/insurance/sosaihi/sosaihishinsei.html</a></li><li>岡山市「葬祭費の支給」 <a href="https://www.city.okayama.jp/kurashi/0000011270.html" rel="nofollow noopener" target="_blank">https://www.city.okayama.jp/kurashi/0000011270.html</a></li><li>広島市「葬祭費」 <a href="https://www.city.hiroshima.lg.jp/living/hoken-nenkin/1021143/1025567/1022635.html" rel="nofollow noopener" target="_blank">https://www.city.hiroshima.lg.jp/living/hoken-nenkin/1021143/1025567/1022635.html</a></li><li>北九州市「その他の給付」 <a href="https://www.city.kitakyushu.lg.jp/contents/924_10153.html" rel="nofollow noopener" target="_blank">https://www.city.kitakyushu.lg.jp/contents/924_10153.html</a></li><li>福岡市「死亡したとき」 <a href="https://www.city.fukuoka.lg.jp/hofuku/hokennenkin/hp/kokuminkenkouhoken/07-03-02.html" rel="nofollow noopener" target="_blank">https://www.city.fukuoka.lg.jp/hofuku/hokennenkin/hp/kokuminkenkouhoken/07-03-02.html</a></li><li>熊本市「葬祭費」 <a href="https://www.city.kumamoto.jp/kiji00337/index.html" rel="nofollow noopener" target="_blank">https://www.city.kumamoto.jp/kiji00337/index.html</a></li><li>青森市「葬祭費」 <a href="https://www.city.aomori.aomori.jp/kokuhoiryo-nenkin/fukushi-kenkou/kokumin-kenkouhoken/hokenkyuufu/17.html" rel="nofollow noopener" target="_blank">https://www.city.aomori.aomori.jp/kokuhoiryo-nenkin/fukushi-kenkou/kokumin-kenkouhoken/hokenkyuufu/17.html</a></li><li>盛岡市「よくある質問 国民健康保険加入者が死亡したときの給付金について知りたい。」 <a href="https://www.city.morioka.iwate.jp/faq/hoken/1036936/kokuho/1012869.html" rel="nofollow noopener" target="_blank">https://www.city.morioka.iwate.jp/faq/hoken/1036936/kokuho/1012869.html</a></li><li>秋田市「葬祭費」 <a href="https://www.city.akita.lg.jp/kurashi/hoken-nenkin/1005311/1010001/1004002.html" rel="nofollow noopener" target="_blank">https://www.city.akita.lg.jp/kurashi/hoken-nenkin/1005311/1010001/1004002.html</a></li><li>山形市「葬祭費（死亡したときの給付）」 <a href="https://www.city.yamagata-yamagata.lg.jp/kurashi/kokuho/1006489/1006494/1003926.html" rel="nofollow noopener" target="_blank">https://www.city.yamagata-yamagata.lg.jp/kurashi/kokuho/1006489/1006494/1003926.html</a></li><li>福島市「葬祭費／福島市公式ホームページ」 <a href="https://www.city.fukushima.fukushima.jp/soshiki/7/1030/1/3622.html" rel="nofollow noopener" target="_blank">https://www.city.fukushima.fukushima.jp/soshiki/7/1030/1/3622.html</a></li><li>水戸市「葬祭費 - 国民健康保険 - 水戸市ホームページ」 <a href="https://www.city.mito.lg.jp/site/kokuho/4759.html" rel="nofollow noopener" target="_blank">https://www.city.mito.lg.jp/site/kokuho/4759.html</a></li><li>宇都宮市「葬祭費」 <a href="https://www.city.utsunomiya.lg.jp/kurashi/hokennenkin/kokuho/1003763.html" rel="nofollow noopener" target="_blank">https://www.city.utsunomiya.lg.jp/kurashi/hokennenkin/kokuho/1003763.html</a></li><li>前橋市「亡くなったとき／前橋市」 <a href="https://www.city.maebashi.gunma.jp/soshiki/kenko/kokuminkenkohoken/gyomu/1/4/6838.html" rel="nofollow noopener" target="_blank">https://www.city.maebashi.gunma.jp/soshiki/kenko/kokuminkenkohoken/gyomu/1/4/6838.html</a></li><li>甲府市「葬祭費／甲府市」 <a href="https://www.city.kofu.lg.jp/k044/p000243.html" rel="nofollow noopener" target="_blank">https://www.city.kofu.lg.jp/k044/p000243.html</a></li><li>長野市「葬祭費 - 長野市公式ホームページ」 <a href="https://www.city.nagano.nagano.jp/n104500/contents/p000325.html" rel="nofollow noopener" target="_blank">https://www.city.nagano.nagano.jp/n104500/contents/p000325.html</a></li><li>富山市「葬祭費」 <a href="https://www.city.toyama.lg.jp/kurashi/kokuho/1010198/1010201/1003851.html" rel="nofollow noopener" target="_blank">https://www.city.toyama.lg.jp/kurashi/kokuho/1010198/1010201/1003851.html</a></li><li>金沢市「給付／金沢市公式ホームページ」 <a href="https://www4.city.kanazawa.lg.jp/soshikikarasagasu/iryohokenka/gyomuannai/1/2/7156.html" rel="nofollow noopener" target="_blank">https://www4.city.kanazawa.lg.jp/soshikikarasagasu/iryohokenka/gyomuannai/1/2/7156.html</a></li><li>福井市「国保で受けられる給付 - 福井市」 <a href="https://www.city.fukui.lg.jp/fukusi/hoken/kyufu/kokuho_kyufu.html" rel="nofollow noopener" target="_blank">https://www.city.fukui.lg.jp/fukusi/hoken/kyufu/kokuho_kyufu.html</a></li><li>岐阜市「葬祭費用の補助の申請手続き」 <a href="https://www.city.gifu.lg.jp/kurashi/kokuminnenkin/1001829/1001844/1001873.html" rel="nofollow noopener" target="_blank">https://www.city.gifu.lg.jp/kurashi/kokuminnenkin/1001829/1001844/1001873.html</a></li><li>津市「葬祭費」 <a href="https://www.info.city.tsu.mie.jp/www/contents/1726038645731/index.html" rel="nofollow noopener" target="_blank">https://www.info.city.tsu.mie.jp/www/contents/1726038645731/index.html</a></li><li>大津市「国民健康保険 被保険者が死亡したとき（葬祭費）／大津市」 <a href="https://www.city.otsu.lg.jp/soshiki/020/1403/g/kokuho/kyufu/1389077917747.html" rel="nofollow noopener" target="_blank">https://www.city.otsu.lg.jp/soshiki/020/1403/g/kokuho/kyufu/1389077917747.html</a></li><li>奈良市「葬祭費の支給 - 国民健康保険 - 奈良市ホームページ（国保年金課）」 <a href="https://www.city.nara.lg.jp/site/kokuminkenkouhoken/8896.html" rel="nofollow noopener" target="_blank">https://www.city.nara.lg.jp/site/kokuminkenkouhoken/8896.html</a></li><li>和歌山市「葬祭費」 <a href="https://www.city.wakayama.wakayama.jp/kurashi/kokuho_nenkin/1001090/1049468.html" rel="nofollow noopener" target="_blank">https://www.city.wakayama.wakayama.jp/kurashi/kokuho_nenkin/1001090/1049468.html</a></li><li>鳥取市「加入者が死亡したとき（葬祭費）」 <a href="https://www.city.tottori.lg.jp/page/4717.html" rel="nofollow noopener" target="_blank">https://www.city.tottori.lg.jp/page/4717.html</a></li><li>松江市「葬祭費／松江市ホームページ」 <a href="https://www.city.matsue.lg.jp/soshikikarasagasu/kenkofukushibu_hokennenkinka/kokuho_kokuminnenkin/1/1/1878.html" rel="nofollow noopener" target="_blank">https://www.city.matsue.lg.jp/soshikikarasagasu/kenkofukushibu_hokennenkinka/kokuho_kokuminnenkin/1/1/1878.html</a></li><li>山口市「国民健康保険における葬祭費の支給 - 山口市ウェブサイト」 <a href="https://www.city.yamaguchi.lg.jp/site/korei/7162.html" rel="nofollow noopener" target="_blank">https://www.city.yamaguchi.lg.jp/site/korei/7162.html</a></li><li>徳島市「国民健康保険の出産育児一時金、葬祭費の支給について：徳島市公式ウェブサイト」 <a href="https://www.city.tokushima.tokushima.jp/smph/faq/kokuho_nenkin/kokuho/noufu/shussan_ichijikin.html" rel="nofollow noopener" target="_blank">https://www.city.tokushima.tokushima.jp/smph/faq/kokuho_nenkin/kokuho/noufu/shussan_ichijikin.html</a></li><li>高松市「葬祭費の支給」 <a href="https://www.city.takamatsu.kagawa.jp/kurashi/kurashi/nenkin/kokuho/kyuhu/sosaihi.html" rel="nofollow noopener" target="_blank">https://www.city.takamatsu.kagawa.jp/kurashi/kurashi/nenkin/kokuho/kyuhu/sosaihi.html</a></li><li>松山市「葬祭費 松山市公式ホームページ PCサイト」 <a href="https://www.city.matsuyama.ehime.jp/kurashi/tetsuzuki/kokuho/kokuhokyuhu/sousai.html" rel="nofollow noopener" target="_blank">https://www.city.matsuyama.ehime.jp/kurashi/tetsuzuki/kokuho/kokuhokyuhu/sousai.html</a></li><li>高知市「葬祭費について - 高知市ホームページ（保険医療課）」 <a href="https://www.city.kochi.kochi.jp/soshiki/25/sousaihi.html" rel="nofollow noopener" target="_blank">https://www.city.kochi.kochi.jp/soshiki/25/sousaihi.html</a></li><li>佐賀市「被保険者の方が亡くなられたとき／佐賀市公式ホームページ」 <a href="https://www.city.saga.lg.jp/kenko-fukushi/hoken-nenkin/1/3/3955.html" rel="nofollow noopener" target="_blank">https://www.city.saga.lg.jp/kenko-fukushi/hoken-nenkin/1/3/3955.html</a></li><li>長崎市「葬祭費の支給 - 長崎市ウェブサイト（国民健康保険課）」 <a href="https://www.city.nagasaki.lg.jp/page/4745.html" rel="nofollow noopener" target="_blank">https://www.city.nagasaki.lg.jp/page/4745.html</a></li><li>大分市「大分市／葬祭費を支給します【国保加入者】」 <a href="https://www.city.oita.oita.jp/o052/kurashi/kokumin/1230428571421.html" rel="nofollow noopener" target="_blank">https://www.city.oita.oita.jp/o052/kurashi/kokumin/1230428571421.html</a></li><li>宮崎市「【国保】葬祭費の支給 - 宮崎市」 <a href="https://www.city.miyazaki.miyazaki.jp/health/national_health_insurance/funeralexpenses/311341.html" rel="nofollow noopener" target="_blank">https://www.city.miyazaki.miyazaki.jp/health/national_health_insurance/funeralexpenses/311341.html</a></li><li>鹿児島市「葬祭費」 <a href="https://www.city.kagoshima.lg.jp/shimin/shiminbunka/kokuho/kurashi/hoken/hoken/ryoyohi/sosai.html" rel="nofollow noopener" target="_blank">https://www.city.kagoshima.lg.jp/shimin/shiminbunka/kokuho/kurashi/hoken/hoken/ryoyohi/sosai.html</a></li><li>那覇市「葬祭費の支給」 <a href="https://www.city.naha.okinawa.jp/kurasitetuduki/okuyami/1004978.html" rel="nofollow noopener" target="_blank">https://www.city.naha.okinawa.jp/kurasitetuduki/okuyami/1004978.html</a></li></ol></div><section class="related"><h2 class="sec">あわせて読む</h2><div class="rcards"><a class="rcard" href="https://kurashi-annai.com/kuyou/sousaihi-maisouryou-shinsei/"><img src="https://kurashi-annai.com/img/art/sousaihi-maisouryou-shinsei-720.jpg" alt="" loading="lazy" width="720" height="411"><b>葬祭費と埋葬料はいくら？ 国民健康保険は3万〜7万円、健康保険は5万円・期限は2年</b></a><a class="rcard" href="https://kurashi-annai.com/kuyou/kasou-hiyou-shiei/"><img src="https://kurashi-annai.com/img/art/kasou-hiyou-shiei-720.jpg" alt="" loading="lazy" width="720" height="411"><b>火葬の費用はいくら？ 市営は市民5千〜2万円、市外は5〜10万円、東京の民営は8万7千円</b></a><a class="rcard" href="https://kurashi-annai.com/souzoku/shibougo-tetsuzuki-ichiran/"><img src="https://kurashi-annai.com/img/art/shibougo-tetsuzuki-ichiran-720.jpg" alt="" loading="lazy" width="720" height="411"><b>亡くなった後の手続き一覧。7日・14日・3か月・4か月・10か月から5年まで期限順に</b></a><a class="rcard" href="https://kurashi-annai.com/kuyou/kouden-gaeshi-catalog/"><img src="https://kurashi-annai.com/img/cat_kuyou.jpg" alt="" loading="lazy" width="720" height="411"><b>香典返しのカタログギフトは四十九日の後に｜相場は3分の1〜半額、送料と挨拶状の違い</b></a><a class="rcard" href="https://kurashi-annai.com/kuyou/butsudan-shobun-houhou-hiyou/"><img src="https://kurashi-annai.com/img/art/butsudan-shobun-houhou-hiyou-720.jpg" alt="" loading="lazy" width="720" height="411"><b>仏壇の処分方法と費用。閉眼供養はお寺、処分は4つの道。自治体なら400〜3,200円</b></a><a class="rcard" href="https://kurashi-annai.com/kuyou/houji-ofuse-souba/"><img src="https://kurashi-annai.com/img/art/houji-ofuse-souba-720.jpg" alt="" loading="lazy" width="720" height="411"><b>法事のお布施はいくら。額を公表する寺院は四十九日から十三回忌まで3万円・包み方と渡し方</b></a></div></section><p class="go" style="margin:18px 0 0"><a href="https://kurashi-annai.com/kuyou/">お墓と供養の記事をもっと見る →</a>　<a href="https://kurashi-annai.com/articles/">すべての記事</a></p>
-</div></main>
-<footer><div class="wrap">
-<div class="cols">
-<div><b>くらし案内ドットコム</b><br>運営：くらし案内ドットコム<br>窓口：くらし案内ドットコム事務局　<a href="mailto:support@kurashi-annai.com">support@kurashi-annai.com</a><br><a href="https://kurashi-annai.com/articles/">記事一覧</a>　<a href="https://kurashi-annai.com/about/">このサイトについて</a>　<a href="https://kurashi-annai.com/privacy.html">プライバシーポリシー</a></div>
-<div><b>見積の手配（無料）</b><ul><li><a href="https://jikka.kurashi-annai.com/?src=hub_footer">実家じまい案内所</a></li><li><a href="https://haka.kurashi-annai.com/?src=hub_footer">墓じまい案内所</a></li><li><a href="https://kaitai.kurashi-annai.com/?src=hub_footer">解体案内所</a></li></ul></div>
-</div>
-<p style="margin:14px 0 0">施工・不動産の仲介・登記や申請の代行・税務相談は行っていません。</p>
-<p class="copy">© 2026 くらし案内ドットコム All rights reserved.</p>
+</ul></div><section class="faq"><h2 class="sec">よくある質問</h2><details><summary>葬祭費は全国一律ですか</summary><p>一律ではありません。国民健康保険は市区町村が、後期高齢者医療は都道府県ごとの広域連合が額を決め、国民健康保険は2万〜7万円、後期高齢者医療は2万〜5万円です。</p></details><details><summary>東京23区の葬祭費はいくら？</summary><p>国民健康保険の葬祭費は23区どこも7万円です。75歳以上の後期高齢者医療は広域連合の5万円で、目黒区のように区が上乗せして7万円にしている所もあります。</p></details><details><summary>75歳以上の葬祭費はいくら？</summary><p>後期高齢者医療の葬祭費は都道府県で決まり、27都府県が5万円、11道県が3万円、9県が2万円です。</p></details><details><summary>直葬（火葬だけ）でも葬祭費はもらえる？</summary><p>市区町村で違います。相模原市・岡山市は火葬だけでも対象、津市は火葬だけ・直葬を対象外と案内しています。住んでいた市区町村の窓口で確かめてください。</p></details><details><summary>葬祭費の申請期限はいつまで？</summary><p>葬儀を行った日の翌日から2年です。過ぎると時効で受け取れません。</p></details></section><div class="srcs" id="srcs"><p class="srcs-h">出典（123件）</p><ol><li><a href="https://laws.e-gov.go.jp/law/333AC0000000192" rel="nofollow noopener" target="_blank">e-Gov 国民健康保険法</a></li><li><a href="https://laws.e-gov.go.jp/law/357AC0000000080" rel="nofollow noopener" target="_blank">e-Gov 高齢者の医療の確保に関する法律</a></li><li><a href="https://iryokouiki-hokkaido.jp/hotnews/detail/00000151.html" rel="nofollow noopener" target="_blank">北海道後期高齢者医療広域連合「葬祭費とは？」</a></li><li><a href="http://www.aomori-kouikirengou.jp/kyufu/sousai.html" rel="nofollow noopener" target="_blank">青森県後期高齢者医療広域連合「葬祭費」</a></li><li><a href="https://iwate-kouiki.jp/system/benefit/other/" rel="nofollow noopener" target="_blank">岩手県後期高齢者医療広域連合「岩手県後期高齢者医療広域連合（その他の給付）」</a></li></ol><details><summary>ほか 118件</summary><ol start="6"><li><a href="https://www.miyagi-kouiki.jp/seido/kyufu3.html" rel="nofollow noopener" target="_blank">宮城県後期高齢者医療広域連合「後期高齢者医療制度 / 給付事業－こんなときも給付が受けられます :::宮城県後」</a></li><li><a href="https://akita-kouiki.jp/easysearchs/benefits/" rel="nofollow noopener" target="_blank">秋田県後期高齢者医療広域連合「受けられる給付について」</a></li><li><a href="https://www.yamagata-kouiki.jp/filing/entry-110.html" rel="nofollow noopener" target="_blank">山形県後期高齢者医療広域連合「医療給付に関わるもの」</a></li><li><a href="https://www.city.fukushima.fukushima.jp/kurashi/kokikoreishairyo/8250.html" rel="nofollow noopener" target="_blank">福島市「こんな時はお手続きを／福島市公式ホームページ」</a></li><li><a href="https://www.kouiki-ibaraki.jp/page/page000017.html" rel="nofollow noopener" target="_blank">茨城県後期高齢者医療広域連合「葬祭費」</a></li><li><a href="https://www.kouikirengo-tochigi.jp/seido/kyufu.html" rel="nofollow noopener" target="_blank">栃木県後期高齢者医療広域連合「給付事業について」</a></li><li><a href="https://www.gunma-kouiki.jp/scene/kyuhu/sousai/" rel="nofollow noopener" target="_blank">群馬県後期高齢者医療広域連合「葬祭費」</a></li><li><a href="https://www.saitama-koukikourei.org/seido/kyufu/sousaihi/" rel="nofollow noopener" target="_blank">埼玉県後期高齢者医療広域連合「葬祭費の支給」</a></li><li><a href="https://www.kouiki-chiba.jp/site/seido/140.html" rel="nofollow noopener" target="_blank">千葉県後期高齢者医療広域連合「千葉県後期高齢者医療広域連合」</a></li><li><a href="https://www.city.meguro.tokyo.jp/kokuho/kurashi/koureisha/koukisousaihi.html" rel="nofollow noopener" target="_blank">目黒区「後期高齢者医療葬祭費及び葬祭給付金の支給」</a></li><li><a href="https://www.union.kanagawa.lg.jp/1000010/1000642.html" rel="nofollow noopener" target="_blank">神奈川県後期高齢者医療広域連合「葬祭費」</a></li><li><a href="https://www.niigata-kouiki.jp/system/payment/sousai.html" rel="nofollow noopener" target="_blank">新潟県後期高齢者医療広域連合「葬祭費」</a></li><li><a href="https://www.city.takaoka.toyama.jp/soshiki/hokennenkinka/2/3/1/3025.html" rel="nofollow noopener" target="_blank">高岡市「後期高齢者医療制度の給付／高岡市公式ホームページ」</a></li><li><a href="https://www.ishikawa-kouiki.jp/healthcare/insurance/payment/" rel="nofollow noopener" target="_blank">石川県後期高齢者医療広域連合「給付・届出について-保険のしくみ」</a></li><li><a href="https://www.fukui-kouiki.or.jp/system/payment/insureddies.html" rel="nofollow noopener" target="_blank">福井県後期高齢者医療広域連合「被保険者が亡くなられたとき - 福井県後期高齢者医療広域連合」</a></li><li><a href="https://www.yamanashi-iryoukouiki.jp/gaiyou/gaiyou4/" rel="nofollow noopener" target="_blank">山梨県後期高齢者医療広域連合「IV 医療給付について」</a></li><li><a href="https://www.koukikourei-nagano.jp/docs/312.html" rel="nofollow noopener" target="_blank">長野県後期高齢者医療広域連合「葬祭費（被保険者が死亡したとき） - 長野県後期高齢者医療広域連合」</a></li><li><a href="https://www.gikouiki.jp/seido/kyufu/sousaihi/" rel="nofollow noopener" target="_blank">岐阜県後期高齢者医療広域連合「葬祭費」</a></li><li><a href="https://www.shizuoka-ki.jp/insured/benefit/others/" rel="nofollow noopener" target="_blank">静岡県後期高齢者医療広域連合「その他の給付 - 静岡県後期高齢者医療広域連合」</a></li><li><a href="https://www.aichi-kouiki.jp/iryou/kyufu/1001598.html" rel="nofollow noopener" target="_blank">愛知県後期高齢者医療広域連合「葬祭費」</a></li><li><a href="https://mie-kouiki.jp/kouki/iryoukyuuhu/" rel="nofollow noopener" target="_blank">三重県後期高齢者医療広域連合「医療給付等」</a></li><li><a href="https://www.shigakouiki.jp/0000000052.html" rel="nofollow noopener" target="_blank">滋賀県後期高齢者医療広域連合「葬祭費」</a></li><li><a href="https://kouiki-kyoto.jp/about_system/payment/funeral_expenses/" rel="nofollow noopener" target="_blank">京都府後期高齢者医療広域連合「京都府後期高齢者医療広域連合」</a></li><li><a href="https://www.kouikirengo-osaka.jp/longlife/supply/sousaihi/" rel="nofollow noopener" target="_blank">大阪府後期高齢者医療広域連合「大阪府後期高齢者医療広域連合」</a></li><li><a href="https://www.kouiki-hyogo.jp/seido/1001472/1001547.html" rel="nofollow noopener" target="_blank">兵庫県後期高齢者医療広域連合「葬祭費」</a></li><li><a href="https://www.nara-kouiki.jp/seido_kyuufu.html" rel="nofollow noopener" target="_blank">奈良県後期高齢者医療広域連合「給付について」</a></li><li><a href="https://kouiki-wakayama.jp/healthcare-sys/payment/funeral" rel="nofollow noopener" target="_blank">和歌山県後期高齢者医療広域連合「葬祭費」</a></li><li><a href="http://www.koureikouiki-tottori.jp/medical-care/169" rel="nofollow noopener" target="_blank">鳥取県後期高齢者医療広域連合「給付（高額療養費、高額医療・高額介護合算制度など）」</a></li><li><a href="http://www.shimane-kouiki.jp/iryou/index.html" rel="nofollow noopener" target="_blank">島根県後期高齢者医療広域連合「受けられる給付」</a></li><li><a href="https://www.kouiki-okayama.jp/?p=13659" rel="nofollow noopener" target="_blank">岡山県後期高齢者医療広域連合「岡山県後期高齢者医療広域連合 » 給付について」</a></li><li><a href="https://www.kouiki-hiroshima.jp/seido/kyuhu.html" rel="nofollow noopener" target="_blank">広島県後期高齢者医療広域連合「医療給付」</a></li><li><a href="http://yamaguchi-kouiki.jp/ko/ko01-3/ko0113-3" rel="nofollow noopener" target="_blank">山口県後期高齢者医療広域連合「受けられる給付」</a></li><li><a href="https://www.koukikourei-tokushima.jp/docs/koukikourei_iryou/" rel="nofollow noopener" target="_blank">徳島県後期高齢者医療広域連合「医療給付について」</a></li><li><a href="https://kagawa-kouiki.jp/provision/page-398" rel="nofollow noopener" target="_blank">香川県後期高齢者医療広域連合「葬祭費」</a></li><li><a href="https://www.ehime-kouiki.jp/kyufu/other.html" rel="nofollow noopener" target="_blank">愛媛県後期高齢者医療広域連合「後期高齢者医療制度」</a></li><li><a href="https://www.kochi-kouiki.or.jp/life/dtl.php?hdnKey=280" rel="nofollow noopener" target="_blank">高知県後期高齢者医療広域連合「高知県後期高齢者医療広域連合 : 被保険者が亡くなられたとき（葬祭費）」</a></li><li><a href="https://www.fukuoka-kouki.jp/seido01.php" rel="nofollow noopener" target="_blank">福岡県後期高齢者医療広域連合「福岡県後期高齢者医療広域連合」</a></li><li><a href="https://www.city.saga.lg.jp/kenko-fukushi/hoken-nenkin/1/3/3955.html" rel="nofollow noopener" target="_blank">佐賀市「被保険者の方が亡くなられたとき／佐賀市公式ホームページ」</a></li><li><a href="https://www.nagasaki-kouiki.net/seido-hokenjigyo/hokenkyufu-2-2" rel="nofollow noopener" target="_blank">長崎県後期高齢者医療広域連合「保険給付」</a></li><li><a href="https://www.kumamoto-kouikirengo.jp/system2/benefit.html" rel="nofollow noopener" target="_blank">熊本県後期高齢者医療広域連合「医療給付はどうなるの？」</a></li><li><a href="http://oita-kouiki.jp/%e5%8c%bb%e7%99%82%e7%b5%a6%e4%bb%98%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/" rel="nofollow noopener" target="_blank">大分県後期高齢者医療広域連合「医療給付について」</a></li><li><a href="https://www.miyazaki-kourei-kouiki.jp/system/benefits/funeral/" rel="nofollow noopener" target="_blank">宮崎県後期高齢者医療広域連合「葬祭費 – 宮崎県後期高齢者医療広域連合」</a></li><li><a href="https://www.kagoshima-kouiki.jp/iryoukyuuhu/" rel="nofollow noopener" target="_blank">鹿児島県後期高齢者医療広域連合「医療給付について」</a></li><li><a href="https://www.kouiki-okinawa.com/caresystem.php" rel="nofollow noopener" target="_blank">沖縄県後期高齢者医療広域連合「後期高齢者医療制度」</a></li><li><a href="https://www.city.chiyoda.lg.jp/koho/kurashi/hoken/kenkohoken/kyuhu/sosaihishikyu.html" rel="nofollow noopener" target="_blank">千代田区「国民健康保険の加入者が亡くなり、葬祭を行ったとき（葬祭費の支給申請）」</a></li><li><a href="https://www.city.chuo.lg.jp/a0024/faq/kurashi/kokuho/0032.html" rel="nofollow noopener" target="_blank">中央区「国民健康保険の葬祭費について教えてください。」</a></li><li><a href="https://www.city.minato.tokyo.jp/kyufu/kurashi/hoken/kenkohoken/k-kyufu/sosaihi.html" rel="nofollow noopener" target="_blank">港区「国民健康保険に加入していた人の葬祭費の手続き」</a></li><li><a href="https://www.city.shinjuku.lg.jp/hoken/file02_04_00008.html" rel="nofollow noopener" target="_blank">新宿区「葬祭費（0歳～74歳）」</a></li><li><a href="https://www.city.bunkyo.lg.jp/tetsuzuki/kokuho/kyuufu/sousaihi.html" rel="nofollow noopener" target="_blank">文京区「葬祭費の支給について」</a></li><li><a href="https://www.city.taito.lg.jp/kurashi/zeikin/kokuminkenkohoken/kyuufujigyou/sosaihi.html" rel="nofollow noopener" target="_blank">台東区「葬祭費の支給」</a></li><li><a href="https://www.city.sumida.lg.jp/kurashi/kenkouhoken/kokuminkenkouhoken/sousaihi.html" rel="nofollow noopener" target="_blank">墨田区「葬祭費の支給申請(74歳以下）」</a></li><li><a href="https://www.city.koto.lg.jp/250104/fukushi/kokumin/kyufu/5169.html" rel="nofollow noopener" target="_blank">江東区「国民健康保険加入者が死亡したときの葬祭費の支給」</a></li><li><a href="https://www.city.shinagawa.tokyo.jp/PC/procedure/procedure-kenkouhoken/procedure-kenkouhoken-hokenkyuuhu/hpg000001525.html" rel="nofollow noopener" target="_blank">品川区「被保険者が亡くなったとき（葬祭費）」</a></li><li><a href="https://www.city.meguro.tokyo.jp/kokuho/kurashi/kokuho/sosaihi.html" rel="nofollow noopener" target="_blank">目黒区「国民健康保険　葬祭費」</a></li><li><a href="https://www.city.ota.tokyo.jp/seikatsu/kokunen/kokuho/ukerareru/sousai.html" rel="nofollow noopener" target="_blank">大田区「葬祭費」</a></li><li><a href="https://www.city.setagaya.lg.jp/02060/329.html" rel="nofollow noopener" target="_blank">世田谷区「葬祭費の支給」</a></li><li><a href="https://www.city.shibuya.tokyo.jp/kurashi/kokuho/hokenkyufu/qfu07.html" rel="nofollow noopener" target="_blank">渋谷区「葬祭費（74歳以下）」</a></li><li><a href="https://www.city.tokyo-nakano.lg.jp/kurashi/hoken/kyufu/sosaihi.html" rel="nofollow noopener" target="_blank">中野区「葬祭費の支給」</a></li><li><a href="https://www.city.suginami.tokyo.jp/s035/12554.html" rel="nofollow noopener" target="_blank">杉並区「亡くなったとき（葬祭費）」</a></li><li><a href="https://www.city.toshima.lg.jp/112/tetsuzuki/nenkin/kenkohoken/kyufu/012709.html" rel="nofollow noopener" target="_blank">豊島区「葬祭費（国民健康保険）」</a></li><li><a href="https://www.city.kita.lg.jp/living/insurance-pension/1001703/1001744/1001755.html" rel="nofollow noopener" target="_blank">北区「葬祭費（国民健康保険）」</a></li><li><a href="https://www.city.arakawa.tokyo.jp/a031/kenkouhoken/kokuho/sousaihi.html" rel="nofollow noopener" target="_blank">荒川区「葬祭費」</a></li><li><a href="https://www.city.itabashi.tokyo.jp/kenko/kokuho/kokuho/kyufu/1003148.html" rel="nofollow noopener" target="_blank">板橋区「亡くなられたとき（葬祭費）（75歳未満の方）」</a></li><li><a href="https://www.city.nerima.tokyo.jp/kurashi/nenkinhoken/kokuminkenkohoken/hoken_kyufu/sosaihi.html" rel="nofollow noopener" target="_blank">練馬区「国保に加入している方が亡くなったとき（葬祭費の支給）」</a></li><li><a href="https://www.city.adachi.tokyo.jp/kokuho/kurashi/hoken/2701kokuhonokyuufu.html" rel="nofollow noopener" target="_blank">足立区「国保の給付」</a></li><li><a href="https://www.city.katsushika.lg.jp/kurashi/1000049/1001691/1001764.html" rel="nofollow noopener" target="_blank">葛飾区「給付の種類等について（2）」</a></li><li><a href="https://www.city.edogawa.tokyo.jp/e053/kurashi/iryohoken/kokuho/kyuhu/sinsei/kyuhu09.html" rel="nofollow noopener" target="_blank">江戸川区「亡くなったとき（葬祭費）」</a></li><li><a href="https://www.city.sapporo.jp/hoken-iryo/kokuho/sosai.html" rel="nofollow noopener" target="_blank">札幌市「死亡したとき（葬祭費）」</a></li><li><a href="https://www.city.sendai.jp/kenko-hoken/kurashi/tetsuzuki/kokumin/kenkohoken/kyufu.html" rel="nofollow noopener" target="_blank">仙台市「療養費・出産育児一時金・葬祭費について」</a></li><li><a href="https://www.city.saitama.lg.jp/001/153/002/003/p001383.html" rel="nofollow noopener" target="_blank">さいたま市「さいたま市国民健康保険の葬祭費の支給について」</a></li><li><a href="https://www.city.chiba.jp/faq/hokenfukushi/iryoeisei/hoken/736.html" rel="nofollow noopener" target="_blank">千葉市「国民健康保険加入者が死亡したときの給付金について知りたいのですが。」</a></li><li><a href="https://www.city.yokohama.lg.jp/kurashi/koseki-zei-hoken/kokuho/iryo/konnatoki/funeral.html" rel="nofollow noopener" target="_blank">横浜市「葬祭費の支給」</a></li><li><a href="https://www.city.kawasaki.jp/350/page/0000017102.html" rel="nofollow noopener" target="_blank">川崎市「葬祭費」</a></li><li><a href="https://www.city.sagamihara.kanagawa.jp/kurashi/1026448/kokuho/1026465/kyufu/1007863.html" rel="nofollow noopener" target="_blank">相模原市「葬祭費」</a></li><li><a href="https://www.city.niigata.lg.jp/kurashi/hoken/kokuho/kokuhokyufu/sousaihi.html" rel="nofollow noopener" target="_blank">新潟市「葬祭費」</a></li><li><a href="https://call.city.shizuoka.jp/20709" rel="nofollow noopener" target="_blank">静岡市「国民健康保険の加入者が死亡したとき、葬祭費が支給されますか。」</a></li><li><a href="https://www.city.hamamatsu.shizuoka.jp/kokuho/kokuho_nenkin/kokuho/kokuho_tetuduki/sousaihi.html" rel="nofollow noopener" target="_blank">浜松市「国民健康保険／葬祭費を請求するときは」</a></li><li><a href="https://www.city.nagoya.jp/kurashi/hoken/1011736/1011758/1011763/1011764.html" rel="nofollow noopener" target="_blank">名古屋市「さまざまな給付」</a></li><li><a href="https://www.city.kyoto.lg.jp/hokenfukushi/page/0000033377.html" rel="nofollow noopener" target="_blank">京都市「その他の給付について」</a></li><li><a href="https://www.city.osaka.lg.jp/fukushi/page/0000369684.html" rel="nofollow noopener" target="_blank">大阪市「葬祭費の支給」</a></li><li><a href="https://www.city.sakai.lg.jp/kurashi/honen/kokuho/kyufu/sousai.html" rel="nofollow noopener" target="_blank">堺市「【葬祭費】死亡されたとき」</a></li><li><a href="https://www.city.kobe.lg.jp/a52670/kurashi/support/insurance/sosaihi/sosaihishinsei.html" rel="nofollow noopener" target="_blank">神戸市「葬祭費の支給（国保）」</a></li><li><a href="https://www.city.okayama.jp/kurashi/0000011270.html" rel="nofollow noopener" target="_blank">岡山市「葬祭費の支給」</a></li><li><a href="https://www.city.hiroshima.lg.jp/living/hoken-nenkin/1021143/1025567/1022635.html" rel="nofollow noopener" target="_blank">広島市「葬祭費」</a></li><li><a href="https://www.city.kitakyushu.lg.jp/contents/924_10153.html" rel="nofollow noopener" target="_blank">北九州市「その他の給付」</a></li><li><a href="https://www.city.fukuoka.lg.jp/hofuku/hokennenkin/hp/kokuminkenkouhoken/07-03-02.html" rel="nofollow noopener" target="_blank">福岡市「死亡したとき」</a></li><li><a href="https://www.city.kumamoto.jp/kiji00337/index.html" rel="nofollow noopener" target="_blank">熊本市「葬祭費」</a></li><li><a href="https://www.city.aomori.aomori.jp/kokuhoiryo-nenkin/fukushi-kenkou/kokumin-kenkouhoken/hokenkyuufu/17.html" rel="nofollow noopener" target="_blank">青森市「葬祭費」</a></li><li><a href="https://www.city.morioka.iwate.jp/faq/hoken/1036936/kokuho/1012869.html" rel="nofollow noopener" target="_blank">盛岡市「よくある質問 国民健康保険加入者が死亡したときの給付金について知りたい。」</a></li><li><a href="https://www.city.akita.lg.jp/kurashi/hoken-nenkin/1005311/1010001/1004002.html" rel="nofollow noopener" target="_blank">秋田市「葬祭費」</a></li><li><a href="https://www.city.yamagata-yamagata.lg.jp/kurashi/kokuho/1006489/1006494/1003926.html" rel="nofollow noopener" target="_blank">山形市「葬祭費（死亡したときの給付）」</a></li><li><a href="https://www.city.fukushima.fukushima.jp/soshiki/7/1030/1/3622.html" rel="nofollow noopener" target="_blank">福島市「葬祭費／福島市公式ホームページ」</a></li><li><a href="https://www.city.mito.lg.jp/site/kokuho/4759.html" rel="nofollow noopener" target="_blank">水戸市「葬祭費 - 国民健康保険 - 水戸市ホームページ」</a></li><li><a href="https://www.city.utsunomiya.lg.jp/kurashi/hokennenkin/kokuho/1003763.html" rel="nofollow noopener" target="_blank">宇都宮市「葬祭費」</a></li><li><a href="https://www.city.maebashi.gunma.jp/soshiki/kenko/kokuminkenkohoken/gyomu/1/4/6838.html" rel="nofollow noopener" target="_blank">前橋市「亡くなったとき／前橋市」</a></li><li><a href="https://www.city.kofu.lg.jp/k044/p000243.html" rel="nofollow noopener" target="_blank">甲府市「葬祭費／甲府市」</a></li><li><a href="https://www.city.nagano.nagano.jp/n104500/contents/p000325.html" rel="nofollow noopener" target="_blank">長野市「葬祭費 - 長野市公式ホームページ」</a></li><li><a href="https://www.city.toyama.lg.jp/kurashi/kokuho/1010198/1010201/1003851.html" rel="nofollow noopener" target="_blank">富山市「葬祭費」</a></li><li><a href="https://www4.city.kanazawa.lg.jp/soshikikarasagasu/iryohokenka/gyomuannai/1/2/7156.html" rel="nofollow noopener" target="_blank">金沢市「給付／金沢市公式ホームページ」</a></li><li><a href="https://www.city.fukui.lg.jp/fukusi/hoken/kyufu/kokuho_kyufu.html" rel="nofollow noopener" target="_blank">福井市「国保で受けられる給付 - 福井市」</a></li><li><a href="https://www.city.gifu.lg.jp/kurashi/kokuminnenkin/1001829/1001844/1001873.html" rel="nofollow noopener" target="_blank">岐阜市「葬祭費用の補助の申請手続き」</a></li><li><a href="https://www.info.city.tsu.mie.jp/www/contents/1726038645731/index.html" rel="nofollow noopener" target="_blank">津市「葬祭費」</a></li><li><a href="https://www.city.otsu.lg.jp/soshiki/020/1403/g/kokuho/kyufu/1389077917747.html" rel="nofollow noopener" target="_blank">大津市「国民健康保険 被保険者が死亡したとき（葬祭費）／大津市」</a></li><li><a href="https://www.city.nara.lg.jp/site/kokuminkenkouhoken/8896.html" rel="nofollow noopener" target="_blank">奈良市「葬祭費の支給 - 国民健康保険 - 奈良市ホームページ（国保年金課）」</a></li><li><a href="https://www.city.wakayama.wakayama.jp/kurashi/kokuho_nenkin/1001090/1049468.html" rel="nofollow noopener" target="_blank">和歌山市「葬祭費」</a></li><li><a href="https://www.city.tottori.lg.jp/page/4717.html" rel="nofollow noopener" target="_blank">鳥取市「加入者が死亡したとき（葬祭費）」</a></li><li><a href="https://www.city.matsue.lg.jp/soshikikarasagasu/kenkofukushibu_hokennenkinka/kokuho_kokuminnenkin/1/1/1878.html" rel="nofollow noopener" target="_blank">松江市「葬祭費／松江市ホームページ」</a></li><li><a href="https://www.city.yamaguchi.lg.jp/site/korei/7162.html" rel="nofollow noopener" target="_blank">山口市「国民健康保険における葬祭費の支給 - 山口市ウェブサイト」</a></li><li><a href="https://www.city.tokushima.tokushima.jp/smph/faq/kokuho_nenkin/kokuho/noufu/shussan_ichijikin.html" rel="nofollow noopener" target="_blank">徳島市「国民健康保険の出産育児一時金、葬祭費の支給について：徳島市公式ウェブサイト」</a></li><li><a href="https://www.city.takamatsu.kagawa.jp/kurashi/kurashi/nenkin/kokuho/kyuhu/sosaihi.html" rel="nofollow noopener" target="_blank">高松市「葬祭費の支給」</a></li><li><a href="https://www.city.matsuyama.ehime.jp/kurashi/tetsuzuki/kokuho/kokuhokyuhu/sousai.html" rel="nofollow noopener" target="_blank">松山市「葬祭費 松山市公式ホームページ PCサイト」</a></li><li><a href="https://www.city.kochi.kochi.jp/soshiki/25/sousaihi.html" rel="nofollow noopener" target="_blank">高知市「葬祭費について - 高知市ホームページ（保険医療課）」</a></li><li><a href="https://www.city.saga.lg.jp/kenko-fukushi/hoken-nenkin/1/3/3955.html" rel="nofollow noopener" target="_blank">佐賀市「被保険者の方が亡くなられたとき／佐賀市公式ホームページ」</a></li><li><a href="https://www.city.nagasaki.lg.jp/page/4745.html" rel="nofollow noopener" target="_blank">長崎市「葬祭費の支給 - 長崎市ウェブサイト（国民健康保険課）」</a></li><li><a href="https://www.city.oita.oita.jp/o052/kurashi/kokumin/1230428571421.html" rel="nofollow noopener" target="_blank">大分市「大分市／葬祭費を支給します【国保加入者】」</a></li><li><a href="https://www.city.miyazaki.miyazaki.jp/health/national_health_insurance/funeralexpenses/311341.html" rel="nofollow noopener" target="_blank">宮崎市「【国保】葬祭費の支給 - 宮崎市」</a></li><li><a href="https://www.city.kagoshima.lg.jp/shimin/shiminbunka/kokuho/kurashi/hoken/hoken/ryoyohi/sosai.html" rel="nofollow noopener" target="_blank">鹿児島市「葬祭費」</a></li><li><a href="https://www.city.naha.okinawa.jp/kurasitetuduki/okuyami/1004978.html" rel="nofollow noopener" target="_blank">那覇市「葬祭費の支給」</a></li></ol></details></div><section class="related"><h2 class="sec">あわせて読みたい</h2><div class="cards3"><a class="card" href="https://kurashi-annai.com/kuyou/sousaihi-maisouryou-shinsei/"><img src="https://kurashi-annai.com/img/photo/thumb/sousaihi-maisouryou-shinsei.jpg" width="640" height="360" alt="灰色のセーターの人が日本の申請書にボールペンで記入している手元。" loading="lazy" decoding="async"><span><b class="bx">葬祭費と<wbr>埋葬料は<wbr>いくら？<wbr> 国民健康保険は<wbr>3万〜7万円、<wbr>健康保険は<wbr>5万円・期限は<wbr>2年</b></span></a><a class="card" href="https://kurashi-annai.com/kuyou/kasou-hiyou-shiei/"><img src="https://kurashi-annai.com/img/photo/thumb/kasou-hiyou-shiei.jpg" width="640" height="360" alt="白い小さな花びらをのせた手のひら。" loading="lazy" decoding="async"><span><b class="bx">火葬の<wbr>費用は<wbr>いくら？<wbr> 市営は<wbr>市民5千〜2万円、<wbr>市外は<wbr>5〜10万円、<wbr>東京の<wbr>民営は<wbr>8万7千円</b></span></a><a class="card" href="https://kurashi-annai.com/souzoku/shibougo-tetsuzuki-ichiran/"><img src="https://kurashi-annai.com/img/photo/thumb/shibougo-tetsuzuki-ichiran.jpg" width="640" height="360" alt="透明のケースに並んだパステル色の付箋。" loading="lazy" decoding="async"><span><b class="bx">亡くなった<wbr>後の<wbr>手続き一覧。<wbr>7日・14日・3か<wbr>月・4か<wbr>月・10か<wbr>月から<wbr>5年まで<wbr>期限順に</b></span></a><a class="card" href="https://kurashi-annai.com/kuyou/osoushiki-3sha-chigai/"><img src="https://kurashi-annai.com/img/photo/thumb/osoushiki-3sha-chigai.jpg" width="640" height="360" alt="屋外でスマートフォンの画面を指で操作する女性の手元。" loading="lazy" decoding="async"><span><b class="bx">小さな<wbr>お葬式・より<wbr>そう<wbr>お葬式・イオンの<wbr>お葬式の<wbr>違い｜割引後の<wbr>価格と<wbr>払い方・保証で<wbr>比べる</b></span></a><a class="card" href="https://kurashi-annai.com/kuyou/kouden-gaeshi-catalog/"><img src="https://kurashi-annai.com/img/photo/thumb/kouden-gaeshi-catalog.jpg" width="640" height="360" alt="畳の上で風呂敷に包んだ品を両手で差し出す手元。" loading="lazy" decoding="async"><span><b class="bx">香典返しの<wbr>カタログギフトは<wbr>四十九日の<wbr>後に｜相場は<wbr>3分の<wbr>1〜半額、<wbr>送料と<wbr>挨拶状の<wbr>違い</b></span></a><a class="card" href="https://kurashi-annai.com/kuyou/butsudan-shobun-houhou-hiyou/"><img src="https://kurashi-annai.com/img/photo/thumb/butsudan-shobun-houhou-hiyou.jpg" width="640" height="360" alt="寺の常香炉で煙を上げて燃える線香の束。" loading="lazy" decoding="async"><span><b class="bx">仏壇の<wbr>処分方法と<wbr>費用。<wbr>閉眼供養は<wbr>お寺、<wbr>処分は<wbr>4つの<wbr>道。<wbr>自治体なら<wbr>400〜3,200円</b></span></a></div></section><p class="back"><a href="https://kurashi-annai.com/kuyou/">お墓・供養の記事をもっと見る ›</a><a href="https://kurashi-annai.com/articles/">すべての記事 ›</a></p>
+</div><aside class="side"><div class="sbox"><p class="sbox-h">お墓・供養の新しい記事</p><ul class="sarts"><li><a href="https://kurashi-annai.com/kuyou/houji-ofuse-souba/"><img src="https://kurashi-annai.com/img/photo/thumb/houji-ofuse-souba.jpg" width="640" height="360" alt="木の机で茶色のクラフト封筒から白い紙を取り出す手元。" loading="lazy" decoding="async"><span class="bx">法事の<wbr>お布施は<wbr>いくら。<wbr>額を<wbr>公表する<wbr>寺院は<wbr>四十九日から<wbr>十三回忌まで<wbr>3万円・包み方と<wbr>渡し方</span></a></li><li><a href="https://kurashi-annai.com/kuyou/eitaikuyou-toha-wakariyasuku/"><img src="https://kurashi-annai.com/img/photo/thumb/eitaikuyou-toha-wakariyasuku.jpg" width="640" height="360" alt="紫陽花と植え込みの奥に続く寺の石段と楼門。" loading="lazy" decoding="async"><span class="bx">永代供養とは。<wbr>「永代」は<wbr>永久ではない。<wbr>永代供養墓の<wbr>費用と、<wbr>合祀までの<wbr>年数</span></a></li><li><a href="https://kurashi-annai.com/kuyou/temoto-kuyou-hajimekata/"><img src="https://kurashi-annai.com/img/photo/thumb/temoto-kuyou-hajimekata.jpg" width="640" height="360" alt="白いアスターの小さな花束を持つ手。" loading="lazy" decoding="async"><span class="bx">手元供養の<wbr>始め方。<wbr>自宅で<wbr>遺骨を<wbr>持つのに<wbr>許可は<wbr>要らない。<wbr>分骨は<wbr>証明書が<wbr>要る</span></a></li><li><a href="https://kurashi-annai.com/kuyou/sougisha-erabikata-hikaku/"><img src="https://kurashi-annai.com/img/photo/thumb/sougisha-erabikata-hikaku.jpg" width="640" height="360" alt="白い布のカバーをかけた椅子が何列も並ぶ式場の客席。" loading="lazy" decoding="async"><span class="bx">葬儀社の<wbr>選び<wbr>方｜<wbr>家族葬・<wbr>直葬の<wbr>6サービスを<wbr>公表価格と<wbr>割引の<wbr>期限で<wbr>比べる</span></a></li><li><a href="https://kurashi-annai.com/kuyou/sougi-nagare-zentai/"><img src="https://kurashi-annai.com/img/photo/thumb/sougi-nagare-zentai.jpg" width="640" height="360" alt="白い菊の花。" loading="lazy" decoding="async"><span class="bx">葬儀の<wbr>流れ。<wbr>亡くなった<wbr>直後から<wbr>火葬・四十九日まで、<wbr>誰が<wbr>いつ何を<wbr>決めるか</span></a></li></ul></div><div class="sbox"><p class="sbox-h">分類から探す</p><ul class="scats"><li><a href="https://kurashi-annai.com/ie/">家と土地</a></li><li><a href="https://kurashi-annai.com/katazuke/">片付け・不用品</a></li><li><a href="https://kurashi-annai.com/hikkoshi/">引っ越し・車</a></li><li><a href="https://kurashi-annai.com/hojokin/">補助金・給付金</a></li><li><a href="https://kurashi-annai.com/kaigo/">介護</a></li><li><a href="https://kurashi-annai.com/souzoku/">相続・手続き</a></li><li><a href="https://kurashi-annai.com/kuyou/">お墓・供養</a></li></ul></div><nav class="sbox stoc" id="stoc" aria-label="目次"><p class="sbox-h plain">目次</p><ol><li><a href="#2725" class="bx">葬祭費は、<wbr>国民健康保険なら<wbr>2万〜7万円、<wbr>後期高齢者医療なら<wbr>2万〜5万円</a></li><li><a href="#7527511392" class="bx">後期高齢者医療<wbr>（75歳以上）の<wbr>葬祭費は、<wbr>27都府県が<wbr>5万円、<wbr>11道県が<wbr>3万円、<wbr>9県が<wbr>2万円</a></li><li><a href="#23725" class="bx">国民健康保険の<wbr>葬祭費は、<wbr>東京23区が<wbr>7万円、<wbr>政令市は<wbr>2万〜5万円</a></li><li><a href="#26" class="bx">県庁所在地の<wbr>国民健康保険の<wbr>葬祭費は、<wbr>2万〜6万円</a></li><li><a href="#_1" class="bx">火葬だけ<wbr>（直葬）で<wbr>出るかは、<wbr>市区町村で<wbr>違う</a></li><li><a href="#2" class="bx">申請は<wbr>葬儀の<wbr>翌日から<wbr>2年以内に、<wbr>市区町村の<wbr>窓口へ</a></li><li><a href="#_2" class="bx">まとめ</a></li></ol></nav></aside></div>
+</main>
+<footer class="ft"><div class="wrap">
+<div class="ft-top"><a class="logo" href="https://kurashi-annai.com/"><svg class="mk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.2 12 4l9 7.2"/><path d="M5.5 9.6V20h13V9.6"/><path d="M10 20v-5.5h4V20"/></svg><span><span class="ln"><b>くらし</b>案内ドットコム</span></span></a><ul class="ft-cats"><li><a href="https://kurashi-annai.com/ie/">家と土地</a></li><li><a href="https://kurashi-annai.com/katazuke/">片付け・不用品</a></li><li><a href="https://kurashi-annai.com/hikkoshi/">引っ越し・車</a></li><li><a href="https://kurashi-annai.com/hojokin/">補助金・給付金</a></li><li><a href="https://kurashi-annai.com/kaigo/">介護</a></li><li><a href="https://kurashi-annai.com/souzoku/">相続・手続き</a></li><li><a href="https://kurashi-annai.com/kuyou/">お墓・供養</a></li></ul></div>
+<ul class="ft-links"><li><a href="https://kurashi-annai.com/articles/">記事一覧</a></li><li><a href="https://kurashi-annai.com/about/">このサイトについて</a></li><li><a href="https://kurashi-annai.com/privacy.html">プライバシーポリシー</a></li><li><a href="mailto:support@kurashi-annai.com">お問い合わせ</a></li><li><a href="https://jikka.kurashi-annai.com/?src=hub_footer">見積の手配：実家じまい案内所</a></li><li><a href="https://haka.kurashi-annai.com/?src=hub_footer">見積の手配：墓じまい案内所</a></li><li><a href="https://kaitai.kurashi-annai.com/?src=hub_footer">見積の手配：解体案内所</a></li></ul>
+<p class="disc">施工・不動産の仲介・登記や申請の代行・税務相談は行っていません。</p>
+<p class="copy">© 2026 くらし案内ドットコム</p>
 </div></footer>
+<script>(function(){var n=document.querySelector('nav.cats');if(!n||!window.matchMedia||!window.requestAnimationFrame)return;var mq=matchMedia('(max-width:720px)'),y0=window.scrollY,tk=0;window.addEventListener('scroll',function(){if(tk)return;tk=requestAnimationFrame(function(){tk=0;var y=window.scrollY;if(!mq.matches||y<200||y<y0-4)n.classList.remove('hide');else if(y>y0+4)n.classList.add('hide');y0=y})},{passive:true})})();</script><script>(function(){var t=document.getElementById('toc'),s=document.getElementById('stoc');if(!t||!s||!('IntersectionObserver' in window))return;new IntersectionObserver(function(e){e.forEach(function(x){s.classList.toggle('show',!x.isIntersecting&&x.boundingClientRect.top<0)})}).observe(t);var b=t.querySelector('.toc-all');if(b)b.addEventListener('click',function(){t.classList.remove('cut')});})();</script>
 </body>
 </html>
