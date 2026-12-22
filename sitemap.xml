@@ -5,7 +5,7 @@
   <url><loc>https://kurashi-annai.com/ie/</loc><lastmod>2026-12-16</lastmod><priority>0.8</priority></url>
   <url><loc>https://kurashi-annai.com/katazuke/</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
   <url><loc>https://kurashi-annai.com/kuyou/</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
-  <url><loc>https://kurashi-annai.com/souzoku/</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://kurashi-annai.com/souzoku/</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
   <url><loc>https://kurashi-annai.com/kaigo/</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
   <url><loc>https://kurashi-annai.com/hikkoshi/</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
   <url><loc>https://kurashi-annai.com/tetsuzuki/</loc><lastmod>2026-09-09</lastmod><priority>0.7</priority></url>
@@ -14,6 +14,10 @@
   <url><loc>https://kurashi-annai.com/jikka/</loc><lastmod>2026-09-09</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/kaitai/</loc><lastmod>2026-09-09</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/katazuke/sodaigomi-tokyo/</loc><lastmod>2026-12-22</lastmod><priority>0.7</priority></url>
+  <url><loc>https://kurashi-annai.com/katazuke/sodaigomi-katsushika/</loc><lastmod>2026-12-22</lastmod><priority>0.7</priority></url>
+  <url><loc>https://kurashi-annai.com/katazuke/seizen-seiri-yarikata/</loc><lastmod>2026-12-22</lastmod><priority>0.7</priority></url>
+  <url><loc>https://kurashi-annai.com/souzoku/kousei-shousho-yuigon-hiyou/</loc><lastmod>2026-12-22</lastmod><priority>0.7</priority></url>
+  <url><loc>https://kurashi-annai.com/souzoku/jihitsu-yuigon-kakikata-hokan/</loc><lastmod>2026-12-22</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/ie/toilet-koukan-hiyou/</loc><lastmod>2026-12-16</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/ie/kyutouki-koukan-hiyou-hojokin/</loc><lastmod>2026-12-16</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/ie/kyutouki-koukan-dokoni-tanomu/</loc><lastmod>2026-12-16</lastmod><priority>0.7</priority></url>
@@ -125,7 +129,6 @@
   <url><loc>https://kurashi-annai.com/katazuke/sodaigomi-koganei/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/katazuke/sodaigomi-kodaira/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/katazuke/sodaigomi-kita/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
-  <url><loc>https://kurashi-annai.com/katazuke/sodaigomi-katsushika/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/katazuke/sodaigomi-itabashi/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/katazuke/sodaigomi-inagi/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/katazuke/sodaigomi-hino/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
@@ -142,7 +145,6 @@
   <url><loc>https://kurashi-annai.com/katazuke/shucchou-kaitori-hikaku/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/katazuke/shoukaki-shobun-houhou/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/souzoku/shibougo-tetsuzuki-ichiran/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
-  <url><loc>https://kurashi-annai.com/katazuke/seizen-seiri-yarikata/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/kuyou/sankotsu-houritsu-guideline/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/kaigo/roujin-home-shurui-erabikata/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/kaigo/roujin-home-hiyou-souba/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
@@ -151,7 +153,6 @@
   <url><loc>https://kurashi-annai.com/souzoku/nenkin-shibou-tetsuzuki/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/katazuke/mattress-sofa-futon-shobun/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/hikkoshi/kuruma-meigi-henkou-tetsuzuki/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
-  <url><loc>https://kurashi-annai.com/souzoku/kousei-shousho-yuigon-hiyou/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/kaigo/kougaku-kaigo-service-hi/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/kuyou/kazokusou-chokusou-hiyou/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/kuyou/kasou-hiyou-shiei/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
@@ -163,7 +164,6 @@
   <url><loc>https://kurashi-annai.com/ie/kagi-koukan-hiyou/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/katazuke/kaden-4hinmoku-shobun-ryokin/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/souzoku/jun-kakutei-shinkoku-toha/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
-  <url><loc>https://kurashi-annai.com/souzoku/jihitsu-yuigon-kakikata-hokan/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/souzoku/isan-bunkatsu-kyougisho-kakikata/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/souzoku/iryuubun-toha-keisan/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://kurashi-annai.com/katazuke/ihin-seiri-hiyou-gyousha/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
